@@ -18,6 +18,7 @@
     }
   } catch (e) {}
 </script>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
 <style>
@@ -99,6 +100,7 @@
   .chip.show{opacity:1}
   /* home link, and the way in from the home page's dive */
   .home{position:fixed;left:clamp(16px,4vw,56px);top:18px;z-index:5;display:inline-flex;align-items:center;height:38px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(10,15,24,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:var(--ink);font:500 13.5px Inter,sans-serif;text-decoration:none;width:max-content;transition:background .2s}
+  .home img{margin:0 8px 0 6px}
   .home:hover{background:rgba(30,40,56,.9)}
   .home:focus-visible{outline:2px solid #fff;outline-offset:3px}
   #veil{position:fixed;inset:0;background:#0c1d30;z-index:20;pointer-events:none;opacity:0;transition:opacity .45s ease}
@@ -165,7 +167,7 @@
 <div class="rail"><svg id="rail"></svg></div>
 <main id="story">
   <section class="hero">
-    <a class="home" href="../">← Άτλας Ιστορίας</a>
+    <a class="home" href="../">← <img src="../assets/logo.svg" alt="" width="20" height="20">Άτλας Ιστορίας</a>
     <div class="big">1821</div>
     <h1>Η Ελληνική Επανάσταση, από τη Φιλική Εταιρεία στο ανεξάρτητο κράτος</h1>
     <p>Οι στιγμές που άλλαξαν την ιστορία, μία προς μία, πάνω στον χάρτη. Κύλισε και ο χάρτης ταξιδεύει μαζί σου.</p>
