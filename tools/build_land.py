@@ -1,6 +1,6 @@
-"""Crop and simplify Natural Earth 10m land + minor islands into data/land.js.
+"""Crop and simplify Natural Earth 10m land + minor islands into a story's data/land.js.
 
-Usage: python3 -I tools/build_land.py <ne_10m_land.geojson> <ne_10m_minor_islands.geojson> data/land.js
+Usage: python3 -I tools/build_land.py <ne_10m_land.geojson> <ne_10m_minor_islands.geojson> 1821/data/land.js
 Source: Natural Earth (public domain), https://www.naturalearthdata.com
 """
 import json

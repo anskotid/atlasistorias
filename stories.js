@@ -1,0 +1,22 @@
+// The stories on the home page. Add a story here only when it is ready: no placeholders.
+// lon/lat: where the story's point sits on the home map (same box as assets/greece.svg).
+// label: the big name on the card (a year or a short name).
+// prefetch: the story's own files, fetched ahead so the story draws as soon as the dive lands.
+// from/to: the years of the story, for the timeline at the bottom of the home page.
+const STORIES = [
+  {
+    id: '1821',
+    label: '1821',
+    path: '1821/',
+    title: 'Η Ελληνική Επανάσταση',
+    years: '1814–1833',
+    from: 1814,
+    to: 1833,
+    where: 'Πελοπόννησος, Ρούμελη, νησιά',
+    blurb: 'Από τη Φιλική Εταιρεία στο ανεξάρτητο κράτος, γεγονός προς γεγονός πάνω στον χάρτη.',
+    facts: ['26 γεγονότα', '10 κάστρα', 'Ζώνες ελέγχου ανά φάση'],
+    lon: 22.3,
+    lat: 37.5,
+    prefetch: ['js/geo.js', 'data/land.js', 'data/events.js', 'data/forts.js', 'data/regions_geo.js', 'data/regions.js']
+  }
+];

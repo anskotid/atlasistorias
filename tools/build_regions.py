@@ -1,4 +1,4 @@
-"""Build data/regions_geo.js: the land regions of the control zones, as unions of today's municipalities.
+"""Build 1821/data/regions_geo.js: the land regions of the control zones, as unions of today's municipalities.
 
 Inputs (not stored in the repo):
   1. geoBoundaries GRC ADM3, simplified (326 municipalities, Kallikratis 2010, CC0):
@@ -9,7 +9,7 @@ Inputs (not stored in the repo):
      English name next to its official Greek name («Δήμος …»); it bridges (2) to the English names in (1):
      https://en.wikipedia.org/w/index.php?title=List_of_municipalities_of_Greece_(2011)&action=raw
 
-Usage: python3 -I tools/build_regions.py <adm3.geojson> <kallikratis.wiki> <municipalities.wiki> data/regions_geo.js
+Usage: python3 -I tools/build_regions.py <adm3.geojson> <kallikratis.wiki> <municipalities.wiki> 1821/data/regions_geo.js
 
 Each map region is a set of regional units, with a few municipalities moved (Mani) or dropped (northern Fthiotida).
 These are today's borders used as a documented stand-in; the regions of 1821 had no fixed lines.

@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1821: Η Ελληνική Επανάσταση · Άτλας Ιστορίας</title>
+<meta name="description" content="Διαδραστικός χάρτης της Ελληνικής Επανάστασης, 1814–1833: τα γεγονότα ένα προς ένα πάνω στον χάρτη, ελεγμένα σε δύο ανεξάρτητες πηγές.">
+<script>
+  // Arriving from the home page's dive: start from the same sea blue and rise into the map.
+  try { if (sessionStorage.getItem('atlas-dive')) { sessionStorage.removeItem('atlas-dive'); document.documentElement.classList.add('arrive'); setTimeout(() => document.documentElement.classList.add('go'), 4000); } } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+  /*
+  VOICE: cinematic, solemn, modern documentary
+  IDEA: a night flight over a lit relief model of Greece, the camera tilts and flies to each moment
+  PICTURE: full-bleed 3D-tilted relief map with light beams on events, glass story cards floating over it
+  COLOUR and TYPE: ink night #060a11, Greek blue glow #4da3ff, gold #f2c35b, crimson #ff5a4e; Noto Serif Display + Inter
+  LAYOUT: fixed map behind, story scrolls on the left, giant year on the right, progress rail at the bottom
+  */
+  :root{color-scheme:dark;--bg:#060a11;--ink:#eef2f6;--mut:#9aa7b4;--blue:#4da3ff;--gold:#f2c35b;--red:#ff5a4e;--glass:rgba(14,20,31,.58);--edge:rgba(255,255,255,.09)}
+  *{box-sizing:border-box;min-width:0}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+  #world{position:fixed;inset:0;overflow:hidden;background:radial-gradient(120% 90% at 60% 55%,#10243a 0,#0a1524 45%,#060a11 80%)}
+  #stage{position:absolute;left:0;top:0;transform-origin:0 0;
+    -webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%)}
+  #over{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  #over .hit{pointer-events:auto;cursor:pointer}
+  #over .fort{pointer-events:auto;cursor:help}
+  .haze{position:absolute;left:0;right:0;top:0;height:38%;background:linear-gradient(#060a11 0,rgba(6,10,17,.7) 35%,transparent);pointer-events:none;transition:opacity .8s}
+  .vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 60% 55%,transparent 55%,rgba(3,5,9,.75))}
+  .grain{position:fixed;inset:0;pointer-events:none;opacity:.07;mix-blend-mode:overlay}
+  .march{animation:march 1.6s linear infinite}
+  .zonein{animation:zonein .9s ease both}@keyframes zonein{from{opacity:0}}
+  @keyframes march{to{stroke-dashoffset:-24}}
+  .draw{transition:stroke-dashoffset 2.4s cubic-bezier(.6,0,.2,1)}
+  /* story */
+  main{position:relative;z-index:2;width:min(clamp(470px,38vw,560px),100%);padding:0 0 60vh clamp(16px,4vw,56px)}
+  .hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding-right:12px}
+  .big{font-family:'Noto Serif Display',serif;font-weight:700;font-size:clamp(96px,16vw,190px);line-height:.85;letter-spacing:-.03em;margin:0;
+    background:linear-gradient(170deg,#fff 10%,#f2c35b 55%,#a86d12 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 40px rgba(242,195,91,.25))}
+  .hero h1{font-family:'Noto Serif Display',serif;font-weight:500;font-size:clamp(30px,3.4vw,44px);line-height:1.08;margin:18px 0 14px;text-wrap:balance}
+  .hero p{font-size:17px;color:#c9d3dc;max-width:34ch;margin:0}
+  .go{margin-top:30px;display:inline-flex;align-items:center;gap:10px;font:600 15px Inter;color:#0b0f16;background:var(--gold);padding:12px 18px;border-radius:999px;text-decoration:none;width:max-content;box-shadow:0 8px 30px rgba(242,195,91,.3)}
+  .go:focus-visible{outline:2px solid #fff;outline-offset:3px}
+  .loading{font-size:12.5px;color:var(--mut);margin-top:22px}
+  .yr{min-height:85vh;display:flex;flex-direction:column;justify-content:center}
+  .yr .n{font-family:'Noto Serif Display',serif;font-size:clamp(80px,11vw,140px);font-weight:700;line-height:.9;color:transparent;-webkit-text-stroke:1.2px rgba(255,255,255,.55);letter-spacing:-.02em}
+  .yr .s{font-family:'Noto Serif Display',serif;font-style:italic;font-size:24px;color:var(--gold);margin-top:8px}
+  .step{min-height:95vh;display:flex;align-items:center}
+  .card{width:100%;background:var(--glass);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid var(--edge);border-radius:20px;padding:22px 24px 20px;
+    box-shadow:0 30px 80px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.06);opacity:.25;transform:translateY(24px) scale(.98);transition:opacity .6s,transform .6s}
+  .step.on .card{opacity:1;transform:none}
+  .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px;color:var(--mut)}
+  .meta .dot{width:9px;height:9px;border-radius:50%;box-shadow:0 0 12px currentColor}
+  .meta b{color:var(--ink);font-weight:600}
+  .card h2{font-family:'Noto Serif Display',serif;font-weight:500;font-size:clamp(26px,2.6vw,33px);line-height:1.1;margin:10px 0 12px;text-wrap:balance}
+  .card p{margin:0 0 14px;color:#d5dde5;font-size:16.5px}
+  .trad{display:flex;flex-direction:column;gap:2px;align-items:flex-start;font-size:13.5px;line-height:1.45;color:#ffd99a;background:linear-gradient(90deg,rgba(242,195,91,.16),rgba(242,195,91,.04));border:1px solid rgba(242,195,91,.35);border-radius:12px;padding:10px 12px;margin:0 0 14px}
+  .trad i{font-style:normal;font-weight:700}
+  .people{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+  .people span{font-size:12.5px;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--edge)}
+  .src{font-size:12px;color:var(--mut);border-top:1px solid var(--edge);padding-top:10px;line-height:1.5}
+  .why{border-left:2px solid var(--gold);padding:2px 0 2px 14px;margin:0 0 14px}
+  .why h3{margin:0 0 4px;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+  .card .why p{margin:0;font-size:15px;color:#c9d3dc}
+  .xbtn{display:none}
+  /* HUD */
+  .year{position:fixed;right:clamp(16px,3vw,40px);top:clamp(10px,3vh,28px);z-index:3;text-align:right;pointer-events:none}
+  .year .v{font-family:'Noto Serif Display',serif;font-weight:700;font-size:clamp(56px,7vw,104px);line-height:1;color:#fff;text-shadow:0 0 40px rgba(77,163,255,.35)}
+  .year .v.tick{animation:tick .7s cubic-bezier(.2,.8,.2,1)}
+  @keyframes tick{from{opacity:0;transform:translateY(18px);filter:blur(6px)}}
+  .year .l{font-size:13px;color:var(--mut);margin-top:2px}
+  .rail{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);width:min(760px,calc(100% - 32px));z-index:3;background:rgba(10,15,24,.6);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--edge);border-radius:999px;padding:10px 22px}
+  .rail svg{display:block;width:100%;height:26px;overflow:visible}
+  .legend{position:fixed;right:clamp(16px,3vw,40px);bottom:84px;z-index:3;font-size:12.5px;color:#c9d3dc;background:rgba(10,15,24,.55);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--edge);border-radius:14px;padding:10px 14px;max-width:270px}
+  .legend div{display:flex;align-items:center;gap:8px;margin:3px 0}
+  .legend i{width:11px;height:11px;border-radius:3px;flex:none}
+  .legend .note{display:block;color:var(--mut);font-size:11.5px;margin-top:6px;line-height:1.4}
+  .legend .lr{display:block;margin:0}
+  .legend .lt{display:block;font-weight:600;color:#eef2f6;margin:0 0 6px}
+  .legend .fh{display:block;margin-top:8px;font-weight:600;color:#eef2f6}
+  .legend .more,.legend .sh{display:none}
+  .inset{position:fixed;right:clamp(16px,3vw,40px);top:150px;z-index:3;background:rgba(10,15,24,.7);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--edge);border-radius:16px;padding:10px 12px;opacity:0;transform:translateY(-8px);transition:.5s;pointer-events:none}
+  .inset.show{opacity:1;transform:none}
+  .inset .t{font-size:12px;font-weight:600;color:var(--mut);margin-bottom:6px}
+  .chip{position:fixed;left:58%;top:46%;z-index:3;font-size:14px;padding:8px 14px;border-radius:999px;background:rgba(10,15,24,.75);border:1px solid var(--edge);opacity:0;transition:.5s;pointer-events:none}
+  .chip.show{opacity:1}
+  /* home link, and the way in from the home page's dive */
+  .home{position:fixed;left:clamp(16px,4vw,56px);top:18px;z-index:5;display:inline-flex;align-items:center;height:38px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(10,15,24,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:var(--ink);font:500 13.5px Inter,sans-serif;text-decoration:none;width:max-content;transition:background .2s}
+  .home:hover{background:rgba(30,40,56,.9)}
+  .home:focus-visible{outline:2px solid #fff;outline-offset:3px}
+  #veil{position:fixed;inset:0;background:#0c1d30;z-index:20;pointer-events:none;opacity:0;transition:opacity .45s ease}
+  html.arrive #veil{opacity:1;transition:none}
+  html.arrive.go #veil{opacity:0;transition:opacity .9s ease .1s}
+  html.arrive.go #world{animation:worldin 1.5s cubic-bezier(.2,.7,.2,1) both}
+  html.arrive.go .hero>*{animation:heroin .8s ease .5s both}
+  html.arrive.go .hero>.big{animation-delay:.4s}
+  .relief{opacity:0;transition:opacity .9s ease}
+  .relief.on{opacity:1}
+  html.leave #veil{opacity:1}
+  @keyframes worldin{from{transform:scale(1.25)}to{transform:none}}
+  @keyframes heroin{from{opacity:0;transform:translateY(14px)}}
+  @media(max-width:820px){
+    .home{position:static;margin-bottom:22px}
+    main{width:100%;padding:0 12px 50vh}
+    .hero{min-height:92vh;justify-content:flex-end;padding-bottom:18vh}
+    .step{align-items:flex-end;min-height:100vh;padding-bottom:84px}
+    .card{padding:18px}
+    .card p{font-size:15.5px}
+    .card .why p{font-size:14.5px}
+    .card:not(.open) .extra,.card:not(.open) .people{display:none}
+    /* closed on a phone: the first lines of the story only, so the map stays in view */
+    .card:not(.open) > p{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:10px}
+    .xbtn{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:13px;font-weight:600;color:var(--gold);background:rgba(242,195,91,.08);border:1px solid rgba(242,195,91,.35);border-radius:999px;padding:6px 14px;cursor:pointer}
+    .xbtn::after{content:'';width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+    .card.open .xbtn::after{transform:translateY(1px) rotate(-135deg)}
+    .card.open .xbtn{margin-top:12px}
+    .legend{top:10px;bottom:auto;left:12px;right:auto;max-width:min(340px,calc(100% - 150px));font-size:11px;padding:7px 10px;border-radius:12px;cursor:pointer}
+    .legend .lt{font-size:11.5px;margin-bottom:3px}
+    .legend .lr{display:flex;flex-wrap:wrap;gap:0 10px}
+    .legend div{margin:1px 0;gap:5px}
+    .legend i{width:9px;height:9px}
+    .legend .fh,.legend .note{display:none}
+    .legend .more{display:block;color:var(--mut);font-size:10.5px;margin-top:2px}
+    .legend:not(.open) .lf,.legend:not(.open) div:has(.sh) .lg{display:none}
+    .legend:not(.open) .sh{display:inline}
+    .legend.open .fh,.legend.open .note{display:block}
+    .legend.open .more{display:none}
+    .year{top:10px}.year .l{display:none}
+    .inset{top:auto;bottom:90px;right:12px}
+    .inset svg{width:150px;height:auto}
+    .rail{bottom:10px}
+  }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}html.arrive.go #world,html.arrive.go .hero>*{animation:none}html.arrive.go #veil{transition-duration:.3s;transition-delay:0s}#veil{transition-duration:.3s}.relief{transition:none}.card{transition:none;transform:none}.year .v.tick{animation:none}.march{animation:none}}
+</style>
+</head>
+<body>
+<div id="world"><svg id="stage"></svg><div class="haze" id="haze"></div><div class="vig"></div><svg id="over"></svg></div>
+<div id="veil" aria-hidden="true"></div>
+<svg class="grain" aria-hidden="true"><filter id="gr"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#gr)"/></svg>
+<div class="year" aria-live="polite"><div class="v" id="yv">1821</div><div class="l" id="yl">Η Ελληνική Επανάσταση</div></div>
+<div class="legend" id="legend" tabindex="0" aria-label="Υπόμνημα χάρτη"></div>
+<div class="inset" id="inset"><div class="t">Μολδαβία και Βλαχία</div><svg id="insetsvg"></svg></div>
+<div class="chip" id="chip">↖ Λονδίνο · εκτός χάρτη</div>
+<div class="rail"><svg id="rail"></svg></div>
+<main id="story">
+  <section class="hero">
+    <a class="home" href="../">← Άτλας Ιστορίας</a>
+    <div class="big">1821</div>
+    <h1>Η Ελληνική Επανάσταση, από τη Φιλική Εταιρεία στο ανεξάρτητο κράτος</h1>
+    <p>Οι στιγμές που άλλαξαν την ιστορία, μία προς μία, πάνω στον χάρτη. Κύλισε και ο χάρτης ταξιδεύει μαζί σου.</p>
+    <a class="go" href="#e-filiki">Ξεκίνα το ταξίδι ↓</a>
+    <div class="loading" id="loading">Σχεδιάζεται το ανάγλυφο…</div>
+  </section>
+</main>
+<script src="data/land.js"></script>
+<script src="js/geo.js"></script>
+<script src="data/events.js"></script>
+<script src="data/forts.js"></script>
+<script src="data/regions_geo.js"></script>
+<script src="data/regions.js"></script>
+<script>
+{
+
+const NS = 'http://www.w3.org/2000/svg';
+const el = (t, a = {}, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; };
+const COL = {battle: '#ff5a4e', naval: '#3fd3ff', pol: '#a78bfa', event: '#f2c35b'};
+const LBL = {battle: 'Μάχη', naval: 'Ναυτική επιχείρηση', pol: 'Πολιτικό γεγονός', event: 'Γεγονός'};
+const YT = {1814: 'Η προετοιμασία', 1821: 'Ο ξεσηκωμός', 1822: 'Το πρώτο σύνταγμα και ο Δράμαλης', 1824: 'Τα Ψαρά', 1825: 'Ο Ιμπραήμ στην Πελοπόννησο', 1826: 'Το Μεσολόγγι', 1827: 'Το Ναβαρίνο', 1828: 'Ο Κυβερνήτης', 1829: 'Η τελευταία μάχη', 1830: 'Η αναγνώριση', 1831: 'Η δολοφονία του Κυβερνήτη', 1832: 'Το ανεξάρτητο κράτος', 1833: 'Επίλογος'};
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// ---------- story ----------
+const story = document.getElementById('story');
+let html = '', lastY = null;
+EVENTS.forEach((e, i) => {
+  if (e.y !== lastY) { html += `<section class="yr" data-y="${e.y}"><div class="n">${e.y}</div><div class="s">${YT[e.y] || ''}</div></section>`; lastY = e.y; }
+  html += `<section class="step" id="e-${e.id}" data-i="${i}"><article class="card">
+    <div class="meta"><span class="dot" style="background:${COL[e.cat]};color:${COL[e.cat]}"></span><b>${LBL[e.cat]}</b><span>${e.date}</span><span>· ${e.place}</span></div>
+    <h2>${e.title}</h2>
+    ${e.trad ? '<div class="trad"><i>Κατά την παράδοση</i><span>Το γεγονός δεν τεκμηριώνεται με βεβαιότητα από τις πηγές της εποχής.</span></div>' : ''}
+    <p>${e.text}</p>
+    ${e.people ? `<div class="people">${e.people.map(p => `<span>${p}</span>`).join('')}</div>` : ''}
+    <div class="extra" id="x-${e.id}">
+      ${e.why ? `<div class="why"><h3>Γιατί έχει σημασία</h3><p>${e.why}</p></div>` : ''}
+      <div class="src">Πηγές: ${e.src.join(' · ')}</div>
+    </div>
+    <button class="xbtn" type="button" aria-expanded="false" aria-controls="x-${e.id}">Περισσότερα</button>
+  </article></section>`;
+});
+story.insertAdjacentHTML('beforeend', html);
+// on narrow screens «Γιατί έχει σημασία» and the sources sit behind a tap, so cards leave room for the map
+story.querySelectorAll('.xbtn').forEach(b => b.addEventListener('click', () => {
+  const open = b.closest('.card').classList.toggle('open');
+  b.setAttribute('aria-expanded', open);
+  b.textContent = open ? 'Λιγότερα' : 'Περισσότερα';
+}));
+
+// ---------- stage (tilted map) ----------
+const SC = 3; // stage drawn at 3x so it stays sharp when zoomed
+const stage = document.getElementById('stage');
+stage.setAttribute('viewBox', `0 0 ${W} ${H}`); stage.setAttribute('width', W * SC); stage.setAttribute('height', H * SC);
+const allLand = Object.values(POLYS).map(pathOf).join('');
+const mainLand = MAIN_RINGS.map(pathOf).join('');
+const defs = el('defs', {}, stage);
+defs.innerHTML = `<clipPath id="landclip"><path d="${allLand}"/></clipPath><clipPath id="mainclip"><path d="${mainLand}"/></clipPath>
+  <radialGradient id="seaG" cx="55%" cy="55%" r="70%"><stop offset="0" stop-color="#14304a"/><stop offset=".6" stop-color="#0c1d30"/><stop offset="1" stop-color="#08111d"/></radialGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+  <filter id="zone" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5"/></filter>
+  <linearGradient id="routeG" x1="0" x2="1"><stop offset="0" stop-color="#ff5a4e" stop-opacity=".2"/><stop offset="1" stop-color="#ffb199"/></linearGradient>`;
+el('rect', {x: -W, y: -H, width: W * 3, height: H * 3, fill: 'url(#seaG)'}, stage);
+// graticule
+let gr = ''; for (let lo = 20; lo <= 29; lo++) { const [x] = P(lo, 0); gr += `M${x},0V${H}`; } for (let la = 35; la <= 41; la++) { const [, y] = P(0, la); gr += `M0,${y}H${W}`; }
+el('path', {d: gr, stroke: 'rgba(140,190,255,.07)', 'stroke-width': .4}, stage);
+// bathymetry glow along coasts
+[[34, .035], [22, .05], [12, .08], [5, .16]].forEach(([w, o]) => el('path', {d: allLand, fill: 'none', stroke: `rgba(95,200,255,${o})`, 'stroke-width': w, 'stroke-linejoin': 'round'}, stage));
+const reliefImg = el('image', {x: 0, y: 0, width: W, height: H, preserveAspectRatio: 'none', class: 'relief'}, stage);
+const landFallback = el('path', {d: allLand, fill: '#2a2f33'}, stage);
+el('path', {d: allLand, fill: 'none', stroke: 'rgba(200,230,255,.55)', 'stroke-width': .45}, stage);
+const terrG = el('g', {}, stage), routeG = el('g', {}, stage);
+
+// ---------- relief: height field + hillshade, painted once ----------
+// reliefPaint uses nothing outside its arguments, so it can run in a worker and keep the page responsive.
+function reliefPaint(c, d) {
+  const {W, H, K} = d;
+  const s = 1.5, RW = Math.round(W * s), RH = Math.round(H * s), N = RW * RH;
+  c.width = RW; c.height = RH;
+  const g = c.getContext('2d'); g.scale(s, s); g.fillStyle = '#fff';
+  for (const p of d.paths) g.fill(new Path2D(p));
+  const md = g.getImageData(0, 0, RW, RH).data, m = new Float32Array(N);
+  for (let i = 0; i < N; i++) m[i] = md[i * 4] / 255;
+  const blur = (a, r) => { const o = new Float32Array(N); for (let y = 0; y < RH; y++) { let acc = 0; for (let x = -r; x < RW + r; x++) { if (x + r < RW) acc += a[y * RW + x + r]; if (x - r - 1 >= 0) acc -= a[y * RW + x - r - 1]; if (x >= 0 && x < RW) o[y * RW + x] = acc / (2 * r + 1); } } const o2 = new Float32Array(N); for (let x = 0; x < RW; x++) { let acc = 0; for (let y = -r; y < RH + r; y++) { if (y + r < RH) acc += o[(y + r) * RW + x]; if (y - r - 1 >= 0) acc -= o[(y - r - 1) * RW + x]; if (y >= 0 && y < RH) o2[y * RW + x] = acc / (2 * r + 1); } } return o2; };
+  const mb = blur(blur(m, 5), 5);
+  const h2 = (x, y) => { let h = (x * 374761393 + y * 668265263) | 0; h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967295; };
+  const vn = (x, y) => { const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi, a = h2(xi, yi), b = h2(xi + 1, yi), cc = h2(xi, yi + 1), d = h2(xi + 1, yi + 1), u = xf * xf * xf * (xf * (xf * 6 - 15) + 10), v = yf * yf * yf * (yf * (yf * 6 - 15) + 10); return a + (b - a) * u + (cc - a) * v + (a - b - cc + d) * u * v; };
+  const MT = d.mountains.map(([x, y, r]) => [x * s, y * s, 1 / ((r * K * s) ** 2)]);
+  const ROT = [0.6, 1.9, 2.7, 0.35, 1.2, 2.2].map(t => [Math.cos(t), Math.sin(t)]);
+  const hgt = new Float32Array(N);
+  for (let y = 0; y < RH; y++) for (let x = 0; x < RW; x++) {
+    const i = y * RW + x; if (mb[i] < .01) continue;
+    let hm = 0; for (const [mx, my, ir] of MT) { const d2 = ((x - mx) ** 2 + (y - my) ** 2) * ir; if (d2 < 6) hm += Math.exp(-d2 * .9); }
+    hm = Math.min(1, hm); hm = hm * hm * (3 - 2 * hm);
+    let n = 0, amp = .5, f = .02; for (let o = 0; o < 5; o++) { const [ca, sa] = ROT[o]; n += amp * vn((x * ca - y * sa) * f, (x * sa + y * ca) * f); amp *= .5; f *= 2.05; }
+    let rf = 0; amp = .5; f = .016; for (let o = 0; o < 4; o++) { const [ca, sa] = ROT[o + 2]; const r = 1 - Math.abs(2 * vn((x * ca - y * sa) * f + 17, (x * sa + y * ca) * f + 31) - 1); rf += amp * r * r; amp *= .5; f *= 2.2; }
+    hgt[i] = Math.pow(mb[i], .8) * (.08 + .22 * n + hm * (.18 + .62 * rf) + .12 * rf);
+  }
+  const hs = blur(hgt, 1); hgt.set(hs);
+  const img = g.createImageData(RW, RH), px = img.data;
+  const L = [-.55, -.65, .52], ln = Math.hypot(...L); L[0] /= ln; L[1] /= ln; L[2] /= ln;
+  const ramp = h => { const st = [[0, [40, 54, 48]], [.2, [62, 72, 58]], [.4, [96, 94, 78]], [.65, [140, 134, 116]], [1, [196, 192, 182]]]; for (let k = 1; k < st.length; k++) if (h <= st[k][0]) { const [a, ca] = st[k - 1], [b, cb] = st[k], t = (h - a) / (b - a); return ca.map((v, j) => v + (cb[j] - v) * t); } return st[st.length - 1][1]; };
+  for (let y = 1; y < RH - 1; y++) for (let x = 1; x < RW - 1; x++) {
+    const i = y * RW + x; if (m[i] < .02) continue;
+    const dx = (hgt[i + 1] - hgt[i - 1]) * 14, dy = (hgt[i + RW] - hgt[i - RW]) * 14, nl = Math.hypot(dx, dy, 1);
+    const sh = Math.max(0, (-dx * L[0] - dy * L[1] + L[2]) / nl);
+    const col = ramp(hgt[i]), k = .32 + 1.05 * sh;
+    px[i * 4] = Math.min(255, col[0] * k); px[i * 4 + 1] = Math.min(255, col[1] * k); px[i * 4 + 2] = Math.min(255, col[2] * k + 6); px[i * 4 + 3] = m[i] * 255;
+  }
+  g.setTransform(1, 0, 0, 1, 0, 0); g.putImageData(img, 0, 0);
+}
+function showRelief(blob) {
+  reliefImg.setAttribute('href', URL.createObjectURL(blob));
+  reliefImg.classList.add('on');
+  setTimeout(() => landFallback.remove(), 1000);
+  document.getElementById('loading')?.remove();
+}
+function buildRelief() {
+  const d = {W, H, K, paths: Object.values(POLYS).map(pathOf), mountains: MOUNTAINS.map(([lo, la, r]) => [...P(lo, la), r])};
+  const onMain = () => setTimeout(() => { const c = document.createElement('canvas'); reliefPaint(c, d); c.toBlob(showRelief); }, document.documentElement.classList.contains('arrive') ? 1500 : 0);
+  if (!window.Worker || !window.OffscreenCanvas) return onMain();
+  try {
+    const src = `${reliefPaint}\nonmessage = e => { const c = new OffscreenCanvas(1, 1); reliefPaint(c, e.data); c.convertToBlob().then(b => postMessage(b)); };`;
+    const w = new Worker(URL.createObjectURL(new Blob([src], {type: 'text/javascript'})));
+    w.onmessage = e => { w.terminate(); showRelief(e.data); };
+    w.onerror = e => { e.preventDefault(); w.terminate(); onMain(); };
+    w.postMessage(d);
+  } catch (e) { onMain(); }
+}
+
+// ---------- territory ----------
+const FORT_ICON = 'M-5,5V-5H-3V-2.5H-1V-5H1V-2.5H3V-5H5V5Z';
+EVENTS.forEach(e => e.t = parseDate(e.date));
+FORTS.forEach(f => f.ch.forEach(c => c.t = parseDate(c[0], c[3])));
+let T = 1820.99, Tprev = T;
+PHASES.forEach(p => p.t = parseDate(p.from));
+const isleRing = x => typeof x === 'string' ? ISLE[x] : Array.isArray(x[0]) ? x : ringNear(...x);
+// every Cyclades ring (named or not): those not in a phase's cyc list are left uncoloured
+const CYC_RINGS = LAND.filter(r => { let a = 0, b = 0; for (const p of r) { a += p[0]; b += p[1]; } a /= r.length; b /= r.length; return a >= 24.2 && a < 26.05 && b >= 36.2 && b <= 37.95 && !MAIN_RINGS.includes(r); });
+// land regions are unions of today's municipalities (data/regions_geo.js), several rings each
+const landPath = keys => keys.flatMap(k => REGION_SHAPES[k] || []).map(pathOf).join('');
+const islePath = (keys, cyc = []) => [...keys.flatMap(k => REGION_ISLES[k] || []), ...cyc].map(x => pathOf(isleRing(x))).join('');
+let terrKey = null, terrN = 0;
+function territoryKey(year) {
+  if (year >= 1830) return year >= 1832 ? 'y1832' : 'y1830';
+  let k = -1; PHASES.forEach((p, i) => { if (T >= p.t - 1e-6) k = i; });
+  return 'p' + k;
+}
+function drawTerritory(year) {
+  const key = territoryKey(year);
+  if (key === terrKey) return;
+  terrKey = key;
+  // crossfade: the new layer fades in over the old one, which is then removed
+  const old = [...terrG.children];
+  const g = el('g', {class: old.length ? 'zonein' : ''}, terrG);
+  setTimeout(() => old.forEach(o => o.remove()), reduce ? 0 : 900);
+  const id = ++terrN;
+  const ion = ISLANDS.filter(i => i[3] === 'ion').map(i => pathOf(ISLE[i[0]])).join('');
+  // sh: shorter label for the closed legend on narrow screens
+  const row = (c, t, glow, sh) => `<div><i style="background:${c}${glow ? `;box-shadow:0 0 10px ${c}` : ''}"></i><span class="lg">${t}</span>${sh ? `<span class="sh">${sh}</span>` : ''}</div>`;
+  const RED = 'rgba(255,70,60,.17)', BLUE = 'rgba(77,163,255,.30)';
+  let rows = '', note, title = '';
+  const ottoman = (holesSoft, holesHard) => {
+    const d = el('defs', {}, g);
+    d.innerHTML = `<mask id="m${id}"><rect x="-500" y="-500" width="${W + 1000}" height="${H + 1000}" fill="#fff"/><path d="${holesSoft}" fill="#000" stroke="#000" stroke-width="2" filter="url(#zone)"/><path d="${ion}${holesHard}" fill="#000"/></mask>`;
+    const og = el('g', {'clip-path': 'url(#landclip)'}, g);
+    el('rect', {x: -500, y: -500, width: W + 1000, height: H + 1000, fill: RED, mask: `url(#m${id})`, style: 'mix-blend-mode:screen'}, og);
+  };
+  if (key === 'p-1') {
+    ottoman('', '');
+    rows = row('#c2443b', 'Οθωμανική Αυτοκρατορία');
+    note = 'Πριν από την Επανάσταση ο ελλαδικός χώρος βρίσκεται υπό οθωμανική κυριαρχία.';
+  } else if (key[0] === 'p') {
+    const ph = PHASES[+key.slice(1)];
+    const joined = ph.cyc.map(n => ISLE[n]), gLand = landPath(ph.G), gIsle = islePath(ph.G, joined), uLand = landPath(ph.U), uIsle = islePath(ph.U, CYC_RINGS.filter(r => !joined.includes(r)));
+    ottoman(gLand + uLand, gIsle + uIsle);
+    const bg = el('g', {'clip-path': 'url(#landclip)'}, g);
+    // a thin stroke of the same colour closes hairline gaps between municipalities and the coastline
+    el('path', {d: gLand, fill: BLUE, stroke: BLUE, 'stroke-width': 2, 'stroke-linejoin': 'round', filter: 'url(#zone)', style: 'mix-blend-mode:screen'}, bg);
+    el('path', {d: gIsle, fill: BLUE, style: 'mix-blend-mode:screen'}, bg);
+    title = `<span class="lt">${ph.label}</span>`;
+    rows = row('#4da3ff', 'Υπό τον έλεγχο των επαναστατών', true, 'Επαναστάτες') + row('#c2443b', 'Υπό οθωμανικό έλεγχο', false, 'Οθωμανοί') + (uLand || uIsle ? row('rgba(255,255,255,.12)', 'Μεικτός ή αβέβαιος έλεγχος', false, 'Αβέβαιο') : '');
+    note = 'Οι ζώνες είναι κατά προσέγγιση, γιατί ο έλεγχος άλλαζε συχνά και δεν υπήρχαν σταθερά όρια. Για τα όρια χρησιμοποιούνται τα σημερινά όρια των δήμων. Τα κάστρα δείχνουν με ακρίβεια ποιος τα κρατούσε.';
+  } else {
+    const y32 = key === 'y1832';
+    const [line, area, lbl, at] = y32 ? [BORDER_1832, STATE_1832, 'Σύνορο 1832: Άρτα – Βόλος', P(21.9, 39.12)] : [BORDER_1830, STATE_1830, 'Σύνορο 1830: Αχελώος – Σπερχειός', P(21.8, 39.02)];
+    const gg = el('g', {'clip-path': 'url(#mainclip)'}, g);
+    el('path', {d: pathOf(area), fill: 'rgba(77,163,255,.24)', style: 'mix-blend-mode:screen'}, gg);
+    el('path', {d: STATE_ISLES.map(pathOf).join(''), fill: 'rgba(77,163,255,.32)', stroke: '#8cc6ff', 'stroke-width': .5, 'stroke-opacity': .7, style: 'mix-blend-mode:screen'}, g);
+    const ld = 'M' + line.map(p => P(...p).join(',')).join('L');
+    el('path', {d: ld, fill: 'none', stroke: '#8cc6ff', 'stroke-width': 1.4, filter: 'url(#glow)'}, g);
+    el('path', {d: ld, fill: 'none', stroke: '#fff', 'stroke-width': .6, 'stroke-dasharray': '6 6', class: 'march'}, g);
+    const t = el('text', {x: at[0], y: at[1], 'text-anchor': 'middle', 'font-size': 7, fill: '#cfe6ff', 'font-family': 'Inter', 'font-weight': 600}, g); t.textContent = lbl;
+    rows = row('#4da3ff', 'Ελληνικό κράτος', true);
+    note = `${lbl}, όπως το όρισε η συνθήκη· η γραμμή είναι σχεδιασμένη κατά προσέγγιση. Στο κράτος ανήκουν επίσης η Εύβοια, οι Βόρειες Σποράδες, η Σκύρος, οι Κυκλάδες και τα νησιά του Αργοσαρωνικού.`;
+  }
+  el('path', {d: ion, fill: 'rgba(220,230,240,.14)'}, g);
+  rows += row('#9aa7b4', 'Ιόνια νησιά (βρετανική προστασία)', false, 'Ιόνια νησιά');
+  const forts = Object.values(OWNER).map(o => `<div><svg width="12" height="12" viewBox="-7 -7 14 14" style="flex:none"><path d="${FORT_ICON}" fill="${o.col}"/></svg>${o.label}</div>`).join('');
+  document.getElementById('legend').innerHTML = `${title}<div class="lr">${rows}</div><span class="fh">Κάστρα και πόλεις-κλειδιά</span><div class="lr lf">${forts}</div><span class="note">${note}</span><span class="more">Πατήστε για περισσότερα</span>`;
+}
+
+// ---------- route (animated) ----------
+function drawRoute(e) {
+  routeG.innerHTML = '';
+  if (!e || !e.route) return;
+  const d = 'M' + e.route.map(p => P(...p).join(',')).join('L'), dr = 'M' + e.retreat.map(p => P(...p).join(',')).join('L');
+  el('path', {d, fill: 'none', stroke: '#ff5a4e', 'stroke-width': 4, opacity: .35, filter: 'url(#soft)'}, routeG);
+  const p = el('path', {d, fill: 'none', stroke: 'url(#routeG)', 'stroke-width': 1.6, 'stroke-linecap': 'round', class: 'draw'}, routeG);
+  el('path', {d: dr, fill: 'none', stroke: '#ffd38a', 'stroke-width': 1, 'stroke-dasharray': '2 3'}, routeG);
+  const len = p.getTotalLength(); p.style.strokeDasharray = len; p.style.strokeDashoffset = reduce ? 0 : len;
+  requestAnimationFrame(() => requestAnimationFrame(() => p.style.strokeDashoffset = 0));
+  for (const q of e.route.slice(0, -1)) { const [x, y] = P(...q); el('circle', {cx: x, cy: y, r: 1.4, fill: '#ffb199'}, routeG); }
+}
+
+// ---------- camera ----------
+const world = document.getElementById('world'), over = document.getElementById('over'), haze = document.getElementById('haze');
+const PERSP = 1300;
+let camNow = null, anim = null, cur = null, curYear = null;
+const isMobile = () => innerWidth <= 820;
+function base() { return Math.min(innerWidth / W, innerHeight / H) * (isMobile() ? 1.15 : .98); }
+function camFor(e, yearOnly) {
+  const sx = isMobile() ? innerWidth / 2 : innerWidth * .62, sy = isMobile() ? innerHeight * .36 : innerHeight * .52;
+  const b = base();
+  if (!e) return {cx: W * .52, cy: H * .5, z: b, pitch: 0, bear: 0, sx, sy};
+  if (yearOnly) return {cx: W * .45, cy: H * .52, z: b * 1.15, pitch: 32, bear: 0, sx, sy};
+  if (e.inset || e.offmap || e.id === 'kpoli1832') return {cx: W * .5, cy: H * .5, z: b * 1.05, pitch: 26, bear: 0, sx, sy};
+  if (e.id === 'patriarch') { const [x, y] = P(27.6, 40.4); return {cx: x, cy: y, z: b * 1.9, pitch: 44, bear: -6, sx, sy}; }
+  if (e.route) { const [x, y] = P(22.95, 38.25); return {cx: x, cy: y, z: b * 2.6, pitch: 46, bear: 8, sx, sy}; }
+  const [x, y] = P(e.lon, e.lat), i = EVENTS.indexOf(e);
+  return {cx: x, cy: y + 14, z: b * 3.1, pitch: 52, bear: ((i % 5) - 2) * 5, sx, sy};
+}
+function apply(c) {
+  camNow = c;
+  world.style.perspective = PERSP + 'px'; world.style.perspectiveOrigin = `${c.sx}px ${c.sy}px`;
+  stage.style.transform = `translate(${c.sx}px,${c.sy}px) rotateX(${c.pitch}deg) rotateZ(${c.bear}deg) scale(${c.z / SC}) translate(${-c.cx * SC}px,${-c.cy * SC}px)`;
+  haze.style.opacity = Math.min(1, c.pitch / 40);
+  drawOverlay();
+}
+function proj(x, y, c = camNow) {
+  const dx = (x - c.cx) * c.z, dy = (y - c.cy) * c.z, b = c.bear * Math.PI / 180, p = c.pitch * Math.PI / 180;
+  const x1 = dx * Math.cos(b) - dy * Math.sin(b), y1 = dx * Math.sin(b) + dy * Math.cos(b);
+  const y2 = y1 * Math.cos(p), z2 = y1 * Math.sin(p), f = PERSP / (PERSP - z2);
+  return [c.sx + x1 * f, c.sy + y2 * f, f];
+}
+const ease = t => t < .5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2;
+function fly(to) {
+  cancelAnimationFrame(anim);
+  const from = camNow, t0 = performance.now(), dist = Math.hypot(to.cx - from.cx, to.cy - from.cy), dur = reduce ? 0 : Math.min(2200, 900 + dist * 4);
+  const dip = Math.min(.45, dist / 900);
+  const step = now => {
+    const t = dur ? Math.min(1, (now - t0) / dur) : 1, q = ease(t);
+    const z = Math.exp(Math.log(from.z) + (Math.log(to.z) - Math.log(from.z)) * q) * (1 - dip * Math.sin(Math.PI * t));
+    apply({cx: from.cx + (to.cx - from.cx) * q, cy: from.cy + (to.cy - from.cy) * q, z, pitch: from.pitch + (to.pitch - from.pitch) * q, bear: from.bear + (to.bear - from.bear) * q, sx: to.sx, sy: to.sy});
+    if (t < 1) anim = requestAnimationFrame(step);
+  };
+  anim = requestAnimationFrame(step);
+}
+
+// ---------- overlay: beams, markers, labels (flat, always readable) ----------
+function drawOverlay() {
+  const c = camNow, zoomed = c.z > base() * 1.7;
+  let s = `<defs><linearGradient id="beam" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>`;
+  if (zoomed) for (const ct of CITIES) { const [x, y, f] = proj(...P(ct[1], ct[2])); if (x < -50 || y < -20 || x > innerWidth + 50 || y > innerHeight) continue; s += `<circle cx="${x}" cy="${y}" r="${1.6 * f}" fill="#dfe8f0" opacity=".7"/><text x="${x + 5}" y="${y + 4}" font-size="${Math.max(10, 11 * f)}" fill="#dfe8f0" opacity=".75" font-family="Inter" style="paint-order:stroke" stroke="rgba(6,10,17,.7)" stroke-width="3">${ct[0]}</text>`; }
+  const pills = [];
+  for (const ft of FORTS) {
+    const [x0, y0, f] = proj(...P(ft.lon, ft.lat)), sc = Math.max(.9, Math.min(1.5, f)), x = x0 - 12 * sc, y = y0 - 3 * sc;
+    if (x < -40 || y < -40 || x > innerWidth + 40 || y > innerHeight + 40) continue;
+    let own = ft.start, changed = null;
+    for (const c of ft.ch) if (c.t <= T + 1e-6) { own = c[1]; if (c.t > Tprev + 1e-6) changed = c; }
+    const col = OWNER[own].col, hist = [ft.name, ...ft.ch.map(c => `${c[0]}: ${c[2]} (${OWNER[c[1]].label})`)].join('\n');
+    if (changed) {
+      s += `<circle cx="${x}" cy="${y}" r="10" fill="none" stroke="${col}" stroke-width="2">${reduce ? '' : '<animate attributeName="r" values="6;26" dur="1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="1.4s" repeatCount="indefinite"/>'}</circle>`;
+      const lbl = `${ft.name} → ${OWNER[own].label}`, tw = lbl.length * 6.6 + 18;
+      let px = x - tw / 2, py = y - 36;
+      while (pills.some(q => px < q[0] + q[2] + 4 && q[0] < px + tw + 4 && Math.abs(py - q[1]) < 26)) py -= 26;
+      pills.push([px, py, tw]);
+      s += `<g transform="translate(${px},${py})"><rect width="${tw}" height="22" rx="11" fill="rgba(8,12,20,.85)" stroke="${col}" stroke-opacity=".7"/><text x="${tw / 2}" y="15" text-anchor="middle" font-size="11.5" font-weight="600" fill="#fff" font-family="Inter">${lbl}</text></g>`;
+    }
+    s += `<g class="fort" transform="translate(${x},${y}) scale(${sc})"><path d="${FORT_ICON}" fill="${col}" stroke="rgba(6,10,17,.95)" stroke-width="1.1" style="filter:drop-shadow(0 0 5px ${col})"/><title>${hist}</title></g>`;
+  }
+  const ai = cur ? EVENTS.indexOf(cur) : -1;
+  EVENTS.forEach((e, i) => {
+    if (e.inset || e.offmap) return;
+    const [x, y, f] = proj(...P(e.lon, e.lat)), col = COL[e.cat], act = e === cur, past = i < ai;
+    if (act) {
+      const h = 70 * f + 30;
+      s += `<ellipse cx="${x}" cy="${y}" rx="${26 * f}" ry="${26 * f * Math.cos(c.pitch * Math.PI / 180)}" fill="url(#halo)" opacity=".5"/>`;
+      s += `<ellipse cx="${x}" cy="${y}" rx="${10 * f}" ry="${10 * f * Math.cos(c.pitch * Math.PI / 180)}" fill="none" stroke="${col}" stroke-width="2">${reduce ? '' : `<animate attributeName="rx" values="${6 * f};${30 * f}" dur="1.8s" repeatCount="indefinite"/><animate attributeName="ry" values="${6 * f * Math.cos(c.pitch * Math.PI / 180)};${30 * f * Math.cos(c.pitch * Math.PI / 180)}" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="1.8s" repeatCount="indefinite"/>`}</ellipse>`;
+      if (y - h - 54 >= 170 || x + 12 + Math.min(320, e.title.length * 8.2 + 28) <= innerWidth - 320) s += `<rect x="${x - 1.5}" y="${y - h}" width="3" height="${h}" fill="url(#beam)" style="filter:drop-shadow(0 0 6px ${col})"/>`;
+      s += `<circle cx="${x}" cy="${y}" r="5" fill="${col}" stroke="#fff" stroke-width="2" style="filter:drop-shadow(0 0 8px ${col})"/>`;
+      const tw = Math.min(320, e.title.length * 8.2 + 28), lx = Math.min(innerWidth - tw - 12, x + 12), flip = y - h - 54 < 170 && lx + tw > innerWidth - 320, ly = flip ? y + 64 : y - h - 8;
+      s += `<g transform="translate(${lx},${ly - 46})"><rect width="${tw}" height="50" rx="12" fill="rgba(8,12,20,.82)" stroke="${col}" stroke-opacity=".6"/><text x="14" y="21" font-size="14" font-weight="600" fill="#fff" font-family="Inter">${e.title.length > 38 ? e.title.slice(0, 37) + '…' : e.title}</text><text x="14" y="39" font-size="12" fill="#9aa7b4" font-family="Inter">${e.date}</text></g>`;
+    } else {
+      s += `<circle class="hit" data-i="${i}" cx="${x}" cy="${y}" r="${(past ? 3.4 : 3) * Math.max(.8, f)}" fill="${past ? col : 'rgba(6,10,17,.6)'}" stroke="${col}" stroke-width="1.4" opacity="${past ? .95 : .7}" style="filter:drop-shadow(0 0 4px ${col})"><title>${e.date} · ${e.title}</title></circle>`;
+    }
+  });
+  over.innerHTML = s;
+  over.querySelectorAll('.hit').forEach(h => h.addEventListener('click', () => document.getElementById('e-' + EVENTS[+h.dataset.i].id).scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'center'})));
+}
+
+// ---------- HUD ----------
+const yv = document.getElementById('yv'), yl = document.getElementById('yl');
+function setYear(y, label) {
+  if (yv.textContent !== String(y)) { yv.textContent = y; yv.classList.remove('tick'); void yv.offsetWidth; yv.classList.add('tick'); }
+  yl.textContent = label;
+  curYear = y; drawTerritory(y);
+}
+const legend = document.getElementById('legend');
+const toggleLegend = () => legend.classList.toggle('open');
+legend.addEventListener('click', toggleLegend);
+legend.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleLegend(); } });
+const rail = document.getElementById('rail');
+function drawRail() {
+  const w = rail.clientWidth || 600, n = EVENTS.length, xi = i => 6 + i / (n - 1) * (w - 12), ai = cur ? EVENTS.indexOf(cur) : -1;
+  let s = `<line x1="6" x2="${w - 6}" y1="10" y2="10" stroke="rgba(255,255,255,.12)" stroke-width="2" stroke-linecap="round"/>`;
+  if (ai >= 0) s += `<line x1="6" x2="${xi(ai)}" y1="10" y2="10" stroke="url(#rg)" stroke-width="2.5" stroke-linecap="round"/>`;
+  s = `<defs><linearGradient id="rg"><stop offset="0" stop-color="#4da3ff"/><stop offset="1" stop-color="#f2c35b"/></linearGradient></defs>` + s;
+  EVENTS.forEach((e, i) => {
+    if (i === 0 || EVENTS[i - 1].y !== e.y) s += `<text x="${xi(i)}" y="25" font-size="9.5" fill="${cur && cur.y === e.y ? '#fff' : '#6f7c89'}" text-anchor="middle" font-family="Inter">${e.y}</text>`;
+    s += `<circle data-i="${i}" cx="${xi(i)}" cy="10" r="${i === ai ? 5.5 : 3}" fill="${i <= ai ? COL[e.cat] : '#1a2230'}" stroke="${COL[e.cat]}" stroke-width="1.2" style="cursor:pointer${i === ai ? `;filter:drop-shadow(0 0 6px ${COL[e.cat]})` : ''}"><title>${e.date} · ${e.title}</title></circle>`;
+  });
+  rail.innerHTML = s;
+  rail.querySelectorAll('circle[data-i]').forEach(c => c.addEventListener('click', () => document.getElementById('e-' + EVENTS[+c.dataset.i].id).scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'center'})));
+}
+
+// inset
+const ins = document.getElementById('insetsvg');
+ins.setAttribute('viewBox', `0 0 ${INSET.w} ${INSET.h}`); ins.setAttribute('width', INSET.w * 1.1); ins.setAttribute('height', INSET.h * 1.1);
+function drawInset(e) {
+  let s = `<clipPath id="insclip"><rect width="${INSET.w}" height="${INSET.h}" rx="6"/></clipPath><g clip-path="url(#insclip)"><rect width="${INSET.w}" height="${INSET.h}" fill="#0c1d30"/>${INSET_LAND.map(r => `<path d="M${r.map(p => PI_(...p).map(v => v.toFixed(1)).join(',')).join('L')}Z" fill="#1f2a2c" stroke="rgba(200,230,255,.4)" stroke-width=".6"/>`).join('')}</g>`;
+  for (const r of [DANUBE, PRUT]) s += `<path d="M${r.map(p => PI_(...p).join(',')).join('L')}" fill="none" stroke="#3fd3ff" stroke-opacity=".5" stroke-width="1.2"/>`;
+  for (const [n, lo, la] of INSET_PLACES) { const [x, y] = PI_(lo, la); s += `<circle cx="${x}" cy="${y}" r="1.6" fill="#dfe8f0"/><text x="${x + (n === 'Οδησσός' ? -3 : 3)}" y="${y - 3}" text-anchor="${n === 'Οδησσός' ? 'end' : 'start'}" font-size="8" fill="#dfe8f0" font-family="Inter">${n}</text>`; }
+  if (e && e.inset) { const [x, y] = PI_(e.lon, e.lat); s += `<circle cx="${x}" cy="${y}" r="9" fill="${COL[e.cat]}" opacity=".25"/><circle cx="${x}" cy="${y}" r="4" fill="${COL[e.cat]}" stroke="#fff" stroke-width="1.5"/>`; }
+  ins.innerHTML = s;
+  document.getElementById('inset').classList.toggle('show', !!(e && e.inset));
+  document.getElementById('chip').classList.toggle('show', !!(e && e.offmap));
+}
+
+// ---------- scroll driver ----------
+function activateEvent(i) {
+  cur = EVENTS[i]; T = cur.t; Tprev = i > 0 ? EVENTS[i - 1].t : 1814;
+  document.querySelectorAll('.step').forEach(s => s.classList.toggle('on', +s.dataset.i === i));
+  setYear(cur.y, `${cur.date.replace(/ \d{4}$/, '')} · ${cur.place}`);
+  drawRoute(cur); drawInset(cur); drawRail(); fly(camFor(cur));
+}
+function activateYear(y) {
+  clearCards();
+  cur = EVENTS.find(e => e.y === y); const prev = EVENTS.indexOf(cur) - 1; cur = prev >= 0 ? EVENTS[prev] : null; T = Tprev = cur ? cur.t : 1820.99;
+  setYear(y, YT[y] || ''); drawRoute(null); drawInset(null); drawRail(); fly(camFor(EVENTS.find(e => e.y === y), true));
+}
+function clearCards() { document.querySelectorAll('.step.on').forEach(s => s.classList.remove('on')); }
+function activateHero() { clearCards(); cur = null; T = Tprev = 1820.99; drawRoute(null); drawInset(null); drawRail(); setYear(1821, 'Η Ελληνική Επανάσταση'); fly(camFor(null)); }
+// The map follows what the reader is looking at: the card, year heading or hero text with the most of it on screen.
+// When several are equally visible, a card beats a heading, then the one nearest the reading line wins (screen centre; lower on phones, where cards sit below the map).
+const SECS = [...document.querySelectorAll('.hero,.yr,.step')];
+let activeSec = null, peeking = false, scrollQueued = false;
+function contentRect(sec) {
+  if (sec.classList.contains('step')) return sec.querySelector('.card').getBoundingClientRect();
+  let t = Infinity, b = -Infinity;
+  for (const c of sec.children) { const r = c.getBoundingClientRect(); if (r.height) { t = Math.min(t, r.top); b = Math.max(b, r.bottom); } }
+  return {top: t, bottom: b, height: b - t};
+}
+function pickSection() {
+  const vh = innerHeight, line = vh * (isMobile() ? .62 : .5);
+  let best = null, bestVis = -1, bestDist = Infinity;
+  for (const sec of SECS) {
+    const r = contentRect(sec);
+    if (r.bottom < 0 || r.top > vh) continue;
+    const step = sec.classList.contains('step'), bestStep = best && best.classList.contains('step');
+    // a card 90% on screen is being read, so it counts as fully visible
+    const vis = Math.round(Math.min(1, (Math.min(r.bottom, vh) - Math.max(r.top, 0)) / Math.min(r.height, vh * .8) / (step ? .9 : 1)) * 20) / 20;
+    const dist = Math.abs((r.top + r.bottom) / 2 - line);
+    if (vis > bestVis || (vis === bestVis && (step && !bestStep || step === bestStep && dist < bestDist))) { best = sec; bestVis = vis; bestDist = dist; }
+  }
+  return best;
+}
+function syncToScroll() {
+  scrollQueued = false;
+  if (peeking) return;
+  const sec = pickSection();
+  if (!sec || sec === activeSec) return;
+  activeSec = sec;
+  if (sec.classList.contains('step')) activateEvent(+sec.dataset.i);
+  else if (sec.classList.contains('yr')) activateYear(+sec.dataset.y);
+  else activateHero();
+}
+addEventListener('scroll', () => { if (!scrollQueued) { scrollQueued = true; requestAnimationFrame(syncToScroll); } }, {passive: true});
+addEventListener('resize', () => requestAnimationFrame(syncToScroll));
+addEventListener('resize', () => { apply(camFor(cur)); drawRail(); });
+
+apply(camFor(null)); drawTerritory(1814); curYear = 1814; drawRail(); drawInset(null);
+requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.add('go')));
+buildRelief();
+const h0 = location.hash.slice(1), s0 = h0.startsWith('e-') && document.getElementById(h0);
+const pk = h0.startsWith('peek-') && EVENTS.findIndex(e => e.id === h0.slice(5));
+if (pk >= 0 && pk !== false) { peeking = true; activateEvent(pk); cancelAnimationFrame(anim); apply(camFor(cur)); }
+if (s0) { s0.scrollIntoView({block: 'center'}); activateEvent(+s0.dataset.i); cancelAnimationFrame(anim); apply(camFor(cur)); }
+if (!peeking) requestAnimationFrame(syncToScroll);
+}
+
+// «← Άτλας Ιστορίας»: fade to the sea blue, and the home page rises out of the map.
+document.querySelector('.home').addEventListener('click', e => {
+  if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  e.preventDefault();
+  const href = e.currentTarget.href, root = document.documentElement;
+  try { sessionStorage.setItem('atlas-return', '1821'); } catch (_) {}
+  root.classList.remove('arrive', 'go');
+  root.classList.add('leave');
+  setTimeout(() => { location.href = href; }, matchMedia('(prefers-reduced-motion: reduce)').matches ? 300 : 450);
+});
+addEventListener('pageshow', e => { if (e.persisted) document.documentElement.classList.remove('leave'); });
+</script>
+</body>
+</html>

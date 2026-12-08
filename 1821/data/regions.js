@@ -13,7 +13,7 @@ const REGION_ISLES = {
 const CYCLADES = ['Άνδρος', 'Τήνος', 'Μύκονος', 'Σύρος', 'Κέα', 'Κύθνος', 'Σέριφος', 'Σίφνος', 'Μήλος', 'Πάρος', 'Νάξος', 'Αμοργός', 'Ίος', 'Θήρα'];
 // Phases of the war: from (date as taught), legend label, G regions broadly held by the revolutionaries, U regions left
 // uncoloured (mixed, contested, neutral, or without two sources), cyc: Cyclades that joined (the other Cyclades are uncoloured).
-// Everything else is Ottoman. Sources and the reasoning per region: docs/sources.md.
+// Everything else is Ottoman. Sources and the reasoning per region: docs/1821/sources.md.
 const PELOP = ['achaia', 'ilia', 'messinia', 'mani', 'lakonia', 'arkadia', 'argolida', 'korinthia'];
 const CYC_1821 = ['Νάξος', 'Άνδρος', 'Μύκονος', 'Πάρος', 'Κέα', 'Κύθνος', 'Τήνος'];
 const CYC_1822 = [...CYC_1821, 'Σέριφος', 'Σίφνος', 'Αμοργός', 'Ίος', 'Θήρα'];   // also P3–P4: no source reports Ottoman reoccupation

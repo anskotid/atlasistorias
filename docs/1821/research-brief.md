@@ -53,7 +53,7 @@ Fetch pages with WebFetch or WebSearch.
 ## The current entries
 In `data/events.js`. Read only.
 
-The verification already done is in `docs/sources.md`: the «Γεγονότα» table lists the sources already found per event. Reuse them.
+The verification already done is in `docs/1821/sources.md`: the «Γεγονότα» table lists the sources already found per event. Reuse them.
 
 ## Output
 Write a JSON array to the output file named in your task. One object per event:

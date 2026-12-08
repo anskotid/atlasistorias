@@ -1,6 +1,6 @@
 // Key forts and towns, and who held them. Owner codes: O Ottoman (incl. Ibrahim's Egyptian forces), G Greeks, F French expeditionary corps.
 // Each change: [date as taught (Julian), new owner, what happened, optional decimal year when the date is not a day].
-// Every change is checked against two sources: see docs/sources.md.
+// Every change is checked against two sources: see docs/1821/sources.md.
 const OWNER = {
   O: {label: 'Οθωμανοί', col: '#ff5a4e'},
   G: {label: 'Έλληνες', col: '#4da3ff'},

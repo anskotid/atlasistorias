@@ -2,6 +2,8 @@
 
 These rules are for a session that builds another historical event as a scrolling map, in the same style as «1821». Read them all before you start. Where a rule says "ask", ask the user and wait for the answer.
 
+Each story lives in its own folder (`1821/` for the first one), and its records in `docs/<story>/`. Paths like `data/events.js` or `index.html` below are inside the story's folder. Section 10 covers the home page.
+
 ## 1. What the site is
 
 - It is for schools and the general public in Greece. Every visible word is in Greek.
@@ -16,7 +18,7 @@ Settle these with the user first:
 - the date convention, which follows what Greek schools teach for that period (section 3);
 - the 15–30 events to include.
 
-The user writes in English and wants Greek content. Ask before any download, purchase, or account creation. Commit only when asked, and push only when asked. Publish previews as private artifacts.
+The user writes in English and wants Greek content. Ask before any download, purchase, or account creation. Commit only when asked, and push only when asked. The site ships only to GitHub Pages: no artifact copies. Check work on a local server (section 8).
 
 ## 3. Facts and sources (the core rule)
 
@@ -46,9 +48,9 @@ The user writes in English and wants Greek content. Ask before any download, pur
   - Britannica;
   - peer-reviewed articles.
 - **Keep a record of everything:**
-  - `docs/sources.md`: the short names of the sources, and one row per event, fort, border and zone, with status ✓ (confirmed) or ✎ (corrected) and what changed.
-  - `docs/cards.md`: every fact of every card with its two sources, plus the facts left out.
-- **Research in parallel:** split the events into 3 batches of about 9 and give one subagent each. Write the brief once in a file. [research-brief.md](research-brief.md) is the one used for 1821 and works as a template. Each subagent returns JSON with `text`, `why`, `sources`, `claims` (each claim with two sources), `dropped`, and `issues`. Then review every card yourself before it goes in.
+  - `docs/<story>/sources.md`: the short names of the sources, and one row per event, fort, border and zone, with status ✓ (confirmed) or ✎ (corrected) and what changed.
+  - `docs/<story>/cards.md`: every fact of every card with its two sources, plus the facts left out.
+- **Research in parallel:** split the events into 3 batches of about 9 and give one subagent each. Write the brief once in a file. [research-brief.md](1821/research-brief.md) is the one used for 1821 and works as a template. Each subagent returns JSON with `text`, `why`, `sources`, `claims` (each claim with two sources), `dropped`, and `issues`. Then review every card yourself before it goes in.
 
 ## 4. Card content
 
@@ -142,3 +144,21 @@ Before you show the user anything:
 - A "two sources" check finds real errors in many cards: wrong dates, a wrong person, the wrong commander. Plan time for it.
 - A flex label with `white-space:nowrap` can overlap its neighbour. Let labels wrap, or give them their own line.
 - A longer card text breaks the phone layout unless it is clamped. Check on a phone after any change to the text.
+
+## 10. The home page
+
+The home page (`index.html` at the root) lists the stories on a map of Greece. Choosing one plays the dive: the map tilts and zooms into the story's point, the page fades to the sea blue `#0c1d30`, and the story opens from that colour.
+
+When the story is ready, and not before:
+- Add it to `stories.js`: `id`, `label`, `path`, `title`, `years`, `from`/`to`, `where`, `blurb`, `facts`, and the `lon`/`lat` of its point. The home page has no placeholders, so a story goes in only when it is finished.
+- Keep the counts in `facts` true to the story (for 1821: 26 events, 10 forts).
+- Copy from `1821/index.html` into the story's page:
+  - the `atlas-dive` script in `<head>` (the arrival);
+  - the `#veil` div and the `.home` link «← Άτλας Ιστορίας» at the top of the hero;
+  - the «home link» CSS block, the `.home` rule in the phone media query, and the reduced-motion rules;
+  - the click handler on `.home` at the end of the script, with the story's own id in `atlas-return`.
+- The arrival must feel continuous: the veil stays on until the map is first drawn (the `go` class, two frames after the first draw), then fades. Never run heavy work on the main thread at load: 1821 builds its relief in a worker (`reliefPaint`), and anything slow goes in a worker or waits until after the arrival.
+- Add the story's own scripts to `prefetch` in `stories.js`, so the home page fetches them ahead and the story draws as soon as the dive lands. Use the same Google Fonts URL as the other pages, so the fonts are already cached.
+- If the story's point falls outside the home map's box (lon 19.3–29.3, lat 34.8–41.85), ask the user before changing the home map.
+- `assets/greece.svg` is built by `tools/build_home_map.py` from `1821/data/land.js`.
+- Check the dive, the arrival and the way back on desktop and phone, and with reduced motion (only a short fade).
