@@ -2,7 +2,7 @@
 
 # Brief: fuller event cards for the «1821» map
 
-The project is a Greek-language scrolling map of the Greek Revolution, made for schools and the public, at `/Users/anskotid/projects/atlasistorias/`.
+The project is a Greek-language scrolling map of the Greek Revolution, made for schools and the public; this repository.
 Each event card has a short `text` of 1–3 sentences. The goal is to make the cards less shallow.
 
 ## What to write for each event id you are given
@@ -30,7 +30,7 @@ Each event card has a short `text` of 1–3 sentences. The goal is to make the c
 - Don't contradict the date, place, title or people of the current entry. If you find one wrong, report it under `issues`; don't change it yourself.
 
 ## Sources: local copies (grep them; Python must run with `-I`)
-All paths are under `/private/tmp/claude-501/s/901390180211/scratchpad/`.
+All paths are under a local folder of downloaded sources (not in the repository).
 
 | File | Short name | What it is |
 |---|---|---|
@@ -51,9 +51,9 @@ Fetch pages with WebFetch or WebSearch.
 - Wikipedia: Greek or English, at most one source per claim.
 
 ## The current entries
-In `/Users/anskotid/projects/atlasistorias/data/events.js`. Read only.
+In `data/events.js`. Read only.
 
-The verification already done is in `/Users/anskotid/projects/atlasistorias/docs/sources.md`: the «Γεγονότα» table lists the sources already found per event. Reuse them.
+The verification already done is in `docs/sources.md`: the «Γεγονότα» table lists the sources already found per event. Reuse them.
 
 ## Output
 Write a JSON array to the output file named in your task. One object per event:
