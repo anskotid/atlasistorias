@@ -51,4 +51,4 @@ The land regions of the 1821–1829 zones are unions of today's municipalities: 
 
 ## Status
 
-Every event, fort, border and control zone is checked against two sources (`docs/sources.md`, `docs/cards.md`). Control-zone outlines use today's municipal borders as a documented stand-in, and the page says so. The page still shows the «Μακέτα» notice in the hero.
+Every event, fort, border and control zone is checked against two sources (`docs/sources.md`, `docs/cards.md`). Control-zone outlines use today's municipal borders as a documented stand-in, and the page says so.
