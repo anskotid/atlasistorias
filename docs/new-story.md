@@ -153,11 +153,11 @@ When the story is ready, and not before:
 - Add it to `stories.js`: `id`, `label`, `path`, `title`, `years`, `from`/`to`, `where`, `blurb`, `facts`, and the `lon`/`lat` of its point. The home page has no placeholders, so a story goes in only when it is finished.
 - Keep the counts in `facts` true to the story (for 1821: 26 events, 10 forts).
 - Copy from `1821/index.html` into the story's page:
-  - the `atlas-dive` script in `<head>` (the arrival);
+  - the `atlas-dive` script in `<head>` (the arrival, with its `pagereveal` listener);
   - the `#veil` div and the `.home` link «← Άτλας Ιστορίας» at the top of the hero;
   - the «home link» CSS block, the `.home` rule in the phone media query, and the reduced-motion rules;
   - the click handler on `.home` at the end of the script, with the story's own id in `atlas-return`.
-- The arrival must feel continuous: the veil stays on until the map is first drawn (the `go` class, two frames after the first draw), then fades. Never run heavy work on the main thread at load: 1821 builds its relief in a worker (`reliefPaint`), and anything slow goes in a worker or waits until after the arrival.
+- The arrival must feel continuous. Where the browser has cross-page view transitions (Chrome, Edge, Safari 18.2+), `@view-transition{navigation:auto}` and the `pagereveal` listener (class `vt`) let the dive's last frame dissolve straight into the story, with no veil. Elsewhere the sea-blue veil stays on until the map is first drawn (the `go` class, two frames after the first draw), then fades. Copy both, with the `vtout`/`vtin` keyframes. Never run heavy work on the main thread at load: 1821 builds its relief in a worker (`reliefPaint`), and anything slow goes in a worker or waits until after the arrival.
 - Add the story's own scripts to `prefetch` in `stories.js`, so the home page fetches them ahead and the story draws as soon as the dive lands. Use the same Google Fonts URL as the other pages, so the fonts are already cached.
 - If the story's point falls outside the home map's box (lon 19.3–29.3, lat 34.8–41.85), ask the user before changing the home map.
 - `assets/greece.svg` is built by `tools/build_home_map.py` from `1821/data/land.js`.

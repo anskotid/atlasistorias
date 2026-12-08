@@ -11,7 +11,10 @@
   try {
     if (sessionStorage.getItem('atlas-return')) {
       const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-      document.documentElement.classList.add(reduce ? 'fading' : 'diving', 'instant');
+      const root = document.documentElement;
+      root.classList.add(reduce ? 'fading' : 'diving', 'instant');
+      // With a cross-page view transition the story's last frame blends in, so no veil is needed.
+      addEventListener('pagereveal', e => { if (e.viewTransition) root.classList.add('vt'); }, {once: true});
     }
   } catch (e) {}
 </script>
@@ -92,6 +95,10 @@
   html.rising #veil{transition:opacity .55s ease}
   html.rising .ui{transition:opacity .5s ease .75s}
   html.instant *{transition:none!important}
+  /* cross-page view transitions (Chrome, Edge, Safari 18.2+): no blank frame between the pages */
+  @view-transition{navigation:auto}
+  html.vt #veil{display:none}
+  html.vt::view-transition-old(root),html.vt::view-transition-new(root){animation-duration:.6s}
 
   /* phones, and short landscape screens */
   @media (max-width:820px),(max-height:560px){
@@ -120,6 +127,7 @@
   @media (prefers-reduced-motion:reduce){
     .pt::before{animation:none;opacity:.6;transform:scale(1.4)}
     .card.moves{transition:opacity .2s}
+    html.vt::view-transition-old(root),html.vt::view-transition-new(root){animation-duration:.25s}
   }
 </style>
 </head>
@@ -244,8 +252,12 @@
     busy = true;
     try { sessionStorage.setItem('atlas-dive', s.id); } catch (e) {}
     root.classList.remove('rising');
-    root.classList.add(reduce.matches ? 'fading' : 'diving');
-    setTimeout(() => { location.href = s.path; }, reduce.matches ? 320 : 1250);
+    // With cross-page view transitions the story takes over from the dive's last frame, so there is no
+    // veil and the page leaves just before the zoom ends. Without them, fade to the sea blue first.
+    const vt = 'PageSwapEvent' in window;
+    root.classList.toggle('vt', vt);
+    if (!(vt && reduce.matches)) root.classList.add(reduce.matches ? 'fading' : 'diving');
+    setTimeout(() => { location.href = s.path; }, reduce.matches ? (vt ? 0 : 320) : (vt ? 1100 : 1250));
   }
 
   // Rise back out of the map: after «← Άτλας Ιστορίας» in a story, or the browser's back button.
