@@ -1,0 +1,588 @@
+[
+  {
+    "id": "loule",
+    "claim": "Νίκη στις Σαράντα Εκκλησιές (Kirk Kilisse) 9–11 Οκτ. 1912 π.ημ. (22–24 Οκτ. ν.ημ.)",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "Encyclopaedia Britannica 12th/13th ed. vol. 30 (1922/1926), 'Balkan Wars, 1912-13' (C. E. Callwell), Wikisource",
+        "where": "https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Balkan_Wars,_1912%E2%80%9313 (Bulgarian campaign in Thrace)",
+        "quote": "from the 22nd to the 24th was engaged with the enemy about Seliolu... On that same day the III. Army entered Kirk Kilisse"
+      },
+      {
+        "name": "Wikipedia 'Battle of Kirk Kilisse' (cites Hall 2000; Erickson 2003)",
+        "where": "https://en.wikipedia.org/wiki/Battle_of_Kirk_Kilisse",
+        "quote": "22–24 October 1912"
+      }
+    ],
+    "note": "Ashmead-Bartlett p. 88 dates the capture of the town to the night of 22 Oct / morning of 23 Oct (Greg.); the battle as a whole 22–24 Oct is consistent."
+  },
+  {
+    "id": "loule",
+    "claim": "Ο οθωμανικός στρατός εγκαταλείπει την πόλη (Σαράντα Εκκλησιές)",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "E. Ashmead-Bartlett, With the Turks in Thrace (1913), archive.org withturksinthrac00ashmuoft",
+        "where": "https://archive.org/details/withturksinthrac00ashmuoft p. 90",
+        "quote": "Kirk Kilisse had been captured, its garrison routed and put to hopeless flight"
+      },
+      {
+        "name": "Encyclopaedia Britannica 12th/13th ed. vol. 30 (1922/1926), 'Balkan Wars, 1912-13' (C. E. Callwell), Wikisource",
+        "where": "https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Balkan_Wars,_1912%E2%80%9313",
+        "quote": "encounter battles at Seliolu and Kirk Kilisse, in which they were heavily defeated. They retreated in confusion"
+      }
+    ]
+  },
+  {
+    "id": "loule",
+    "claim": "Η Αδριανούπολη μένει αποκλεισμένη / πολιορκημένη",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "Encyclopaedia Britannica 12th/13th ed. vol. 30 (1922/1926), 'Balkan Wars, 1912-13' (C. E. Callwell), Wikisource",
+        "where": "https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Balkan_Wars,_1912%E2%80%9313",
+        "quote": "In the meantime, the Bulgarian II. Army had invested Adrianople"
+      },
+      {
+        "name": "J. G. Schurman, The Balkan Wars 1912-1913 (1914), Project Gutenberg #11676",
+        "where": "https://www.gutenberg.org/ebooks/11676 (ch. 'The Collapse of Turkey')",
+        "quote": "The city of Adrianople, though closely besieged by the Bulgarians, still held out"
+      }
+    ]
+  },
+  {
+    "id": "loule",
+    "claim": "Νίκη στο Λουλέ Μπουργκάς· η μάχη τελειώνει 20 Οκτ. π.ημ. (2 Νοεμ. ν.ημ.)",
+    "verdict": "corrected",
+    "corrected_claim": "Νίκη στο Λουλέ Μπουργκάς: κύριες μάχες 15–17 Οκτ. π.ημ. (28–30 Οκτ. ν.ημ.)· οι Οθωμανοί αποχωρούν από το πεδίο το πρωί της 18 Οκτ. π.ημ. (31 Οκτ. ν.ημ.). Η λήξη 20 Οκτ./2 Νοεμ. στηρίζεται μόνο στη Wikipedia.",
+    "sources": [
+      {
+        "name": "E. Ashmead-Bartlett, With the Turks in Thrace (1913), archive.org withturksinthrac00ashmuoft",
+        "where": "https://archive.org/details/withturksinthrac00ashmuoft p. 287",
+        "quote": "when the Turks left the battlefield on the morning of Thursday, October 31st"
+      },
+      {
+        "name": "Encyclopaedia Britannica 12th/13th ed. vol. 30 (1922/1926), 'Balkan Wars, 1912-13' (C. E. Callwell), Wikisource",
+        "where": "https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Balkan_Wars,_1912%E2%80%9313",
+        "quote": "Severe fighting took place on the 28th, 29th, and 30th... Nazim Pasha... thereupon ordered a general retreat"
+      },
+      {
+        "name": "N. & C. R. Buxton, With the Bulgarian Staff (1913), archive.org withbulgariansta00buxt",
+        "where": "https://archive.org/details/withbulgariansta00buxt p. 108",
+        "quote": "fought the great battle at Lule Burgas, lasting five days"
+      }
+    ],
+    "note": "Bulgarian victory itself confirmed by all three. Carnegie p. 57 also dates Lule Bourgas to 'October 31'. Wikipedia gives 28 Oct–2 Nov (Greg.); no read source gives 2 Nov."
+  },
+  {
+    "id": "loule",
+    "claim": "Οι Οθωμανοί υποχωρούν στη γραμμή της Τσατάλτζας, τελευταία άμυνα πριν από την Κωνσταντινούπολη",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "Encyclopaedia Britannica 12th/13th ed. vol. 30 (1922/1926), 'Balkan Wars, 1912-13' (C. E. Callwell), Wikisource",
+        "where": "https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Balkan_Wars,_1912%E2%80%9313",
+        "quote": "his troops fell back to the Chatalja Lines, covering Constantinople"
+      },
+      {
+        "name": "J. G. Schurman, The Balkan Wars 1912-1913 (1914), Project Gutenberg #11676",
+        "where": "https://www.gutenberg.org/ebooks/11676 (ch. 'Bulgarian Military Operations')",
+        "quote": "had reached the Chataldja line of fortifications. Only twenty-five miles beyond lay Constantinople"
+      }
+    ]
+  },
+  {
+    "id": "loule",
+    "claim": "Η βουλγαρική επίθεση της 4–5 Νοεμ. π.ημ. (17–18 Νοεμ. ν.ημ.) αποκρούεται",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "Encyclopaedia Britannica 12th/13th ed. vol. 30 (1922/1926), 'Balkan Wars, 1912-13' (C. E. Callwell), Wikisource",
+        "where": "https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Balkan_Wars,_1912%E2%80%9313",
+        "quote": "delivered an assault upon them on Nov. 17. The attack was repulsed at all points with heavy loss"
+      },
+      {
+        "name": "E. Ashmead-Bartlett, With the Turks in Thrace (1913), archive.org withturksinthrac00ashmuoft",
+        "where": "https://archive.org/details/withturksinthrac00ashmuoft pp. 247, 277",
+        "quote": "the Bulgarian attack on the lines of Chataldja did not begin until November 17th, and that it was then easily repulsed"
+      },
+      {
+        "name": "E. Ashmead-Bartlett, With the Turks in Thrace (1913), archive.org withturksinthrac00ashmuoft",
+        "where": "https://archive.org/details/withturksinthrac00ashmuoft p. 277",
+        "quote": "Throughout Monday, November 18th, the Bulgarians continued to shell"
+      }
+    ]
+  },
+  {
+    "id": "loule",
+    "claim": "Χολέρα στον βουλγαρικό στρατό",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "W. H. Crawfurd Price, The Balkan Cockpit (1914), archive.org balkancockpitpol00pricuoft",
+        "where": "https://archive.org/details/balkancockpitpol00pricuoft p. 198",
+        "quote": "Her army was thoroughly fatigued and contaminated by cholera"
+      },
+      {
+        "name": "N. & C. R. Buxton, With the Bulgarian Staff (1913), archive.org withbulgariansta00buxt",
+        "where": "https://archive.org/details/withbulgariansta00buxt pp. 108–109",
+        "quote": "at the end they succumbed to dysentery and something very like cholera"
+      }
+    ],
+    "note": "Ashmead-Bartlett p. 230 and Gibbs & Grant describe cholera mainly among the Ottoman troops."
+  },
+  {
+    "id": "loule",
+    "claim": "Η αποτυχία στην Τσατάλτζα οδηγεί στην ανακωχή της 20 Νοεμ. π.ημ. (3 Δεκ. ν.ημ.) 1912",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "W. H. Crawfurd Price, The Balkan Cockpit (1914), archive.org balkancockpitpol00pricuoft",
+        "where": "https://archive.org/details/balkancockpitpol00pricuoft p. 198",
+        "quote": "the three days' unsuccessful attack on Tchataldja... but on 3rd December concluded an armistice with the Porte"
+      },
+      {
+        "name": "Encyclopaedia Britannica 12th/13th ed. vol. 30 (1922/1926), 'Balkan Wars, 1912-13' (C. E. Callwell), Wikisource",
+        "where": "https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Balkan_Wars,_1912%E2%80%9313",
+        "quote": "Operations in Thrace now came to a standstill for a fortnight, and then, on Dec. 3, an armistice was signed"
+      }
+    ]
+  },
+  {
+    "id": "koumanovo",
+    "claim": "Ο Ράντομιρ Πούτνικ αρχηγός του σερβικού γενικού επιτελείου (ουσιαστικός διοικητής)",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "Encyclopaedia Britannica 1922, 'Putnik, Radomir', Wikisource",
+        "where": "https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/Putnik,_Radomir",
+        "quote": "appointed general and chief of the general staff... responsible for the rapid success of the Serbian arms at Kumanovo"
+      },
+      {
+        "name": "Wikipedia 'Battle of Kumanovo' (cites Radonjić 2012)",
+        "where": "https://en.wikipedia.org/wiki/Battle_of_Kumanovo",
+        "quote": "On 20 October the First Army received the order of Chief of Staff Radomir Putnik"
+      }
+    ],
+    "note": "EB 1922 says he was made voivode and commander-in-chief on the outbreak of war; Wikipedia says the promotion came after the victories. 'Chief of the general staff' is safe."
+  },
+  {
+    "id": "koumanovo",
+    "claim": "Η οθωμανική Στρατιά του Βαρδάρη υπό τον Ζεκί πασά επιτίθεται πρώτη κοντά στο Κουμάνοβο, 10 Οκτ. π.ημ. (23 Οκτ. ν.ημ.)",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "W. H. Crawfurd Price, The Balkan Cockpit (1914), archive.org balkancockpitpol00pricuoft",
+        "where": "https://archive.org/details/balkancockpitpol00pricuoft pp. 69–70",
+        "quote": "Zeki Pacha... on the following morning engaged the Servians over their entire front"
+      },
+      {
+        "name": "Encyclopaedia Britannica 12th/13th ed. vol. 30 (1922/1926), 'Balkan Wars, 1912-13' (C. E. Callwell), Wikisource",
+        "where": "https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Balkan_Wars,_1912%E2%80%9313",
+        "quote": "taken up a position, where it was attacked by the Turks on the following day [23rd] but succeeded in holding its ground"
+      }
+    ]
+  },
+  {
+    "id": "koumanovo",
+    "claim": "Οι Σέρβοι κρατούν τις θέσεις τους",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "Encyclopaedia Britannica 12th/13th ed. vol. 30 (1922/1926), 'Balkan Wars, 1912-13' (C. E. Callwell), Wikisource",
+        "where": "https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Balkan_Wars,_1912%E2%80%9313",
+        "quote": "attacked by the Turks on the following day but succeeded in holding its ground"
+      },
+      {
+        "name": "Wikipedia 'Battle of Kumanovo' (cites Ratković, Đurišić & Skoko 1972)",
+        "where": "https://en.wikipedia.org/wiki/Battle_of_Kumanovo",
+        "quote": "the Ottoman attack on 23 October was unsuccessful"
+      }
+    ],
+    "note": "Price p. 71 says the first day went in the Turks' favour, though the Serbian line was not broken."
+  },
+  {
+    "id": "koumanovo",
+    "claim": "Την επόμενη μέρα σερβική αντεπίθεση· οι Οθωμανοί υποχωρούν άτακτα προς τα νότια",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "W. H. Crawfurd Price, The Balkan Cockpit (1914), archive.org balkancockpitpol00pricuoft",
+        "where": "https://archive.org/details/balkancockpitpol00pricuoft p. 74",
+        "quote": "(24th October)... It was the turn of the Serbs to assume the offensive... the troops of the 7th Army Corps flew pell-mell"
+      },
+      {
+        "name": "Encyclopaedia Britannica 12th/13th ed. vol. 30 (1922/1926), 'Balkan Wars, 1912-13' (C. E. Callwell), Wikisource",
+        "where": "https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Balkan_Wars,_1912%E2%80%9313",
+        "quote": "a general action ensued in which the Ottoman troops were signally defeated. They fled southwards, evacuating Üsküb"
+      }
+    ]
+  },
+  {
+    "id": "koumanovo",
+    "claim": "Οι Σέρβοι μπαίνουν στα Σκόπια και αργότερα στο Μοναστήρι",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "Ιστορία ΣΤ′ Δημοτικού (σχολικό εγχειρίδιο)",
+        "where": "PDF σ. 133 (local st.txt)",
+        "quote": "οι Σέρβοι κατέκτησαν τα Σκόπια και το Μοναστήρι"
+      },
+      {
+        "name": "Encyclopaedia Britannica 12th/13th ed. vol. 30 (1922/1926), 'Balkan Wars, 1912-13' (C. E. Callwell), Wikisource",
+        "where": "https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Balkan_Wars,_1912%E2%80%9313",
+        "quote": "evacuating Üsküb... The victory of Monastir proved to be decisive"
+      },
+      {
+        "name": "J. G. Schurman, The Balkan Wars 1912-1913 (1914), Project Gutenberg #11676",
+        "where": "https://www.gutenberg.org/ebooks/11676 (ch. 'Serb Military Operations')",
+        "quote": "defeated the enemy in two great engagements, the one at Prilip and the other at Monastir"
+      }
+    ]
+  },
+  {
+    "id": "koumanovo",
+    "claim": "Η νίκη δίνει στη Σερβία τη βόρεια Μακεδονία",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "J. G. Schurman, The Balkan Wars 1912-1913 (1914), Project Gutenberg #11676",
+        "where": "https://www.gutenberg.org/ebooks/11676 (ch. 'Serb Military Operations')",
+        "quote": "the Servian armies advanced through old Servia into northern and central Macedonia"
+      },
+      {
+        "name": "Carnegie Endowment, Report of the International Commission ... Balkan Wars (1914)",
+        "where": "p. 171",
+        "quote": "Uskub, Koumanovo, Tetovo, Gostivar, in a word the whole northeast corner of Macedonia, was to feel the first brunt of Serbization"
+      }
+    ]
+  },
+  {
+    "id": "albania",
+    "claim": "Ανακήρυξη ανεξαρτησίας στον Αυλώνα 15 Νοεμ. π.ημ. (28 Νοεμ. ν.ημ.) 1912 από συνέλευση με επικεφαλής τον Ισμαήλ Κεμάλ",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "Encyclopaedia Britannica 1922 (12th ed.), 'Albania', Wikisource",
+        "where": "https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/Albania",
+        "quote": "proceeded on horseback to Valona and summoned there an assembly... On Nov. 28 1912... a formal proclamation of independence was issued"
+      },
+      {
+        "name": "Wikipedia 'Albanian Declaration of Independence' (cites Pollo & Puto)",
+        "where": "https://en.wikipedia.org/wiki/Albanian_Declaration_of_Independence",
+        "quote": "Independent Albania was proclaimed in Vlorë on 28 November 1912"
+      },
+      {
+        "name": "J. G. Schurman, The Balkan Wars 1912-1913 (1914), Project Gutenberg #11676",
+        "where": "https://www.gutenberg.org/ebooks/11676 (ch. 'The Problem of Albania')",
+        "quote": "at Valona from the lips of Ismail Kemal Bey, the head of the provisional government"
+      }
+    ]
+  },
+  {
+    "id": "albania",
+    "claim": "Στήριξη από Αυστροουγγαρία και Ιταλία",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "Encyclopaedia Britannica 1922 (12th ed.), 'Albania', Wikisource",
+        "where": "https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/Albania",
+        "quote": "After consulting with the Governments of Austria-Hungary and Italy, the two Powers interested in the maintenance of an integral Albania"
+      },
+      {
+        "name": "J. G. Schurman, The Balkan Wars 1912-1913 (1914), Project Gutenberg #11676",
+        "where": "https://www.gutenberg.org/ebooks/11676 (ch. 'The Problem of Albania')",
+        "quote": "set off as an independent nation by the Great Powers at the instigation of Austria-Hungary with the support of Italy"
+      }
+    ]
+  },
+  {
+    "id": "albania",
+    "claim": "Τον Δεκέμβριο η Διάσκεψη των Πρέσβεων στο Λονδίνο δέχεται αλβανικό κράτος",
+    "verdict": "corrected",
+    "corrected_claim": "Στις 7 Δεκεμβρίου π.ημ. (20 Δεκεμβρίου ν.ημ.) 1912 η Διάσκεψη των Πρέσβεων στο Λονδίνο δέχεται κατ' αρχήν αυτόνομη Αλβανία (υπό την επικυριαρχία του σουλτάνου και την εποπτεία των Δυνάμεων)· όχι ακόμη ανεξάρτητο κράτος.",
+    "sources": [
+      {
+        "name": "Encyclopaedia Britannica 1922 (12th ed.), 'Albania', Wikisource",
+        "where": "https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/Albania",
+        "quote": "A conference of ambassadors was assembled in London, and on Dec. 20 the principle of Albanian autonomy was admitted"
+      },
+      {
+        "name": "The Spectator, 28 Dec 1912, p. 1",
+        "where": "https://archive.spectator.co.uk/article/28th-december-1912/1/on-friday-week-the-third-meeting-of-the-ambassador",
+        "quote": "the autonomous Albania was to be under the suzerainty of the Sultan and under the supervision of the Great Powers"
+      }
+    ]
+  },
+  {
+    "id": "albania",
+    "claim": "Τον Ιούλιο 1913 αναγνωρίζεται ως ανεξάρτητο ηγεμονικό κράτος",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "Encyclopaedia Britannica 1922 (12th ed.), 'Albania', Wikisource",
+        "where": "https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/Albania",
+        "quote": "On July 29 1913 it was agreed to recognize her as a sovereign independent state... A foreign prince was to be chosen"
+      },
+      {
+        "name": "Hansard, HC Deb 12 Aug 1913, Sir E. Grey",
+        "where": "https://api.parliament.uk/historic-hansard/commons/1913/aug/12/war-in-balkans-statement-by-sir-edward",
+        "quote": "to set up an autonomous State, eventually under a Prince selected by the great Powers"
+      }
+    ],
+    "note": "29 July 1913 Greg. = 16 July Julian. Grey (Aug 1913) still says 'autonomous State'; EB says 'sovereign independent state under perpetual neutrality'."
+  },
+  {
+    "id": "albania",
+    "claim": "Τα σύνορα ορίζονται από τις Μεγάλες Δυνάμεις",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "Encyclopaedia Britannica 1922 (12th ed.), 'Albania', Wikisource",
+        "where": "https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/Albania",
+        "quote": "The allies agreed to leave to the Great Powers the task of delimitating the frontiers and defining the status of Albania"
+      },
+      {
+        "name": "Hansard, HC Deb 12 Aug 1913, Sir E. Grey",
+        "where": "https://api.parliament.uk/historic-hansard/commons/1913/aug/12/war-in-balkans-statement-by-sir-edward",
+        "quote": "agreement for the delimitation... of the southern and south-eastern frontiers of Albania, which will complete the whole frontiers"
+      }
+    ]
+  },
+  {
+    "id": "albania",
+    "claim": "Η Σερβία χάνει την έξοδο στην Αδριατική",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "J. G. Schurman, The Balkan Wars 1912-1913 (1914), Project Gutenberg #11676",
+        "where": "https://www.gutenberg.org/ebooks/11676 (ch. 'The Problem of Albania')",
+        "quote": "a sort of compensation to Servia for her loss of an Adriatic outlet"
+      },
+      {
+        "name": "Carnegie Endowment, Report of the International Commission ... Balkan Wars (1914)",
+        "where": "p. 62",
+        "quote": "third, because Servia had lost the Adriatic littoral while Bulgaria had acquired Thrace"
+      }
+    ],
+    "note": "The Spectator 28 Dec 1912 adds that Serbia was guaranteed only commercial access to an Albanian port."
+  },
+  {
+    "id": "adrianoupoli",
+    "claim": "Πολιορκία από τα τέλη Οκτωβρίου 1912",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "Encyclopaedia Britannica 12th/13th ed. vol. 30 (1922/1926), 'Balkan Wars, 1912-13' (C. E. Callwell), Wikisource",
+        "where": "https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Balkan_Wars,_1912%E2%80%9313",
+        "quote": "In the meantime [Lule Burgas, 28–30 Oct Greg.], the Bulgarian II. Army had invested Adrianople"
+      },
+      {
+        "name": "J. G. Schurman, The Balkan Wars 1912-1913 (1914), Project Gutenberg #11676",
+        "where": "https://www.gutenberg.org/ebooks/11676 (ch. 'The Collapse of Turkey')",
+        "quote": "The city of Adrianople, though closely besieged by the Bulgarians, still held out"
+      }
+    ]
+  },
+  {
+    "id": "adrianoupoli",
+    "claim": "Ανακωχή τον Νοέμβριο 1912 (20 Νοεμ. π.ημ. / 3 Δεκ. ν.ημ.)",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "Encyclopaedia Britannica 12th/13th ed. vol. 30 (1922/1926), 'Balkan Wars, 1912-13' (C. E. Callwell), Wikisource",
+        "where": "https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Balkan_Wars,_1912%E2%80%9313",
+        "quote": "on Dec. 3, an armistice was signed between Bulgaria, Serbia and Montenegro... and Turkey"
+      },
+      {
+        "name": "W. H. Crawfurd Price, The Balkan Cockpit (1914), archive.org balkancockpitpol00pricuoft",
+        "where": "https://archive.org/details/balkancockpitpol00pricuoft p. 198",
+        "quote": "on 3rd December concluded an armistice with the Porte on behalf of herself, Servia and Montenegro"
+      }
+    ]
+  },
+  {
+    "id": "adrianoupoli",
+    "claim": "Πραξικόπημα των Νεοτούρκων (Ενβέρ, επιδρομή στην Υψηλή Πύλη) 10 Ιαν. π.ημ. (23 Ιαν. ν.ημ.) 1913",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "Encyclopaedia Britannica 12th/13th ed. vol. 30 (1922/1926), 'Balkan Wars, 1912-13' (C. E. Callwell), Wikisource",
+        "where": "https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Balkan_Wars,_1912%E2%80%9313",
+        "quote": "a military coup d'état having been carried out on Jan. 23 at Constantinople... Nazim Pasha, the commander-in-chief, was murdered"
+      },
+      {
+        "name": "J. G. Schurman, The Balkan Wars 1912-1913 (1914), Project Gutenberg #11676",
+        "where": "https://www.gutenberg.org/ebooks/11676 (ch. 'The Collapse of Turkey')",
+        "quote": "Nazim Pasha, murdered through an uprising of the Young Turk party executed by Enver Bey"
+      },
+      {
+        "name": "Wikipedia '1913 Ottoman coup d'état'",
+        "where": "https://en.wikipedia.org/wiki/1913_Ottoman_coup_d%27%C3%A9tat",
+        "quote": "Bab-ı Âli baskını ... 23 January"
+      }
+    ],
+    "note": "Schurman gives only 'In January'; the exact date rests on EB and Wikipedia."
+  },
+  {
+    "id": "adrianoupoli",
+    "claim": "Μετά το πραξικόπημα ο πόλεμος ξαναρχίζει (21 Ιαν. π.ημ. / 3 Φεβρ. ν.ημ. 1913)",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "Encyclopaedia Britannica 12th/13th ed. vol. 30 (1922/1926), 'Balkan Wars, 1912-13' (C. E. Callwell), Wikisource",
+        "where": "https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Balkan_Wars,_1912%E2%80%9313",
+        "quote": "The military Govt. ... denounced the armistice within a few days, and hostilities were resumed on Feb. 3"
+      },
+      {
+        "name": "The Spectator, 1 Feb 1913, 'News of the Week'",
+        "where": "https://archive.spectator.co.uk/article/1st-february-1913/1/news-of-the-week",
+        "quote": "notice given by them to Turkey that hostilities will be renewed at all points at seven o'clock on Monday evening"
+      }
+    ],
+    "note": "Monday = 3 Feb 1913 (Greg.). The Spectator ties the breakdown to 'the revolution in Turkey'."
+  },
+  {
+    "id": "adrianoupoli",
+    "claim": "Τελική επίθεση από 11 Μαρτ. π.ημ. (24 Μαρτ. ν.ημ.) 1913",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "Encyclopaedia Britannica 12th/13th ed. vol. 30 (1922/1926), 'Balkan Wars, 1912-13' (C. E. Callwell), Wikisource",
+        "where": "https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Balkan_Wars,_1912%E2%80%9313",
+        "quote": "A preliminary intensive bombardment of the works was carried out on March 24, and that night the whole of the advanced line... was stormed"
+      },
+      {
+        "name": "Wikipedia 'Siege of Adrianople (1912–1913)'",
+        "where": "https://en.wikipedia.org/wiki/Siege_of_Adrianople_(1912%E2%80%931913)",
+        "quote": "On 24 March 1913, the external fortifications began to be captured"
+      }
+    ]
+  },
+  {
+    "id": "adrianoupoli",
+    "claim": "Ο Μεχμέτ Σουκρή πασάς παραδίδεται στους Βουλγάρους 13 Μαρτ. π.ημ. (26 Μαρτ. ν.ημ.), με σερβική βοήθεια",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "Carnegie Endowment, Report of the International Commission ... Balkan Wars (1914)",
+        "where": "p. 345 (Appendix, deposition of Gen. Vasov)",
+        "quote": "His army took Adrianople by assault on March 13/26... I had to hand Choukri Pasha over to General Ivanov"
+      },
+      {
+        "name": "Encyclopaedia Britannica 12th/13th ed. vol. 30 (1922/1926), 'Balkan Wars, 1912-13' (C. E. Callwell), Wikisource",
+        "where": "https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Balkan_Wars,_1912%E2%80%9313",
+        "quote": "about mid-day on the 26th, the Turkish commandant surrendered unconditionally"
+      },
+      {
+        "name": "J. G. Schurman, The Balkan Wars 1912-1913 (1914), Project Gutenberg #11676",
+        "where": "https://www.gutenberg.org/ebooks/11676 (ch. 'The Collapse of Turkey')",
+        "quote": "pressed by the Bulgarians with the aid of 60,000 Servian troops. It was taken by storm on March 26"
+      }
+    ]
+  },
+  {
+    "id": "elli",
+    "claim": "Ανακωχή Οθωμανών–Βουλγαρίας (–Σερβίας–Μαυροβουνίου) 20 Νοεμ. π.ημ. (3 Δεκ. ν.ημ.) 1912, που η Ελλάδα δεν υπέγραψε",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "Encyclopaedia Britannica 12th/13th ed. vol. 30 (1922/1926), 'Balkan Wars, 1912-13' (C. E. Callwell), Wikisource",
+        "where": "https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Balkan_Wars,_1912%E2%80%9313",
+        "quote": "on Dec. 3, an armistice was signed between Bulgaria, Serbia and Montenegro... and Turkey, Greece being no party to it"
+      },
+      {
+        "name": "W. H. Crawfurd Price, The Balkan Cockpit (1914), archive.org balkancockpitpol00pricuoft",
+        "where": "https://archive.org/details/balkancockpitpol00pricuoft p. 198",
+        "quote": "on 3rd December concluded an armistice with the Porte on behalf of herself, Servia and Montenegro. Thus, while her allies rested, Greece continued"
+      }
+    ]
+  },
+  {
+    "id": "skodra",
+    "claim": "Την άμυνα της Σκόδρας διοικεί σε όλη την πολιορκία ο Εσάτ πασάς (Τοπτάνι)",
+    "verdict": "corrected",
+    "corrected_claim": "Την άμυνα της Σκόδρας οργανώνει και διευθύνει ο Οθωμανός διοικητής Χασάν Ριζά πασάς (Hasan Rıza)· ο Εσάτ πασάς φτάνει με ενισχύσεις τον Οκτώβριο 1912. Στα τέλη Ιανουαρίου 1913 ο Χασάν Ριζά δολοφονείται (ύποπτος ο Εσάτ) και ο Εσάτ αναλαμβάνει τη διοίκηση· αυτός παραδίδει την πόλη τον Απρίλιο 1913.",
+    "sources": [
+      {
+        "name": "M. E. Durham, The Struggle for Scutari (1914), archive.org struggleforscuta00durhuoft",
+        "where": "https://archive.org/details/struggleforscuta00durhuoft p. 145",
+        "quote": "The new Vali, Hussein Riza Bey... As military commandant... it is primarily to him and his splendid plan of fortification"
+      },
+      {
+        "name": "M. E. Durham, The Struggle for Scutari (1914), archive.org struggleforscuta00durhuoft",
+        "where": "https://archive.org/details/struggleforscuta00durhuoft p. 254",
+        "quote": "At the beginning of February came the news that Hussein Riza Bey was dead—shot, said some, by discontented soldiers. Others accused Essad"
+      },
+      {
+        "name": "Encyclopaedia Britannica 1922 (12th ed.), 'Essad' (F. C. Endres), Wikisource",
+        "where": "https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/Essad",
+        "quote": "the town commandant, Hasan Riza... was the soul of the defence of Scutari; and... Essad had him assassinated on Jan. 13 1913"
+      },
+      {
+        "name": "Wikipedia 'Siege of Scutari (1912–1913)' (cites Vickers 1999; Uli 1995)",
+        "where": "https://en.wikipedia.org/wiki/Siege_of_Scutari_(1912%E2%80%931913)",
+        "quote": "differences between the two Ottoman leaders boiled over on 30 January 1913, when Essad Pasha had two of his Albanian servants ambush and kill Riza"
+      }
+    ],
+    "note": "Durham p. 184: Essad 'arrived at Scutari with large reinforcements'; p. 239: Hussein Riza refused the December armistice. Exact date unsettled: Wikipedia 30 Jan 1913 Greg. (= 17 Jan Julian); EB 1922 says 13 Jan 1913; Durham says the news came at the beginning of February. Safe wording: 'τέλη Ιανουαρίου 1913'. Durham spells him 'Hussein Riza'."
+  },
+  {
+    "id": "kresna",
+    "claim": "Στο τέλος των μαχών Κρέσνας/Σιμιτλί/Άνω Τζουμαγιάς (Ιούλιος 1913) ο ελληνικός στρατός κινδυνεύει να περικυκλωθεί και ο Κωνσταντίνος ζητά από τον Βενιζέλο να επιδιώξει ανακωχή",
+    "verdict": "corrected",
+    "corrected_claim": "Στα τέλη Ιουλίου 1913 βουλγαρική αντεπίθεση στα πλευρά φέρνει τμήματα του ελληνικού στρατού σε κρίσιμη θέση γύρω από την Άνω Τζουμαγιά. Ο Κωνσταντίνος, που αρνιόταν την ανακωχή για 18 μέρες, στις 15 Ιουλίου π.ημ. (28 Ιουλίου ν.ημ.) δίνει εντολή στον Βενιζέλο να την υπογράψει. Πενθήμερη ανακωχή συμφωνείται στις 17/30 Ιουλίου και ισχύει από 18/31 Ιουλίου. Το αν ο στρατός κινδύνευε πραγματικά με περικύκλωση αμφισβητείται.",
+    "sources": [
+      {
+        "name": "E. S. Paschalidou (Hellenic Army History Directorate), 'Treaty of Bucharest. The role of Romania in the end of Balkan War II', army.gr PDF (read via Wayback)",
+        "where": "https://web.archive.org/web/20240916020005/https://army.gr/wp-content/uploads/2022/10/treaty_of_bucharest_the_role_of_romania_in_the_end_of_balkan_warii.pdf p. 9",
+        "quote": "After having refused for eighteen days to accept an armistice, on 15 July, King Constantine instructed Venizelos to sign it"
+      },
+      {
+        "name": "E. S. Paschalidou (Hellenic Army History Directorate), 'Treaty of Bucharest. The role of Romania in the end of Balkan War II', army.gr PDF (read via Wayback)",
+        "where": "https://web.archive.org/web/20240916020005/https://army.gr/wp-content/uploads/2022/10/treaty_of_bucharest_the_role_of_romania_in_the_end_of_balkan_warii.pdf p. 10",
+        "quote": "King Constantine, although dreading the possibility of a renewal of hostilities without Serbian and Romanian support"
+      },
+      {
+        "name": "W. H. Crawfurd Price, The Balkan Cockpit (1914), archive.org balkancockpitpol00pricuoft",
+        "where": "https://archive.org/details/balkancockpitpol00pricuoft pp. 336–337",
+        "quote": "The Greek position speedily became critical, and the General commanding the two divisions was obliged to withdraw towards Pechevo"
+      },
+      {
+        "name": "W. H. Crawfurd Price, The Balkan Cockpit (1914), archive.org balkancockpitpol00pricuoft",
+        "where": "https://archive.org/details/balkancockpitpol00pricuoft p. 341",
+        "quote": "I am officially authorised to contradict an oft-repeated falsehood which asserts that King Constantine telegraphed... to ward off a catastrophy"
+      },
+      {
+        "name": "Wikipedia 'Battle of Kresna Gorge' (cites Hall 2000 pp. 121–122, not read)",
+        "where": "https://en.wikipedia.org/wiki/Battle_of_Kresna_Gorge",
+        "quote": "informed Prime Minister Venizelos, that his army was \"physically and morally exhausted\" and urged him to seek cessation of hostilities"
+      }
+    ],
+    "note": "Confirmed by two read sources: Constantine authorised and requested the armistice (Paschalidou, from the HAGS archive) and part of the front was in a critical position (Price). Still unconfirmed: 'in danger of encirclement' and 'exhausted army' rest only on Hall via Wikipedia. Price, a pro-Greek source, explicitly denies a catastrophe telegram. EB 1926 (Callwell) says the final Bulgarian attack 'came to nothing'. Paschalidou uses Julian dates."
+  },
+  {
+    "id": "serres",
+    "claim": "Η πυρπόληση των Σερρών στις 28 Ιουνίου π.ημ. (11 Ιουλίου ν.ημ.) 1913 έγινε από βουλγαρικά στρατεύματα",
+    "verdict": "confirmed",
+    "sources": [
+      {
+        "name": "Carnegie Endowment, Report of the International Commission ... Balkan Wars (1914)",
+        "where": "pp. 90–92",
+        "quote": "The last stage of the episode of Serres began on Friday, the 11th... the Greek quarter of Serres was burned by the Bulgarians in the course of their attack"
+      },
+      {
+        "name": "W. H. Crawfurd Price, The Balkan Cockpit (1914), archive.org balkancockpitpol00pricuoft",
+        "where": "https://archive.org/details/balkancockpitpol00pricuoft pp. 326–327",
+        "quote": "Six days later an irregular force, armed with cannon and led by regular officers, reappeared and reduced three-quarters of this... township to cinders"
+      },
+      {
+        "name": "Κρασσάς Ι., «Β΄ Βαλκανικός Πόλεμος», eaas.gr PDF σ. 6",
+        "where": "https://www.eaas.gr/sites/default/files/balkan%20war.pdf",
+        "quote": "Την 29η Ιουν/12η Ιουλ ο Ελληνικός Στρατός εισήλθε στην πυρπολημένη πόλη των Σερρών"
+      }
+    ],
+    "note": "Carnegie: Commandant Kirpikov's force (a battalion and a half, a squadron, four guns) attacked; the Commission found no premeditated or official arson, but responsibility 'falls mainly upon the Bulgarian army'. Price calls the force irregular with regular officers. Safe wording: 'βουλγαρικές δυνάμεις' (not necessarily a planned order). Price: the Bulgarian main army left Serres on 5 July Greg.; burning six days later = 11 July Greg. = 28 June Julian."
+  }
+]

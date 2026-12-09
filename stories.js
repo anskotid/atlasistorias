@@ -18,5 +18,20 @@ const STORIES = [
     lon: 22.3,
     lat: 37.5,
     prefetch: ['js/geo.js', 'data/land.js', 'data/events.js', 'data/forts.js', 'data/regions_geo.js', 'data/regions.js']
+  },
+  {
+    id: '1912',
+    label: '1912',
+    path: '1912/',
+    title: 'Οι Βαλκανικοί Πόλεμοι',
+    years: '1912–1913',
+    from: 1909,
+    to: 1913,
+    where: 'Μακεδονία, Ήπειρος, Θράκη, Αιγαίο',
+    blurb: 'Από το κίνημα στο Γουδί στη Συνθήκη του Βουκουρεστίου: οι δύο πόλεμοι που άλλαξαν τον χάρτη των Βαλκανίων.',
+    facts: ['27 γεγονότα', '16 κάστρα και πόλεις', 'Ζώνες ελέγχου ανά φάση'],
+    lon: 22.94,
+    lat: 40.64,
+    prefetch: ['js/geo.js', 'data/land.js', 'data/events.js', 'data/forts.js', 'data/regions_geo.js', 'data/regions.js']
   }
 ];

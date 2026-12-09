@@ -1,0 +1,1035 @@
+{
+ "_about": "Regions of the 1912–1913 control zones as today's units: Greek regional units (genitive, as in el.wikipedia «Πρόγραμμα Καλλικράτης»), municipalities added or dropped, and Natural Earth admin-1 units [adm0_a3, name]. Built by tools/build_regions_1912.py. Why each region is drawn this way: docs/1912/sources.md.",
+ "ellada_1881": {
+  "label_el": "Ελλάδα πριν από τον πόλεμο (σύνορα 1881 και νησιά)",
+  "units": [
+   "Κεντρικού Τομέα Αθηνών",
+   "Βορείου Τομέα Αθηνών",
+   "Δυτικού Τομέα Αθηνών",
+   "Νοτίου Τομέα Αθηνών",
+   "Πειραιώς",
+   "Νήσων Αττικής",
+   "Ανατολικής Αττικής",
+   "Δυτικής Αττικής",
+   "Βοιωτίας",
+   "Ευβοίας",
+   "Ευρυτανίας",
+   "Φθιώτιδας",
+   "Φωκίδας",
+   "Αιτωλοακαρνανίας",
+   "Αχαΐας",
+   "Ηλείας",
+   "Αργολίδας",
+   "Αρκαδίας",
+   "Κορινθίας",
+   "Λακωνίας",
+   "Μεσσηνίας",
+   "Λάρισας",
+   "Μαγνησίας",
+   "Τρικάλων",
+   "Καρδίτσας",
+   "Άρτας",
+   "Κέρκυρας",
+   "Λευκάδας",
+   "Κεφαλληνίας",
+   "Ζακυνθίων",
+   "Άνδρου",
+   "Θήρας",
+   "Κέας - Κύθνου",
+   "Μήλου",
+   "Μυκόνου",
+   "Νάξου",
+   "Πάρου",
+   "Σύρου",
+   "Τήνου"
+  ],
+  "drop_municipalities": [
+   "Ελασσόνας"
+  ]
+ },
+ "elassona": {
+  "label_el": "Ελασσόνα",
+  "add_municipalities": [
+   "Ελασσόνας"
+  ]
+ },
+ "preveza": {
+  "label_el": "Πρέβεζα",
+  "units": [
+   "Πρέβεζας"
+  ]
+ },
+ "ipeiros": {
+  "label_el": "Ήπειρος (Ιωάννινα, Θεσπρωτία)",
+  "units": [
+   "Ιωαννίνων",
+   "Θεσπρωτίας"
+  ]
+ },
+ "dytiki_makedonia": {
+  "label_el": "Δυτική Μακεδονία",
+  "units": [
+   "Κοζάνης",
+   "Γρεβενών",
+   "Καστοριάς",
+   "Φλώρινας"
+  ]
+ },
+ "kentriki_makedonia": {
+  "label_el": "Κεντρική Μακεδονία και Χαλκιδική",
+  "units": [
+   "Πιερίας",
+   "Ημαθίας",
+   "Πέλλας",
+   "Θεσσαλονίκης",
+   "Χαλκιδικής"
+  ]
+ },
+ "kilkis": {
+  "label_el": "Κιλκίς",
+  "units": [
+   "Κιλκίς"
+  ]
+ },
+ "serres": {
+  "label_el": "Σέρρες",
+  "units": [
+   "Σερρών"
+  ]
+ },
+ "drama": {
+  "label_el": "Δράμα",
+  "units": [
+   "Δράμας"
+  ]
+ },
+ "kavala": {
+  "label_el": "Καβάλα",
+  "units": [
+   "Καβάλας"
+  ]
+ },
+ "thasos": {
+  "label_el": "Θάσος",
+  "units": [
+   "Θάσου"
+  ]
+ },
+ "samothraki": {
+  "label_el": "Σαμοθράκη",
+  "add_municipalities": [
+   "Σαμοθράκης"
+  ]
+ },
+ "dytiki_thraki": {
+  "label_el": "Δυτική Θράκη",
+  "units": [
+   "Ξάνθης",
+   "Ροδόπης",
+   "Έβρου"
+  ],
+  "drop_municipalities": [
+   "Διδυμοτείχου",
+   "Ορεστιάδας",
+   "Σαμοθράκης"
+  ]
+ },
+ "didymoteicho": {
+  "label_el": "Διδυμότειχο και Ορεστιάδα",
+  "add_municipalities": [
+   "Διδυμοτείχου",
+   "Ορεστιάδας"
+  ]
+ },
+ "limnos": {
+  "label_el": "Λήμνος και Άγιος Ευστράτιος",
+  "units": [
+   "Λήμνου"
+  ]
+ },
+ "lesvos": {
+  "label_el": "Λέσβος",
+  "units": [
+   "Λέσβου"
+  ]
+ },
+ "chios": {
+  "label_el": "Χίος, Ψαρά, Οινούσσες",
+  "units": [
+   "Χίου"
+  ]
+ },
+ "samos": {
+  "label_el": "Σάμος",
+  "units": [
+   "Σάμου"
+  ]
+ },
+ "ikaria": {
+  "label_el": "Ικαρία και Φούρνοι",
+  "units": [
+   "Ικαρίας"
+  ]
+ },
+ "kriti": {
+  "label_el": "Κρήτη",
+  "admin1": [
+   [
+    "GRC",
+    "Kriti"
+   ]
+  ]
+ },
+ "dodekanisa": {
+  "label_el": "Δωδεκάνησα (ιταλική κατοχή από τον Μάιο 1912)",
+  "units": [
+   "Ρόδου",
+   "Κω",
+   "Καλύμνου",
+   "Καρπάθου - Κάσου"
+  ]
+ },
+ "al_gjirokaster": {
+  "label_el": "Αργυρόκαστρο",
+  "admin1": [
+   [
+    "ALB",
+    "Gjirokastër"
+   ]
+  ]
+ },
+ "al_korce": {
+  "label_el": "Κορυτσά",
+  "admin1": [
+   [
+    "ALB",
+    "Korçë"
+   ]
+  ]
+ },
+ "al_shkoder": {
+  "label_el": "Σκόδρα",
+  "admin1": [
+   [
+    "ALB",
+    "Shkodër"
+   ]
+  ]
+ },
+ "al_rest": {
+  "label_el": "Υπόλοιπη Αλβανία",
+  "admin1": [
+   [
+    "ALB",
+    "Berat"
+   ],
+   [
+    "ALB",
+    "Dibër"
+   ],
+   [
+    "ALB",
+    "Durrës"
+   ],
+   [
+    "ALB",
+    "Elbasan"
+   ],
+   [
+    "ALB",
+    "Fier"
+   ],
+   [
+    "ALB",
+    "Kukës"
+   ],
+   [
+    "ALB",
+    "Lezhë"
+   ],
+   [
+    "ALB",
+    "Tiranë"
+   ],
+   [
+    "ALB",
+    "Vlorë"
+   ]
+  ]
+ },
+ "mk_vardar": {
+  "label_el": "Βόρεια και δυτική Μακεδονία (Σκόπια, Μοναστήρι, Αχρίδα, Βελεσά)",
+  "admin1": [
+   [
+    "MKD",
+    "Aerodrom"
+   ],
+   [
+    "MKD",
+    "Aračinovo"
+   ],
+   [
+    "MKD",
+    "Bitola"
+   ],
+   [
+    "MKD",
+    "Bogovinje"
+   ],
+   [
+    "MKD",
+    "Brod"
+   ],
+   [
+    "MKD",
+    "Brvenica"
+   ],
+   [
+    "MKD",
+    "Butel"
+   ],
+   [
+    "MKD",
+    "Centar"
+   ],
+   [
+    "MKD",
+    "Centar župa"
+   ],
+   [
+    "MKD",
+    "Debar"
+   ],
+   [
+    "MKD",
+    "Debarca"
+   ],
+   [
+    "MKD",
+    "Demir Hisar"
+   ],
+   [
+    "MKD",
+    "Demir Kapija"
+   ],
+   [
+    "MKD",
+    "Dolneni"
+   ],
+   [
+    "MKD",
+    "Drugovo"
+   ],
+   [
+    "MKD",
+    "Gazi Baba"
+   ],
+   [
+    "MKD",
+    "Gjorče Petrov"
+   ],
+   [
+    "MKD",
+    "Gostivar"
+   ],
+   [
+    "MKD",
+    "Gradsko"
+   ],
+   [
+    "MKD",
+    "Ilinden"
+   ],
+   [
+    "MKD",
+    "Jegunovce"
+   ],
+   [
+    "MKD",
+    "Karpoš"
+   ],
+   [
+    "MKD",
+    "Kavadartsi"
+   ],
+   [
+    "MKD",
+    "Kisela Voda"
+   ],
+   [
+    "MKD",
+    "Kičevo"
+   ],
+   [
+    "MKD",
+    "Krivogaštani"
+   ],
+   [
+    "MKD",
+    "Kruševo"
+   ],
+   [
+    "MKD",
+    "Kumanovo"
+   ],
+   [
+    "MKD",
+    "Lipkovo"
+   ],
+   [
+    "MKD",
+    "Lozovo"
+   ],
+   [
+    "MKD",
+    "Mavrovo and Rostusa"
+   ],
+   [
+    "MKD",
+    "Mogila"
+   ],
+   [
+    "MKD",
+    "Negotino"
+   ],
+   [
+    "MKD",
+    "Novaci"
+   ],
+   [
+    "MKD",
+    "Ohrid"
+   ],
+   [
+    "MKD",
+    "Oslomej"
+   ],
+   [
+    "MKD",
+    "Plasnica"
+   ],
+   [
+    "MKD",
+    "Prilep"
+   ],
+   [
+    "MKD",
+    "Resen"
+   ],
+   [
+    "MKD",
+    "Rosoman"
+   ],
+   [
+    "MKD",
+    "Saraj"
+   ],
+   [
+    "MKD",
+    "Skopje"
+   ],
+   [
+    "MKD",
+    "Sopište"
+   ],
+   [
+    "MKD",
+    "Staro Nagoričane"
+   ],
+   [
+    "MKD",
+    "Struga"
+   ],
+   [
+    "MKD",
+    "Studeničani"
+   ],
+   [
+    "MKD",
+    "Sveti Nikole"
+   ],
+   [
+    "MKD",
+    "Tearce"
+   ],
+   [
+    "MKD",
+    "Tetovo"
+   ],
+   [
+    "MKD",
+    "Veles"
+   ],
+   [
+    "MKD",
+    "Vevčani"
+   ],
+   [
+    "MKD",
+    "Vraneštica"
+   ],
+   [
+    "MKD",
+    "Vrapcište"
+   ],
+   [
+    "MKD",
+    "Zajas"
+   ],
+   [
+    "MKD",
+    "Zelenikovo"
+   ],
+   [
+    "MKD",
+    "Čair"
+   ],
+   [
+    "MKD",
+    "Čaška"
+   ],
+   [
+    "MKD",
+    "Čučer Sandevo"
+   ],
+   [
+    "MKD",
+    "Šuto Orizari"
+   ],
+   [
+    "MKD",
+    "Želino"
+   ]
+  ]
+ },
+ "mk_east": {
+  "label_el": "Ανατολικά του Αξιού (Στιπ, Κότσανη, Ράντοβις)",
+  "admin1": [
+   [
+    "MKD",
+    "Delčevo"
+   ],
+   [
+    "MKD",
+    "Pehčevo"
+   ],
+   [
+    "MKD",
+    "Berovo"
+   ],
+   [
+    "MKD",
+    "Makedonska Kamenica"
+   ],
+   [
+    "MKD",
+    "Vinica"
+   ],
+   [
+    "MKD",
+    "Kočani"
+   ],
+   [
+    "MKD",
+    "Češinovo-Obleševo"
+   ],
+   [
+    "MKD",
+    "Zrnovci"
+   ],
+   [
+    "MKD",
+    "Probištip"
+   ],
+   [
+    "MKD",
+    "Kratovo"
+   ],
+   [
+    "MKD",
+    "Štip"
+   ],
+   [
+    "MKD",
+    "Karbinci"
+   ],
+   [
+    "MKD",
+    "Radoviš"
+   ],
+   [
+    "MKD",
+    "Konče"
+   ],
+   [
+    "MKD",
+    "Kriva Palanka"
+   ],
+   [
+    "MKD",
+    "Rankovce"
+   ]
+  ]
+ },
+ "mk_strumica": {
+  "label_el": "Στρώμνιτσα",
+  "admin1": [
+   [
+    "MKD",
+    "Strumitsa"
+   ],
+   [
+    "MKD",
+    "Bosilovo"
+   ],
+   [
+    "MKD",
+    "Vasilevo"
+   ],
+   [
+    "MKD",
+    "Novo Selo"
+   ]
+  ]
+ },
+ "mk_gevgelija": {
+  "label_el": "Γευγελή και Δοϊράνη",
+  "admin1": [
+   [
+    "MKD",
+    "Gevgelija"
+   ],
+   [
+    "MKD",
+    "Bogdanci"
+   ],
+   [
+    "MKD",
+    "Dojran"
+   ],
+   [
+    "MKD",
+    "Valandovo"
+   ]
+  ]
+ },
+ "kosovo": {
+  "label_el": "Κοσσυφοπέδιο",
+  "admin1": [
+   [
+    "KOS",
+    "Dečani"
+   ],
+   [
+    "KOS",
+    "Dragaš"
+   ],
+   [
+    "KOS",
+    "Glogovac"
+   ],
+   [
+    "KOS",
+    "Gnjilane"
+   ],
+   [
+    "KOS",
+    "Istok"
+   ],
+   [
+    "KOS",
+    "Kačanik"
+   ],
+   [
+    "KOS",
+    "Klina"
+   ],
+   [
+    "KOS",
+    "Kosovo Polje"
+   ],
+   [
+    "KOS",
+    "Kosovska Kamenica"
+   ],
+   [
+    "KOS",
+    "Kosovska Mitrovica"
+   ],
+   [
+    "KOS",
+    "Leposavić"
+   ],
+   [
+    "KOS",
+    "Lipljan"
+   ],
+   [
+    "KOS",
+    "Mališevo"
+   ],
+   [
+    "KOS",
+    "Novo Brdo"
+   ],
+   [
+    "KOS",
+    "Obilić"
+   ],
+   [
+    "KOS",
+    "Orahovac"
+   ],
+   [
+    "KOS",
+    "Peć"
+   ],
+   [
+    "KOS",
+    "Podujevo"
+   ],
+   [
+    "KOS",
+    "Prizren"
+   ],
+   [
+    "KOS",
+    "Priština"
+   ],
+   [
+    "KOS",
+    "Srbica"
+   ],
+   [
+    "KOS",
+    "Suva Reka"
+   ],
+   [
+    "KOS",
+    "Uroševac"
+   ],
+   [
+    "KOS",
+    "Vitina"
+   ],
+   [
+    "KOS",
+    "Vučitrn"
+   ],
+   [
+    "KOS",
+    "Zubin Potok"
+   ],
+   [
+    "KOS",
+    "Zvečan"
+   ],
+   [
+    "KOS",
+    "Đakovica"
+   ],
+   [
+    "KOS",
+    "Štimlje"
+   ],
+   [
+    "KOS",
+    "Štrpce"
+   ]
+  ]
+ },
+ "rs_pcinja": {
+  "label_el": "Πτσίνια (Βράνιε, Πρέσεβο)",
+  "admin1": [
+   [
+    "SRB",
+    "Pcinjski"
+   ]
+  ]
+ },
+ "rs_south": {
+  "label_el": "Νότια Σερβία",
+  "admin1": [
+   [
+    "SRB",
+    "Jablanicki"
+   ],
+   [
+    "SRB",
+    "Pirotski"
+   ],
+   [
+    "SRB",
+    "Toplicki"
+   ]
+  ]
+ },
+ "me_core": {
+  "label_el": "Μαυροβούνιο πριν από τον πόλεμο",
+  "admin1": [
+   [
+    "MNE",
+    "Andrijevica"
+   ],
+   [
+    "MNE",
+    "Bar"
+   ],
+   [
+    "MNE",
+    "Budva"
+   ],
+   [
+    "MNE",
+    "Cetinje"
+   ],
+   [
+    "MNE",
+    "Danilovgrad"
+   ],
+   [
+    "MNE",
+    "Kolašin"
+   ],
+   [
+    "MNE",
+    "Mojkovac"
+   ],
+   [
+    "MNE",
+    "Nikšic"
+   ],
+   [
+    "MNE",
+    "Plužine"
+   ],
+   [
+    "MNE",
+    "Podgorica"
+   ],
+   [
+    "MNE",
+    "Šavnik"
+   ],
+   [
+    "MNE",
+    "Žabljak"
+   ],
+   [
+    "MNE",
+    "Ulcinj"
+   ]
+  ]
+ },
+ "me_new": {
+  "label_el": "Πλάβα, Ρόζαϊε, Μπεράνε, Μπιέλο Πόλιε",
+  "admin1": [
+   [
+    "MNE",
+    "Plav"
+   ],
+   [
+    "MNE",
+    "Rožaje"
+   ],
+   [
+    "MNE",
+    "Berane"
+   ],
+   [
+    "MNE",
+    "Bijelo Polje"
+   ]
+  ]
+ },
+ "bg_core": {
+  "label_el": "Βουλγαρία πριν από τον πόλεμο",
+  "admin1": [
+   [
+    "BGR",
+    "Grad Sofiya"
+   ],
+   [
+    "BGR",
+    "Sofia"
+   ],
+   [
+    "BGR",
+    "Pernik"
+   ],
+   [
+    "BGR",
+    "Kyustendil"
+   ],
+   [
+    "BGR",
+    "Plovdiv"
+   ],
+   [
+    "BGR",
+    "Pazardzhik"
+   ],
+   [
+    "BGR",
+    "Stara Zagora"
+   ],
+   [
+    "BGR",
+    "Sliven"
+   ],
+   [
+    "BGR",
+    "Yambol"
+   ],
+   [
+    "BGR",
+    "Burgas"
+   ],
+   [
+    "BGR",
+    "Lovech"
+   ],
+   [
+    "BGR",
+    "Gabrovo"
+   ],
+   [
+    "BGR",
+    "Veliko Tarnovo"
+   ],
+   [
+    "BGR",
+    "Shumen"
+   ],
+   [
+    "BGR",
+    "Targovishte"
+   ],
+   [
+    "BGR",
+    "Varna"
+   ]
+  ]
+ },
+ "bg_haskovo": {
+  "label_el": "Χάσκοβο (με το Μουσταφά Πασά/Σβίλενγκραντ)",
+  "admin1": [
+   [
+    "BGR",
+    "Haskovo"
+   ]
+  ]
+ },
+ "bg_blagoevgrad": {
+  "label_el": "Άνω Τζουμαγιά, Νευροκόπι, Πετρίτσι (Μακεδονία του Πιρίν)",
+  "admin1": [
+   [
+    "BGR",
+    "Blagoevgrad"
+   ]
+  ]
+ },
+ "bg_rodopi": {
+  "label_el": "Κεντρική Ροδόπη (Σμόλιαν, Κάρτζαλι)",
+  "admin1": [
+   [
+    "BGR",
+    "Smolyan"
+   ],
+   [
+    "BGR",
+    "Kardzhali"
+   ]
+  ]
+ },
+ "tr_edirne": {
+  "label_el": "Αδριανούπολη",
+  "admin1": [
+   [
+    "TUR",
+    "Edirne"
+   ]
+  ]
+ },
+ "tr_kirklareli": {
+  "label_el": "Σαράντα Εκκλησιές",
+  "admin1": [
+   [
+    "TUR",
+    "Kirklareli"
+   ]
+  ]
+ },
+ "tr_tekirdag": {
+  "label_el": "Ραιδεστός",
+  "admin1": [
+   [
+    "TUR",
+    "Tekirdag"
+   ]
+  ]
+ },
+ "tr_istanbul": {
+  "label_el": "Κωνσταντινούπολη και Τσατάλτζα",
+  "admin1": [
+   [
+    "TUR",
+    "Istanbul"
+   ]
+  ]
+ },
+ "tr_canakkale": {
+  "label_el": "Καλλίπολη και Δαρδανέλια",
+  "admin1": [
+   [
+    "TUR",
+    "Çanakkale"
+   ]
+  ]
+ },
+ "tr_asia": {
+  "label_el": "Μικρά Ασία",
+  "admin1": [
+   [
+    "TUR",
+    "Balikesir"
+   ],
+   [
+    "TUR",
+    "Bursa"
+   ],
+   [
+    "TUR",
+    "Yalova"
+   ],
+   [
+    "TUR",
+    "Izmir"
+   ],
+   [
+    "TUR",
+    "Manisa"
+   ],
+   [
+    "TUR",
+    "Aydin"
+   ],
+   [
+    "TUR",
+    "Mugla"
+   ],
+   [
+    "TUR",
+    "Denizli"
+   ],
+   [
+    "TUR",
+    "Usak"
+   ],
+   [
+    "TUR",
+    "Kütahya"
+   ]
+  ]
+ }
+}

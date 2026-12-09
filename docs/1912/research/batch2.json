@@ -1,0 +1,1277 @@
+[
+ {
+  "id": "aigaio",
+  "date": "Οκτώβριος 1912 – Μάρτιος 1913",
+  "date_greg": "Οκτώβριος 1912 – Μάρτιος 1913",
+  "place": "Μυτιλήνη (Λέσβος)",
+  "lon": 26.55,
+  "lat": 39.11,
+  "cat": "naval",
+  "title": "Ο ελληνικός στόλος στα νησιά του Αιγαίου",
+  "text": "Με την έναρξη του πολέμου ο ελληνικός στόλος, με αρχηγό τον ναύαρχο Παύλο Κουντουριώτη και ναυαρχίδα το θωρηκτό «Αβέρωφ», καταλαμβάνει τη Λήμνο και κάνει τον Μούδρο βάση του. Ως το τέλος Οκτωβρίου 1912 αποσπάσματα του στόλου καταλαμβάνουν τη Θάσο, την Ίμβρο, τη Σαμοθράκη, τον Άγιο Ευστράτιο, τα Ψαρά και την Τένεδο, καθώς και την Ικαρία. Στη Λέσβο και στη Χίο, όπου υπάρχουν ισχυρές οθωμανικές φρουρές, αποβιβάζεται στρατός τον Νοέμβριο και οι φρουρές παραδίδονται τον Δεκέμβριο. Η Σάμος, που έχει ήδη κηρύξει την ένωσή της με την Ελλάδα, περνά στην ελληνική κυριαρχία τον Μάρτιο του 1913.",
+  "why": "Ο έλεγχος του Αιγαίου εμποδίζει την Οθωμανική Αυτοκρατορία να στείλει με πλοία ενισχύσεις στη Μακεδονία και στην Ήπειρο. Τα περισσότερα νησιά μένουν στην Ελλάδα, όμως η Ίμβρος και η Τένεδος δεν περνούν τελικά σε αυτή.",
+  "src": [
+   "Ιστορία ΣΤ′ Δημοτικού",
+   "Ιστορία Γ′ Γυμνασίου",
+   "Ίδρυμα Μείζονος Ελληνισμού",
+   "Πολεμικό Ναυτικό",
+   "ΓΕΣ/ΔΙΣ",
+   "Υπουργείο Εξωτερικών"
+  ],
+  "people": [
+   "Παύλος Κουντουριώτης"
+  ],
+  "sources": [
+   "[ΣΤ′] PDF σ. 133",
+   "[Γ′] PDF σσ. 92–93",
+   "[FHW] \"Foreign policy: the Balkan Wars\" https://www2.fhw.gr/chronos/13/en/foreign_policy/facts/05.html",
+   "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"Liberation of the North Aegean islands\" https://averof.hellenicnavy.gr/en/battleship-g-averof/history/liberation-of-the-north-aegean-islands/",
+   "[ΓΕΣ] \"Liberation of Lesvos\" https://stelexi.army.gr/en/uncategorized_en/liberation-of-lesvos/",
+   "[ΓΕΣ] \"Annexation of Samos to Greece\" https://army.gr/en/?p=55916",
+   "Wikipedia \"Battle of Chios (1912)\" (ΓΕΣ/ΔΙΣ, Επίτομη Ιστορία των Βαλκανικών Πολέμων, 1987, σσ. 121–130)",
+   "Wikipedia \"First Balkan War\" (Fotakis 2005· Erickson 2003)",
+   "Wikipedia \"Principality of Samos\"",
+   "Wikipedia \"Battle of Elli\" (Hall 2000 σ. 64· Langensiepen & Güleryüz 1995 σ. 196)",
+   "Πρώτο Θέμα, \"The forgotten day Greece chose the Aegean islands over Northern Epirus\" https://en.protothema.gr/article/971429/",
+   "[ΥΠΕΞ] «Ίμβρος και Τένεδος» https://www.mfa.gr/exoteriki-politiki/eidika-themata-exoterikis-politikis/zitimata-ellinotourkikon-scheseon/i-elliniki-meionotita-kai-ta-idrymata-tis-stin-konstantinoupoli-tin-imvro-kai-tin-tenedo/imvros-kai-tenedos/"
+  ],
+  "claims": [
+   {
+    "claim": "Ημερομηνίες κάρτας: από τον Οκτώβριο 1912 (Λήμνος, Θάσος κ.λπ.) ως τον Μάρτιο 1913 (Σάμος)",
+    "sources": [
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"Liberation of the North Aegean islands\" https://averof.hellenicnavy.gr/en/battleship-g-averof/history/liberation-of-the-north-aegean-islands/",
+     "[FHW] \"Foreign policy: the Balkan Wars\" https://www2.fhw.gr/chronos/13/en/foreign_policy/facts/05.html",
+     "[ΓΕΣ] \"Annexation of Samos to Greece\" https://army.gr/en/?p=55916",
+     "Wikipedia \"Principality of Samos\""
+    ]
+   },
+   {
+    "claim": "Τόπος: Μυτιλήνη, Λέσβος (26.55, 39.11)",
+    "sources": [
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"Liberation of the North Aegean islands\" https://averof.hellenicnavy.gr/en/battleship-g-averof/history/liberation-of-the-north-aegean-islands/",
+     "[ΓΕΣ] \"Liberation of Lesvos\" https://stelexi.army.gr/en/uncategorized_en/liberation-of-lesvos/"
+    ]
+   },
+   {
+    "claim": "Αρχηγός του στόλου ο ναύαρχος Παύλος Κουντουριώτης, ναυαρχίδα το «Αβέρωφ»",
+    "sources": [
+     "[Γ′] PDF σ. 92",
+     "[FHW] \"Foreign policy: the Balkan Wars\" https://www2.fhw.gr/chronos/13/en/foreign_policy/facts/05.html",
+     "[ΣΤ′] PDF σ. 133"
+    ]
+   },
+   {
+    "claim": "Ο στόλος καταλαμβάνει τη Λήμνο στην αρχή του πολέμου",
+    "sources": [
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"Liberation of the North Aegean islands\" https://averof.hellenicnavy.gr/en/battleship-g-averof/history/liberation-of-the-north-aegean-islands/ (8 Οκτωβρίου)",
+     "[FHW] \"Foreign policy: the Balkan Wars\" https://www2.fhw.gr/chronos/13/en/foreign_policy/facts/05.html",
+     "Wikipedia \"First Balkan War\" (Fotakis 2005· Erickson 2003)"
+    ]
+   },
+   {
+    "claim": "Ο Μούδρος γίνεται βάση του στόλου",
+    "sources": [
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"Liberation of the North Aegean islands\" https://averof.hellenicnavy.gr/en/battleship-g-averof/history/liberation-of-the-north-aegean-islands/",
+     "Wikipedia \"Battle of Lemnos (1913)\" (Hall 2000 σ. 65· Langensiepen & Güleryüz σ. 196· USNI Proceedings 1940)",
+     "[ΓΕΣ] \"The naval battle of Limnos (5 January 1913)\" https://stelexi.army.gr/en/events/the-naval-battle-of-limnos-5-january-1913/ και περιοδικό ΓΕΣ https://army.gr/wp-content/uploads/2025/03/mag_20130101.pdf"
+    ]
+   },
+   {
+    "claim": "Ως το τέλος Οκτωβρίου 1912 καταλαμβάνονται Θάσος, Ίμβρος, Σαμοθράκη, Άγιος Ευστράτιος, Ψαρά, Τένεδος",
+    "sources": [
+     "[FHW] \"Foreign policy: the Balkan Wars\" https://www2.fhw.gr/chronos/13/en/foreign_policy/facts/05.html («liberated by October 1912 by naval forces»)",
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"Liberation of the North Aegean islands\" https://averof.hellenicnavy.gr/en/battleship-g-averof/history/liberation-of-the-north-aegean-islands/ (18–24 Οκτωβρίου)",
+     "[Γ′] PDF σ. 92 (κατάλογος νησιών)"
+    ]
+   },
+   {
+    "claim": "Και η Ικαρία καταλαμβάνεται από τον στόλο",
+    "sources": [
+     "[Γ′] PDF σ. 92",
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"Liberation of the North Aegean islands\" https://averof.hellenicnavy.gr/en/battleship-g-averof/history/liberation-of-the-north-aegean-islands/ (4 Νοεμβρίου)"
+    ]
+   },
+   {
+    "claim": "Στη Λέσβο και στη Χίο υπάρχουν ισχυρές οθωμανικές φρουρές· χρειάζεται απόβαση στρατού",
+    "sources": [
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"Liberation of the North Aegean islands\" https://averof.hellenicnavy.gr/en/battleship-g-averof/history/liberation-of-the-north-aegean-islands/",
+     "[FHW] \"Foreign policy: the Balkan Wars\" https://www2.fhw.gr/chronos/13/en/foreign_policy/facts/05.html («captured with the landing of military forces»)",
+     "[ΓΕΣ] \"Liberation of Lesvos\" https://stelexi.army.gr/en/uncategorized_en/liberation-of-lesvos/",
+     "Wikipedia \"Battle of Chios (1912)\" (ΓΕΣ/ΔΙΣ, Επίτομη Ιστορία των Βαλκανικών Πολέμων, 1987, σσ. 121–130)"
+    ]
+   },
+   {
+    "claim": "Αποβάσεις τον Νοέμβριο (Λέσβος 8 Νοεμβρίου, Χίος 10/11 Νοεμβρίου)",
+    "sources": [
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"Liberation of the North Aegean islands\" https://averof.hellenicnavy.gr/en/battleship-g-averof/history/liberation-of-the-north-aegean-islands/",
+     "[ΓΕΣ] \"Liberation of Lesvos\" https://stelexi.army.gr/en/uncategorized_en/liberation-of-lesvos/",
+     "Wikipedia \"Battle of Chios (1912)\" (ΓΕΣ/ΔΙΣ, Επίτομη Ιστορία των Βαλκανικών Πολέμων, 1987, σσ. 121–130)"
+    ]
+   },
+   {
+    "claim": "Οι φρουρές παραδίδονται τον Δεκέμβριο (Λέσβος 8 Δεκεμβρίου, Χίος 20/21 Δεκεμβρίου)",
+    "sources": [
+     "[ΓΕΣ] \"Liberation of Lesvos\" https://stelexi.army.gr/en/uncategorized_en/liberation-of-lesvos/",
+     "Wikipedia \"Battle of Chios (1912)\" (ΓΕΣ/ΔΙΣ, Επίτομη Ιστορία των Βαλκανικών Πολέμων, 1987, σσ. 121–130)",
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"Liberation of the North Aegean islands\" https://averof.hellenicnavy.gr/en/battleship-g-averof/history/liberation-of-the-north-aegean-islands/"
+    ]
+   },
+   {
+    "claim": "Η Σάμος έχει ήδη κηρύξει την ένωση με την Ελλάδα",
+    "sources": [
+     "[FHW] \"Foreign policy: the Balkan Wars\" https://www2.fhw.gr/chronos/13/en/foreign_policy/facts/05.html",
+     "Wikipedia \"Principality of Samos\""
+    ]
+   },
+   {
+    "claim": "Η Σάμος περνά στην ελληνική κυριαρχία τον Μάρτιο 1913",
+    "sources": [
+     "[ΓΕΣ] \"Annexation of Samos to Greece\" https://army.gr/en/?p=55916 (διακήρυξη Κουντουριώτη 1 Μαρτίου, απόβαση 2 Μαρτίου)",
+     "Wikipedia \"Principality of Samos\" (2 Μαρτίου 1913)"
+    ]
+   },
+   {
+    "claim": "Η ναυτική κυριαρχία εμποδίζει τις οθωμανικές ενισχύσεις δια θαλάσσης προς Μακεδονία και Ήπειρο",
+    "sources": [
+     "[FHW] \"Foreign policy: the Balkan Wars\" https://www2.fhw.gr/chronos/13/en/foreign_policy/facts/05.html",
+     "Wikipedia \"Battle of Elli\" (Hall 2000 σ. 64· Langensiepen & Güleryüz 1995 σ. 196)"
+    ]
+   },
+   {
+    "claim": "Τα περισσότερα νησιά μένουν στην Ελλάδα",
+    "sources": [
+     "[Γ′] PDF σ. 93 (Συνθήκη Βουκουρεστίου: νησιά του Αιγαίου εκτός Δωδεκανήσων)",
+     "Πρώτο Θέμα, \"The forgotten day Greece chose the Aegean islands over Northern Epirus\" https://en.protothema.gr/article/971429/ (διακοίνωση Δυνάμεων 1 Φεβρουαρίου 1914)"
+    ]
+   },
+   {
+    "claim": "Η Ίμβρος και η Τένεδος δεν περνούν τελικά στην Ελλάδα",
+    "sources": [
+     "Πρώτο Θέμα, \"The forgotten day Greece chose the Aegean islands over Northern Epirus\" https://en.protothema.gr/article/971429/ (εξαίρεση το 1914 και στη Λωζάνη)",
+     "[ΥΠΕΞ] «Ίμβρος και Τένεδος» https://www.mfa.gr/exoteriki-politiki/eidika-themata-exoterikis-politikis/zitimata-ellinotourkikon-scheseon/i-elliniki-meionotita-kai-ta-idrymata-tis-stin-konstantinoupoli-tin-imvro-kai-tin-tenedo/imvros-kai-tenedos/ (παραμένουν υπό τουρκική κυριαρχία, άρθρο 14 Λωζάνης)"
+    ]
+   }
+  ],
+  "dropped": [
+   "Ακριβείς ημερομηνίες κατάληψης κάθε νησιού (Θάσος 18, Σαμοθράκη 19, Ψαρά 21, Τένεδος 24 Οκτωβρίου, Ικαρία 4 Νοεμβρίου): μόνο η σελίδα του «Αβέρωφ»",
+   "Η ημερομηνία της κήρυξης της ένωσης της Σάμου: ΙΜΕ «Οκτώβριος 1912», Wikipedia «11/24 Νοεμβρίου 1912», διαφωνούν",
+   "Ο ρόλος του Θεμιστοκλή Σοφούλη στη Σάμο (μία μόνο ελεγμένη πηγή για τις λεπτομέρειες)",
+   "Η Λήμνος ως ξεχωριστή κατάληψη (8 Οκτωβρίου) αναφέρεται μόνο ως πλαίσιο, αν υπάρχει άλλη κάρτα για τη Λήμνο"
+  ],
+  "issues": [
+   "Το Γ′ Γυμνασίου (PDF σ. 92) βάζει τη Σάμο στα νησιά που «απελευθέρωσε διαδοχικά» ο στόλος· στην πραγματικότητα η Σάμος είχε ήδη κηρύξει ένωση και ο στόλος απλώς αποβίβασε φρουρά τον Μάρτιο 1913. Η κάρτα ακολουθεί τη διατύπωση «περνά στην ελληνική κυριαρχία».",
+   "Το Γ′ και το ΙΜΕ λένε το «Αβέρωφ» θωρηκτό· διεθνώς χαρακτηρίζεται θωρακισμένο καταδρομικό. Κρατήθηκε ο όρος των σχολικών βιβλίων.",
+   "Χίος: απόβαση 10 (Αβέρωφ) ή 11 Νοεμβρίου (ΓΕΣ μέσω Wikipedia), παράδοση 20 ή 21 Δεκεμβρίου· γι’ αυτό η κάρτα δίνει μόνο μήνες.",
+   "Η σελίδα του «Αβέρωφ» λέει ότι η φρουρά της Λέσβου αντιστάθηκε «πέντε ημέρες», ενώ το ΓΕΣ δίνει συνθήκη παράδοσης στις 8 Δεκεμβρίου· κρατήθηκε το ΓΕΣ.",
+   "Η Λήμνος (Οκτώβριος 1912) δεν ήταν στη λίστα του αιτήματος· μπαίνει μόνο ως αφετηρία. Αν υπάρχει άλλη κάρτα για τη Λήμνο, ίσως χρειάζεται συντόμευση."
+  ]
+ },
+ {
+  "id": "elli",
+  "date": "3 Δεκεμβρίου 1912",
+  "date_greg": "16 Δεκεμβρίου 1912",
+  "place": "Έξοδος των Δαρδανελλίων (ακρωτήριο Έλλη)",
+  "lon": 26.12,
+  "lat": 40.05,
+  "cat": "naval",
+  "title": "Ναυμαχία της Έλλης",
+  "text": "Στις 20 Νοεμβρίου 1912 η Οθωμανική Αυτοκρατορία κλείνει ανακωχή με τη Βουλγαρία, όμως η Ελλάδα δεν τη δέχεται και ο στόλος της περιπολεί έξω από τα Δαρδανέλλια. Το πρωί της 3ης Δεκεμβρίου ο οθωμανικός στόλος βγαίνει από τα Στενά. Ο ναύαρχος Παύλος Κουντουριώτης υψώνει στο «Αβέρωφ» το σήμα Ζ, που σημαίνει ανεξάρτητη κίνηση, και ορμά μόνος του προς τα εχθρικά πλοία, αφήνοντας πίσω τα θωρηκτά «Ύδρα», «Σπέτσαι» και «Ψαρά». Τα οθωμανικά πλοία, με ζημιές, γυρίζουν πίσω στα Στενά, ενώ οι ελληνικές απώλειες είναι ελάχιστες.",
+  "why": "Ο οθωμανικός στόλος κλείνεται στα Στενά και αφήνει το Αιγαίο στον ελληνικό στόλο. Έτσι η Οθωμανική Αυτοκρατορία δεν μπορεί να μεταφέρει ενισχύσεις με πλοία στα μέτωπα της Μακεδονίας και της Ηπείρου.",
+  "src": [
+   "Ιστορία ΣΤ′ Δημοτικού",
+   "Ιστορία Γ′ Γυμνασίου",
+   "Ίδρυμα Μείζονος Ελληνισμού",
+   "Πολεμικό Ναυτικό",
+   "Hall"
+  ],
+  "people": [
+   "Παύλος Κουντουριώτης"
+  ],
+  "sources": [
+   "[ΣΤ′] PDF σ. 133",
+   "[Γ′] PDF σ. 92",
+   "[FHW] \"Foreign policy: the Balkan Wars\" https://www2.fhw.gr/chronos/13/en/foreign_policy/facts/05.html",
+   "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"The naval battle of Elli\" https://averof.hellenicnavy.gr/en/?p=8055",
+   "Wikipedia \"Battle of Elli\" (Hall 2000 σ. 64· Langensiepen & Güleryüz 1995 σ. 196)",
+   "Wikipedia \"First Balkan War\" (Fotakis 2005· Erickson 2003)",
+   "Balkan Military History (D. Watson), \"Çatalca Lines\" https://www.balkanhistory.org/catalca-lines.html (Erickson 2003· Hall 2000)"
+  ],
+  "claims": [
+   {
+    "claim": "Ημερομηνία 3 Δεκεμβρίου 1912 (16 Δεκεμβρίου ν.ημ.)",
+    "sources": [
+     "[FHW] \"Foreign policy: the Balkan Wars\" https://www2.fhw.gr/chronos/13/en/foreign_policy/facts/05.html",
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"The naval battle of Elli\" https://averof.hellenicnavy.gr/en/?p=8055",
+     "Wikipedia \"Battle of Elli\" (Hall 2000 σ. 64· Langensiepen & Güleryüz 1995 σ. 196) (16 Δεκ. [O.S. 3 Δεκ.])"
+    ]
+   },
+   {
+    "claim": "Τόπος: έξοδος των Δαρδανελλίων, ακρωτήριο Έλλη",
+    "sources": [
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"The naval battle of Elli\" https://averof.hellenicnavy.gr/en/?p=8055 (ανάμεσα Ίμβρο και Καλλίπολη)",
+     "Wikipedia \"Battle of Elli\" (Hall 2000 σ. 64· Langensiepen & Güleryüz 1995 σ. 196)"
+    ]
+   },
+   {
+    "claim": "Ανακωχή Οθωμανών–Βουλγαρίας στις 20 Νοεμβρίου 1912 (3 Δεκεμβρίου ν.ημ.)",
+    "sources": [
+     "Wikipedia \"First Balkan War\" (Fotakis 2005· Erickson 2003) (3 Dec [O.S. 20 Nov])",
+     "Balkan Military History (D. Watson), \"Çatalca Lines\" https://www.balkanhistory.org/catalca-lines.html (Erickson 2003· Hall 2000) (armistice 3 December)"
+    ]
+   },
+   {
+    "claim": "Η Ελλάδα δεν δέχεται την ανακωχή και συνεχίζει τον πόλεμο",
+    "sources": [
+     "Wikipedia \"First Balkan War\" (Fotakis 2005· Erickson 2003) («refused to agree to a truce»)",
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"The naval battle of Elli\" https://averof.hellenicnavy.gr/en/?p=8055 (η ανακωχή άφηνε έξω την Ελλάδα)"
+    ]
+   },
+   {
+    "claim": "Ο ελληνικός στόλος περιπολεί έξω από τα Δαρδανέλλια",
+    "sources": [
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"The naval battle of Elli\" https://averof.hellenicnavy.gr/en/?p=8055",
+     "Wikipedia \"Battle of Elli\" (Hall 2000 σ. 64· Langensiepen & Güleryüz 1995 σ. 196)"
+    ]
+   },
+   {
+    "claim": "Το πρωί της 3ης Δεκεμβρίου ο οθωμανικός στόλος βγαίνει από τα Στενά",
+    "sources": [
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"The naval battle of Elli\" https://averof.hellenicnavy.gr/en/?p=8055 (περίπου 08:00)",
+     "navalhistory.gr, Μ. Πέπονας https://www.navalhistory.gr/?p=25253"
+    ]
+   },
+   {
+    "claim": "Ο Κουντουριώτης υψώνει το σήμα Ζ (ανεξάρτητη κίνηση) και το «Αβέρωφ» ορμά μόνο του",
+    "sources": [
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"The naval battle of Elli\" https://averof.hellenicnavy.gr/en/?p=8055",
+     "Wikipedia \"Battle of Elli\" (Hall 2000 σ. 64· Langensiepen & Güleryüz 1995 σ. 196)"
+    ]
+   },
+   {
+    "claim": "Στον ελληνικό στόλο και τα θωρηκτά «Ύδρα», «Σπέτσαι», «Ψαρά»",
+    "sources": [
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"The naval battle of Elli\" https://averof.hellenicnavy.gr/en/?p=8055",
+     "Wikipedia \"Battle of Elli\" (Hall 2000 σ. 64· Langensiepen & Güleryüz 1995 σ. 196)"
+    ]
+   },
+   {
+    "claim": "Τα οθωμανικά πλοία με ζημιές επιστρέφουν στα Στενά",
+    "sources": [
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"The naval battle of Elli\" https://averof.hellenicnavy.gr/en/?p=8055",
+     "Wikipedia \"Battle of Elli\" (Hall 2000 σ. 64· Langensiepen & Güleryüz 1995 σ. 196)",
+     "[Γ′] PDF σ. 92"
+    ]
+   },
+   {
+    "claim": "Ελάχιστες ελληνικές απώλειες",
+    "sources": [
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"The naval battle of Elli\" https://averof.hellenicnavy.gr/en/?p=8055 (2 απώλειες, ελάχιστες ζημιές)",
+     "Wikipedia \"Battle of Elli\" (Hall 2000 σ. 64· Langensiepen & Güleryüz 1995 σ. 196) (2 νεκροί)"
+    ]
+   },
+   {
+    "claim": "Ο οθωμανικός στόλος κλείνεται στα Στενά και το Αιγαίο μένει στον ελληνικό στόλο",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133",
+     "[Γ′] PDF σ. 92",
+     "Wikipedia \"Battle of Elli\" (Hall 2000 σ. 64· Langensiepen & Güleryüz 1995 σ. 196)"
+    ]
+   },
+   {
+    "claim": "Οι Οθωμανοί δεν μπορούν να μεταφέρουν ενισχύσεις δια θαλάσσης σε Μακεδονία και Ήπειρο",
+    "sources": [
+     "[FHW] \"Foreign policy: the Balkan Wars\" https://www2.fhw.gr/chronos/13/en/foreign_policy/facts/05.html",
+     "Wikipedia \"Battle of Elli\" (Hall 2000 σ. 64· Langensiepen & Güleryüz 1995 σ. 196)"
+    ]
+   }
+  ],
+  "dropped": [
+   "Οθωμανικές απώλειες: Αβέρωφ «τουλάχιστον 58 νεκροί», Wikipedia 18 νεκροί και 41 τραυματίες· διαφωνούν",
+   "Η ταχύτητα των 20 κόμβων του «Αβέρωφ» (μόνο Wikipedia)",
+   "Ότι η ανακωχή υπογράφηκε και από Σερβία και Μαυροβούνιο (μία πηγή)",
+   "Η διαταγή του Κουντουριώτη «Με τη δύναμη του Θεού…» (παράθεση, μία πηγή)"
+  ],
+  "issues": [
+   "Συντεταγμένες κατά προσέγγιση, στη θάλασσα δυτικά του ακρωτηρίου Έλλη· η Wikipedia δίνει 40.20, 26.40 που πέφτει μέσα στα Στενά, γι’ αυτό δεν κρατήθηκε."
+  ]
+ },
+ {
+  "id": "limnos1913",
+  "date": "5 Ιανουαρίου 1913",
+  "date_greg": "18 Ιανουαρίου 1913",
+  "place": "Ανοιχτά της Λήμνου",
+  "lon": 25.55,
+  "lat": 39.8,
+  "cat": "naval",
+  "title": "Ναυμαχία της Λήμνου",
+  "text": "Μετά την Έλλη ο οθωμανικός στόλος σχεδιάζει νέα έξοδο στο Αιγαίο, για να χτυπήσει την ελληνική βάση στη Λήμνο. Λίγες μέρες νωρίτερα το καταδρομικό «Χαμιδιέ» βγαίνει από τα Στενά για να τραβήξει μακριά ελληνικά πλοία. Στις 5 Ιανουαρίου 1913 ο στόλος του Κουντουριώτη ξεκινά από τον Μούδρο και συναντά τα οθωμανικά πλοία κοντά στη Λήμνο. Το «Αβέρωφ» προκαλεί σοβαρές ζημιές στη ναυαρχίδα «Μπαρμπαρός Χαϊρεντίν» και καταδιώκει μόνο του τον εχθρό ως την είσοδο των Στενών. Ύστερα από περίπου τρεις ώρες ο οθωμανικός στόλος επιστρέφει στα Δαρδανέλλια, ενώ από ελληνικής πλευράς τραυματίζεται ένας ναύτης.",
+  "why": "Είναι η τελευταία απόπειρα του οθωμανικού στόλου να σπάσει τον ελληνικό αποκλεισμό: ως το τέλος του πολέμου δεν ξαναβγαίνει από τα Στενά. Η Ελλάδα κρατά πλέον σταθερά τον έλεγχο του Αιγαίου.",
+  "src": [
+   "Ιστορία Γ′ Γυμνασίου",
+   "Ίδρυμα Μείζονος Ελληνισμού",
+   "Πολεμικό Ναυτικό",
+   "ΓΕΣ/ΔΙΣ",
+   "Hall"
+  ],
+  "people": [
+   "Παύλος Κουντουριώτης"
+  ],
+  "sources": [
+   "[Γ′] PDF σ. 92",
+   "[FHW] \"Foreign policy: the Balkan Wars\" https://www2.fhw.gr/chronos/13/en/foreign_policy/facts/05.html",
+   "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"The naval battle of Lemnos\" https://averof.hellenicnavy.gr/en/battleship-g-averof/history/the-naval-battle-of-lemnos/",
+   "[ΓΕΣ] \"The naval battle of Limnos (5 January 1913)\" https://stelexi.army.gr/en/events/the-naval-battle-of-limnos-5-january-1913/ και περιοδικό ΓΕΣ https://army.gr/wp-content/uploads/2025/03/mag_20130101.pdf",
+   "Wikipedia \"Battle of Lemnos (1913)\" (Hall 2000 σ. 65· Langensiepen & Güleryüz σ. 196· USNI Proceedings 1940)"
+  ],
+  "claims": [
+   {
+    "claim": "Ημερομηνία 5 Ιανουαρίου 1913 (18 Ιανουαρίου ν.ημ.)",
+    "sources": [
+     "[FHW] \"Foreign policy: the Balkan Wars\" https://www2.fhw.gr/chronos/13/en/foreign_policy/facts/05.html",
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"The naval battle of Lemnos\" https://averof.hellenicnavy.gr/en/battleship-g-averof/history/the-naval-battle-of-lemnos/",
+     "[ΓΕΣ] \"The naval battle of Limnos (5 January 1913)\" https://stelexi.army.gr/en/events/the-naval-battle-of-limnos-5-january-1913/ και περιοδικό ΓΕΣ https://army.gr/wp-content/uploads/2025/03/mag_20130101.pdf",
+     "Wikipedia \"Battle of Lemnos (1913)\" (Hall 2000 σ. 65· Langensiepen & Güleryüz σ. 196· USNI Proceedings 1940)"
+    ]
+   },
+   {
+    "claim": "Τόπος: ανοιχτά της Λήμνου",
+    "sources": [
+     "Wikipedia \"Battle of Lemnos (1913)\" (Hall 2000 σ. 65· Langensiepen & Güleryüz σ. 196· USNI Proceedings 1940)",
+     "[ΓΕΣ] \"The naval battle of Limnos (5 January 1913)\" https://stelexi.army.gr/en/events/the-naval-battle-of-limnos-5-january-1913/ και περιοδικό ΓΕΣ https://army.gr/wp-content/uploads/2025/03/mag_20130101.pdf (κοντά στο ακρωτήριο Ειρήνη της Λήμνου)"
+    ]
+   },
+   {
+    "claim": "Σκοπός της οθωμανικής εξόδου η ελληνική βάση της Λήμνου / ο έλεγχος του Αιγαίου",
+    "sources": [
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"The naval battle of Lemnos\" https://averof.hellenicnavy.gr/en/battleship-g-averof/history/the-naval-battle-of-lemnos/ («attack the naval base of Lemnos»)",
+     "Wikipedia \"Battle of Lemnos (1913)\" (Hall 2000 σ. 65· Langensiepen & Güleryüz σ. 196· USNI Proceedings 1940)"
+    ]
+   },
+   {
+    "claim": "Λίγες μέρες νωρίτερα το «Χαμιδιέ» βγαίνει για αντιπερισπασμό",
+    "sources": [
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"The naval battle of Lemnos\" https://averof.hellenicnavy.gr/en/battleship-g-averof/history/the-naval-battle-of-lemnos/",
+     "Wikipedia \"Battle of Lemnos (1913)\" (Hall 2000 σ. 65· Langensiepen & Güleryüz σ. 196· USNI Proceedings 1940)"
+    ]
+   },
+   {
+    "claim": "Ο ελληνικός στόλος ξεκινά από τον Μούδρο",
+    "sources": [
+     "Wikipedia \"Battle of Lemnos (1913)\" (Hall 2000 σ. 65· Langensiepen & Güleryüz σ. 196· USNI Proceedings 1940)",
+     "[ΓΕΣ] \"The naval battle of Limnos (5 January 1913)\" https://stelexi.army.gr/en/events/the-naval-battle-of-limnos-5-january-1913/ και περιοδικό ΓΕΣ https://army.gr/wp-content/uploads/2025/03/mag_20130101.pdf (09:45)"
+    ]
+   },
+   {
+    "claim": "Το «Αβέρωφ» προκαλεί σοβαρές ζημιές στη «Μπαρμπαρός Χαϊρεντίν»",
+    "sources": [
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"The naval battle of Lemnos\" https://averof.hellenicnavy.gr/en/battleship-g-averof/history/the-naval-battle-of-lemnos/",
+     "Wikipedia \"Battle of Lemnos (1913)\" (Hall 2000 σ. 65· Langensiepen & Güleryüz σ. 196· USNI Proceedings 1940)",
+     "[ΓΕΣ] \"The naval battle of Limnos (5 January 1913)\" https://stelexi.army.gr/en/events/the-naval-battle-of-limnos-5-january-1913/ και περιοδικό ΓΕΣ https://army.gr/wp-content/uploads/2025/03/mag_20130101.pdf"
+    ]
+   },
+   {
+    "claim": "Το «Αβέρωφ» καταδιώκει μόνο του ως την είσοδο των Στενών",
+    "sources": [
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"The naval battle of Lemnos\" https://averof.hellenicnavy.gr/en/battleship-g-averof/history/the-naval-battle-of-lemnos/",
+     "Wikipedia \"Battle of Lemnos (1913)\" (Hall 2000 σ. 65· Langensiepen & Güleryüz σ. 196· USNI Proceedings 1940)",
+     "[ΓΕΣ] \"The naval battle of Limnos (5 January 1913)\" https://stelexi.army.gr/en/events/the-naval-battle-of-limnos-5-january-1913/ και περιοδικό ΓΕΣ https://army.gr/wp-content/uploads/2025/03/mag_20130101.pdf"
+    ]
+   },
+   {
+    "claim": "Διάρκεια περίπου τρεις ώρες",
+    "sources": [
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"The naval battle of Lemnos\" https://averof.hellenicnavy.gr/en/battleship-g-averof/history/the-naval-battle-of-lemnos/ (αναφορά Κουντουριώτη)",
+     "Wikipedia \"Battle of Lemnos (1913)\" (Hall 2000 σ. 65· Langensiepen & Güleryüz σ. 196· USNI Proceedings 1940) (11:34–14:30)"
+    ]
+   },
+   {
+    "claim": "Ένας Έλληνας τραυματίας",
+    "sources": [
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"The naval battle of Lemnos\" https://averof.hellenicnavy.gr/en/battleship-g-averof/history/the-naval-battle-of-lemnos/",
+     "Wikipedia \"Battle of Lemnos (1913)\" (Hall 2000 σ. 65· Langensiepen & Güleryüz σ. 196· USNI Proceedings 1940)"
+    ]
+   },
+   {
+    "claim": "Τελευταία απόπειρα· ο οθωμανικός στόλος δεν ξαναβγαίνει ως το τέλος του πολέμου",
+    "sources": [
+     "Wikipedia \"Battle of Lemnos (1913)\" (Hall 2000 σ. 65· Langensiepen & Güleryüz σ. 196· USNI Proceedings 1940)",
+     "Πολεμικό Ναυτικό, Θωρηκτό Αβέρωφ, \"The naval battle of Lemnos\" https://averof.hellenicnavy.gr/en/battleship-g-averof/history/the-naval-battle-of-lemnos/"
+    ]
+   },
+   {
+    "claim": "Η Ελλάδα κρατά τον έλεγχο του Αιγαίου",
+    "sources": [
+     "[ΓΕΣ] \"The naval battle of Limnos (5 January 1913)\" https://stelexi.army.gr/en/events/the-naval-battle-of-limnos-5-january-1913/ και περιοδικό ΓΕΣ https://army.gr/wp-content/uploads/2025/03/mag_20130101.pdf",
+     "Wikipedia \"Battle of Lemnos (1913)\" (Hall 2000 σ. 65· Langensiepen & Güleryüz σ. 196· USNI Proceedings 1940)",
+     "[Γ′] PDF σ. 92"
+    ]
+   }
+  ],
+  "dropped": [
+   "Οθωμανικές απώλειες: Αβέρωφ «τουλάχιστον 282 νεκροί και τραυματίες», Wikipedia 41 νεκροί και 104 τραυματίες· διαφωνούν",
+   "Η βύθιση ελληνικού μεταγωγικού στη Σύρο από το «Χαμιδιέ» και η άρνηση του Κουντουριώτη να το καταδιώξει (μόνο Wikipedia)",
+   "Η επιβεβαίωση της υποχώρησης από τους αεροπόρους Μουτούσση και Μωραϊτίνη (μόνο Wikipedia)"
+  ],
+  "issues": [
+   "Συντεταγμένες κατά προσέγγιση: η Wikipedia τοποθετεί τη συνάντηση περίπου 19 χλμ. νοτιοανατολικά της Λήμνου, το ΓΕΣ κοντά στο ακρωτήριο Ειρήνη.",
+   "Μια μελέτη του ΓΕΣ (stelexi.army.gr) αναφέρει «2 Ιανουαρίου»· οι υπόλοιπες πηγές δίνουν 5 Ιανουαρίου (π.ημ.), κρατήθηκε αυτή."
+  ]
+ },
+ {
+  "id": "bizani",
+  "date": "21 Φεβρουαρίου 1913",
+  "date_greg": "6 Μαρτίου 1913",
+  "place": "Ιωάννινα",
+  "lon": 20.85,
+  "lat": 39.66,
+  "cat": "battle",
+  "title": "Το Μπιζάνι και η παράδοση των Ιωαννίνων",
+  "text": "Ο Στρατός της Ηπείρου, με αρχηγό τον αντιστράτηγο Κωνσταντίνο Σαπουντζάκη, φτάνει μπροστά στο Μπιζάνι, οχυρωμένο ύψωμα νότια των Ιωαννίνων, του οποίου την άμυνα είχαν οργανώσει Γερμανοί στρατιωτικοί. Οι επιθέσεις του χειμώνα, με τελευταία τον Ιανουάριο του 1913, αποτυγχάνουν με βαριές απώλειες και την αρχηγία αναλαμβάνει ο διάδοχος Κωνσταντίνος. Στις 20 Φεβρουαρίου ο ελληνικός στρατός κάνει αντιπερισπασμό στα ανατολικά και επιτίθεται κυρίως από τα δυτικά, παρακάμπτοντας το Μπιζάνι. Ο Οθωμανός διοικητής Εσάτ πασάς προτείνει παράδοση και στις 21 Φεβρουαρίου παραδίδει χωρίς όρους την πόλη και τη φρουρά της.",
+  "why": "Με τα Ιωάννινα η Ελλάδα αποκτά τη νότια Ήπειρο, που της επικυρώνεται με τη Συνθήκη του Βουκουρεστίου. Ο στρατός προχωρά και στη Βόρεια Ήπειρο, η οποία όμως δίνεται τελικά στο νέο κράτος της Αλβανίας.",
+  "src": [
+   "Ιστορία ΣΤ′ Δημοτικού",
+   "Ιστορία Γ′ Γυμνασίου",
+   "ΓΕΣ/ΔΙΣ",
+   "Ίδρυμα Μείζονος Ελληνισμού",
+   "Hall"
+  ],
+  "people": [
+   "Κωνσταντίνος (διάδοχος)",
+   "Κωνσταντίνος Σαπουντζάκης",
+   "Εσάτ πασάς"
+  ],
+  "sources": [
+   "[ΣΤ′] PDF σσ. 133–134",
+   "[Γ′] PDF σσ. 92–93",
+   "[ΓΕΣ/ΔΙΣ] «Η Μάχη στο Μπιζάνι και η Απελευθέρωση των Ιωαννίνων» https://stelexi.army.gr/istoriko-gegonos/i-machi-sto-bizani-kai-i-apeleftherosi-ton-ioanninon-19-20-fevrouariou-1913/",
+   "[ΓΕΣ] \"Liberation of Ioannina (21 February 1913)\" https://stelexi.army.gr/en/events/liberation-of-ioannina-21-february-1913/",
+   "[FHW] \"Foreign policy: the Balkan Wars\" https://www2.fhw.gr/chronos/13/en/foreign_policy/facts/05.html",
+   "Wikipedia \"Battle of Bizani\" (Erickson 2003 σσ. 301–304· Hall 2000 σσ. 84–85· ΓΕΣ/ΔΙΣ 1998)"
+  ],
+  "claims": [
+   {
+    "claim": "Ημερομηνία παράδοσης 21 Φεβρουαρίου 1913 (6 Μαρτίου ν.ημ.)",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133",
+     "[Γ′] PDF σ. 92",
+     "[ΓΕΣ/ΔΙΣ] «Η Μάχη στο Μπιζάνι και η Απελευθέρωση των Ιωαννίνων» https://stelexi.army.gr/istoriko-gegonos/i-machi-sto-bizani-kai-i-apeleftherosi-ton-ioanninon-19-20-fevrouariou-1913/",
+     "Wikipedia \"Battle of Bizani\" (Erickson 2003 σσ. 301–304· Hall 2000 σσ. 84–85· ΓΕΣ/ΔΙΣ 1998) (4–6 Μαρτίου [O.S. 19–21 Φεβρ.])"
+    ]
+   },
+   {
+    "claim": "Τόπος: Ιωάννινα· το Μπιζάνι ύψωμα στα νότια περίχωρα",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133",
+     "Wikipedia \"Battle of Bizani\" (Erickson 2003 σσ. 301–304· Hall 2000 σσ. 84–85· ΓΕΣ/ΔΙΣ 1998)",
+     "[ΓΕΣ/ΔΙΣ] «Η Μάχη στο Μπιζάνι και η Απελευθέρωση των Ιωαννίνων» https://stelexi.army.gr/istoriko-gegonos/i-machi-sto-bizani-kai-i-apeleftherosi-ton-ioanninon-19-20-fevrouariou-1913/"
+    ]
+   },
+   {
+    "claim": "Αρχηγός του Στρατού Ηπείρου αρχικά ο αντιστράτηγος Κωνσταντίνος Σαπουντζάκης",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133",
+     "[ΓΕΣ/ΔΙΣ] «Η Μάχη στο Μπιζάνι και η Απελευθέρωση των Ιωαννίνων» https://stelexi.army.gr/istoriko-gegonos/i-machi-sto-bizani-kai-i-apeleftherosi-ton-ioanninon-19-20-fevrouariou-1913/",
+     "Wikipedia \"Battle of Bizani\" (Erickson 2003 σσ. 301–304· Hall 2000 σσ. 84–85· ΓΕΣ/ΔΙΣ 1998)"
+    ]
+   },
+   {
+    "claim": "Την άμυνα του Μπιζανίου είχαν οργανώσει Γερμανοί στρατιωτικοί",
+    "sources": [
+     "[Γ′] PDF σ. 92",
+     "[FHW] \"Foreign policy: the Balkan Wars\" https://www2.fhw.gr/chronos/13/en/foreign_policy/facts/05.html",
+     "Wikipedia \"Battle of Bizani\" (Erickson 2003 σσ. 301–304· Hall 2000 σσ. 84–85· ΓΕΣ/ΔΙΣ 1998) (Colmar von der Goltz)"
+    ]
+   },
+   {
+    "claim": "Πολύμηνη πολιορκία, αποτυχημένες επιθέσεις με τελευταία τον Ιανουάριο 1913 και βαριές απώλειες",
+    "sources": [
+     "[Γ′] PDF σ. 92 («πολύμηνη πολιορκία»)",
+     "[ΓΕΣ/ΔΙΣ] «Η Μάχη στο Μπιζάνι και η Απελευθέρωση των Ιωαννίνων» https://stelexi.army.gr/istoriko-gegonos/i-machi-sto-bizani-kai-i-apeleftherosi-ton-ioanninon-19-20-fevrouariou-1913/ (1–3 Δεκ. 1912, 7–11 Ιαν. 1913)",
+     "Wikipedia \"Battle of Bizani\" (Erickson 2003 σσ. 301–304· Hall 2000 σσ. 84–85· ΓΕΣ/ΔΙΣ 1998) (20 Ιαν. ν.ημ.)",
+     "[FHW] \"Foreign policy: the Balkan Wars\" https://www2.fhw.gr/chronos/13/en/foreign_policy/facts/05.html"
+    ]
+   },
+   {
+    "claim": "Την αρχηγία αναλαμβάνει ο διάδοχος Κωνσταντίνος",
+    "sources": [
+     "[ΓΕΣ/ΔΙΣ] «Η Μάχη στο Μπιζάνι και η Απελευθέρωση των Ιωαννίνων» https://stelexi.army.gr/istoriko-gegonos/i-machi-sto-bizani-kai-i-apeleftherosi-ton-ioanninon-19-20-fevrouariou-1913/ (από 10 Ιανουαρίου 1913)",
+     "Wikipedia \"Battle of Bizani\" (Erickson 2003 σσ. 301–304· Hall 2000 σσ. 84–85· ΓΕΣ/ΔΙΣ 1998)"
+    ]
+   },
+   {
+    "claim": "Τελική επίθεση στις 20 Φεβρουαρίου",
+    "sources": [
+     "[FHW] \"Foreign policy: the Balkan Wars\" https://www2.fhw.gr/chronos/13/en/foreign_policy/facts/05.html (20/21 Φεβρουαρίου)",
+     "[ΓΕΣ/ΔΙΣ] «Η Μάχη στο Μπιζάνι και η Απελευθέρωση των Ιωαννίνων» https://stelexi.army.gr/istoriko-gegonos/i-machi-sto-bizani-kai-i-apeleftherosi-ton-ioanninon-19-20-fevrouariou-1913/",
+     "Wikipedia \"Battle of Bizani\" (Erickson 2003 σσ. 301–304· Hall 2000 σσ. 84–85· ΓΕΣ/ΔΙΣ 1998) (5 Μαρτίου [O.S. 20 Φεβρ.])"
+    ]
+   },
+   {
+    "claim": "Αντιπερισπασμός ανατολικά, κύρια προσπάθεια από τα δυτικά, παράκαμψη του Μπιζανίου",
+    "sources": [
+     "[ΓΕΣ/ΔΙΣ] «Η Μάχη στο Μπιζάνι και η Απελευθέρωση των Ιωαννίνων» https://stelexi.army.gr/istoriko-gegonos/i-machi-sto-bizani-kai-i-apeleftherosi-ton-ioanninon-19-20-fevrouariou-1913/",
+     "Wikipedia \"Battle of Bizani\" (Erickson 2003 σσ. 301–304· Hall 2000 σσ. 84–85· ΓΕΣ/ΔΙΣ 1998)",
+     "[ΣΤ′] PDF σ. 133 («κατάφερε να παρακάμψει το Μπιζάνι»)"
+    ]
+   },
+   {
+    "claim": "Ο Εσάτ πασάς προτείνει παράδοση και παραδίδει χωρίς όρους πόλη και φρουρά",
+    "sources": [
+     "[ΓΕΣ/ΔΙΣ] «Η Μάχη στο Μπιζάνι και η Απελευθέρωση των Ιωαννίνων» https://stelexi.army.gr/istoriko-gegonos/i-machi-sto-bizani-kai-i-apeleftherosi-ton-ioanninon-19-20-fevrouariou-1913/ («άνευ όρων»)",
+     "Wikipedia \"Battle of Bizani\" (Erickson 2003 σσ. 301–304· Hall 2000 σσ. 84–85· ΓΕΣ/ΔΙΣ 1998) («unconditional surrender of Ioannina and the Ottoman garrison»)",
+     "[ΣΤ′] PDF σ. 133"
+    ]
+   },
+   {
+    "claim": "Η Ελλάδα αποκτά τη νότια Ήπειρο, που επικυρώνεται με τη Συνθήκη του Βουκουρεστίου",
+    "sources": [
+     "[Γ′] PDF σ. 93",
+     "[ΣΤ′] PDF σ. 133 (Συνθήκη Λονδίνου: Ήπειρος)"
+    ]
+   },
+   {
+    "claim": "Ο στρατός προχωρά στη Βόρεια Ήπειρο (Αργυρόκαστρο κ.ά.)",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133",
+     "Wikipedia \"Battle of Bizani\" (Erickson 2003 σσ. 301–304· Hall 2000 σσ. 84–85· ΓΕΣ/ΔΙΣ 1998) (Gjirokastër, 3 Μαρτίου π.ημ.)",
+     "[Γ′] PDF σ. 92 («περιοχές της βορείου Ηπείρου»)"
+    ]
+   },
+   {
+    "claim": "Η Βόρεια Ήπειρος δίνεται τελικά στην Αλβανία",
+    "sources": [
+     "[ΣΤ′] PDF σ. 134",
+     "[Γ′] PDF σ. 93"
+    ]
+   }
+  ],
+  "dropped": [
+   "Αριθμός αιχμαλώτων (Wikipedia/Erickson περίπου 8.600)· δεν βρέθηκε δεύτερη πηγή",
+   "Ελληνικές απώλειες (Hall 2014: περίπου 500)· μία πηγή",
+   "Ότι ο βομβαρδισμός ήταν ο ισχυρότερος ως τότε (Wikipedia, χωρίς παραπομπή)",
+   "Ημερομηνία εισόδου του στρατού στην πόλη (21 ή 22 Φεβρουαρίου, βλ. issues)",
+   "Η υποδοχή από τους κατοίκους (ΣΤ′ και ΓΕΣ τη συμφωνούν, αλλά παραλείφθηκε για το όριο λέξεων)"
+  ],
+  "issues": [
+   "Η είσοδος του στρατού στα Ιωάννινα: Γ′ (PDF σ. 92) και ΓΕΣ λένε 21 Φεβρουαρίου (ιππικό 09:00), ΣΤ′ (PDF σ. 133) και ΙΜΕ λένε 22 Φεβρουαρίου. Η κάρτα δίνει μόνο την παράδοση στις 21.",
+   "Wikipedia: ο Εσάτ δέχτηκε την παράδοση στις 23:00 της 6ης Μαρτίου ν.ημ. (21 Φεβρ. π.ημ.)· ΓΕΣ: πρόταση στις 23:00 της 20ής και συνάντηση στις 04:30 της 21ης. Η κάρτα αποφεύγει την ώρα.",
+   "Ο τίτλος του Κωνσταντίνου: διάδοχος ως τις 5 Μαρτίου 1913, άρα στη μάχη είναι ακόμη διάδοχος."
+  ]
+ },
+ {
+  "id": "georgios",
+  "date": "5 Μαρτίου 1913",
+  "date_greg": "18 Μαρτίου 1913",
+  "place": "Θεσσαλονίκη",
+  "lon": 22.94,
+  "lat": 40.63,
+  "cat": "event",
+  "title": "Η δολοφονία του βασιλιά Γεωργίου Α′",
+  "text": "Ο βασιλιάς Γεώργιος Α′, που βασιλεύει από το 1863, μπαίνει στη Θεσσαλονίκη μαζί με τον διάδοχο Κωνσταντίνο στις 29 Οκτωβρίου 1912, λίγες μέρες μετά την κατάληψή της από τον ελληνικό στρατό. Στις 5 Μαρτίου 1913, ενώ κάνει τον περίπατό του στην πόλη, ένας άνδρας, ο Αλέξανδρος Σχινάς, τον πυροβολεί από κοντά στην πλάτη και τον σκοτώνει. Ο δράστης συλλαμβάνεται, αλλά λίγες εβδομάδες αργότερα πεθαίνει πέφτοντας από παράθυρο του αστυνομικού τμήματος, και τα κίνητρά του δεν ξεκαθαρίζονται. Τον Γεώργιο διαδέχεται στον θρόνο ο πρωτότοκος γιος του Κωνσταντίνος.",
+  "why": "Βασιλιάς γίνεται ο Κωνσταντίνος, ο αρχιστράτηγος του πολέμου, ενώ οι μάχες συνεχίζονται. Η δολοφονία γίνεται σε μια πόλη που δεν έχει ακόμη αναγνωριστεί διεθνώς ως ελληνική, κάτι που γίνεται με τη Συνθήκη του Βουκουρεστίου.",
+  "src": [
+   "Ιστορία ΣΤ′ Δημοτικού",
+   "Ιστορία Γ′ Γυμνασίου",
+   "Britannica",
+   "Το Βήμα"
+  ],
+  "people": [
+   "Γεώργιος Α′",
+   "Κωνσταντίνος",
+   "Αλέξανδρος Σχινάς"
+  ],
+  "sources": [
+   "[ΣΤ′] PDF σσ. 132–133",
+   "[Γ′] PDF σσ. 91–93",
+   "Wikipedia \"George I of Greece\" (Christmas σ. 408· The Times 19–20.3.1913· NYT 7.5.1913)",
+   "Britannica \"George I\" (king of Greece) και \"Constantine I\" https://www.britannica.com/biography/George-I-king-of-Greece",
+   "Britannica \"Thessaloniki\" https://www.britannica.com/place/Thessaloniki",
+   "Το Βήμα, \"The Assassination That Shook a Nation\" https://www.tovima.com/vima-history/the-assassination-that-shook-a-nation/",
+   "alfavita.gr, «Η ανεξιχνίαστη δολοφονία του βασιλιά» https://www.alfavita.gr/politiki/409503_i-anexihniasti-dolofonia-toy-basilia"
+  ],
+  "claims": [
+   {
+    "claim": "Ημερομηνία 5 Μαρτίου 1913 (18 Μαρτίου ν.ημ.)",
+    "sources": [
+     "[Γ′] PDF σσ. 91–92 (Μάρτιος 1913)",
+     "Το Βήμα, \"The Assassination That Shook a Nation\" https://www.tovima.com/vima-history/the-assassination-that-shook-a-nation/ (5 Μαρτίου)",
+     "Britannica \"George I\" (king of Greece) και \"Constantine I\" https://www.britannica.com/biography/George-I-king-of-Greece (18 Μαρτίου)",
+     "Wikipedia \"George I of Greece\" (Christmas σ. 408· The Times 19–20.3.1913· NYT 7.5.1913) (18 Μαρτίου ν.ημ.)"
+    ]
+   },
+   {
+    "claim": "Τόπος: Θεσσαλονίκη",
+    "sources": [
+     "[Γ′] PDF σ. 92",
+     "Britannica \"George I\" (king of Greece) και \"Constantine I\" https://www.britannica.com/biography/George-I-king-of-Greece",
+     "Wikipedia \"George I of Greece\" (Christmas σ. 408· The Times 19–20.3.1913· NYT 7.5.1913)"
+    ]
+   },
+   {
+    "claim": "Ο Γεώργιος βασιλεύει από το 1863 (σχεδόν 50 χρόνια)",
+    "sources": [
+     "Wikipedia \"George I of Greece\" (Christmas σ. 408· The Times 19–20.3.1913· NYT 7.5.1913)",
+     "Το Βήμα, \"The Assassination That Shook a Nation\" https://www.tovima.com/vima-history/the-assassination-that-shook-a-nation/"
+    ]
+   },
+   {
+    "claim": "Μπαίνει στη Θεσσαλονίκη με τον διάδοχο Κωνσταντίνο στις 29 Οκτωβρίου 1912",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133 (λεζάντα)",
+     "[Γ′] PDF σ. 92 (λεζάντα)"
+    ]
+   },
+   {
+    "claim": "Η πόλη είχε καταληφθεί από τον ελληνικό στρατό στις 26 Οκτωβρίου 1912",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133",
+     "[Γ′] PDF σ. 92"
+    ]
+   },
+   {
+    "claim": "Δολοφονείται ενώ κάνει τον περίπατό του",
+    "sources": [
+     "Wikipedia \"George I of Greece\" (Christmas σ. 408· The Times 19–20.3.1913· NYT 7.5.1913)",
+     "Το Βήμα, \"The Assassination That Shook a Nation\" https://www.tovima.com/vima-history/the-assassination-that-shook-a-nation/"
+    ]
+   },
+   {
+    "claim": "Δράστης ο Αλέξανδρος Σχινάς",
+    "sources": [
+     "Wikipedia \"George I of Greece\" (Christmas σ. 408· The Times 19–20.3.1913· NYT 7.5.1913)",
+     "Το Βήμα, \"The Assassination That Shook a Nation\" https://www.tovima.com/vima-history/the-assassination-that-shook-a-nation/"
+    ]
+   },
+   {
+    "claim": "Ένας πυροβολισμός από κοντά, στην πλάτη",
+    "sources": [
+     "Wikipedia \"George I of Greece\" (Christmas σ. 408· The Times 19–20.3.1913· NYT 7.5.1913) (Christmas σ. 408)",
+     "Το Βήμα, \"The Assassination That Shook a Nation\" https://www.tovima.com/vima-history/the-assassination-that-shook-a-nation/"
+    ]
+   },
+   {
+    "claim": "Ο δράστης πεθαίνει λίγες εβδομάδες αργότερα πέφτοντας από παράθυρο της αστυνομίας",
+    "sources": [
+     "Wikipedia \"George I of Greece\" (Christmas σ. 408· The Times 19–20.3.1913· NYT 7.5.1913) (NYT 7.5.1913)",
+     "Το Βήμα, \"The Assassination That Shook a Nation\" https://www.tovima.com/vima-history/the-assassination-that-shook-a-nation/"
+    ]
+   },
+   {
+    "claim": "Τα κίνητρα δεν ξεκαθαρίζονται",
+    "sources": [
+     "Το Βήμα, \"The Assassination That Shook a Nation\" https://www.tovima.com/vima-history/the-assassination-that-shook-a-nation/",
+     "alfavita.gr, «Η ανεξιχνίαστη δολοφονία του βασιλιά» https://www.alfavita.gr/politiki/409503_i-anexihniasti-dolofonia-toy-basilia",
+     "Wikipedia \"George I of Greece\" (Christmas σ. 408· The Times 19–20.3.1913· NYT 7.5.1913) (αντιφατικές εκδοχές: χρήματα, σοσιαλιστής, η κυβέρνηση αρνείται πολιτικό κίνητρο)"
+    ]
+   },
+   {
+    "claim": "Τον διαδέχεται ο πρωτότοκος γιος του Κωνσταντίνος",
+    "sources": [
+     "[Γ′] PDF σ. 92",
+     "Britannica \"George I\" (king of Greece) και \"Constantine I\" https://www.britannica.com/biography/George-I-king-of-Greece",
+     "Wikipedia \"George I of Greece\" (Christmas σ. 408· The Times 19–20.3.1913· NYT 7.5.1913)"
+    ]
+   },
+   {
+    "claim": "Ο Κωνσταντίνος ήταν αρχιστράτηγος στον πόλεμο",
+    "sources": [
+     "[ΣΤ′] PDF σσ. 132–133",
+     "[Γ′] PDF σ. 92",
+     "Britannica \"George I\" (king of Greece) και \"Constantine I\" https://www.britannica.com/biography/George-I-king-of-Greece (Constantine I: «restored his reputation during the Balkan Wars»)"
+    ]
+   },
+   {
+    "claim": "Ο πόλεμος συνεχίζεται (Συνθήκη Λονδίνου τον Μάιο 1913)",
+    "sources": [
+     "[Γ′] PDF σ. 93",
+     "[ΣΤ′] PDF σ. 133"
+    ]
+   },
+   {
+    "claim": "Η Θεσσαλονίκη αναγνωρίζεται ελληνική με τη Συνθήκη του Βουκουρεστίου",
+    "sources": [
+     "Wikipedia \"George I of Greece\" (Christmas σ. 408· The Times 19–20.3.1913· NYT 7.5.1913)",
+     "Britannica \"Thessaloniki\" https://www.britannica.com/place/Thessaloniki",
+     "[Γ′] PDF σ. 93"
+    ]
+   }
+  ],
+  "dropped": [
+   "Ότι ο βασιλιάς κυκλοφορούσε χωρίς ουσιαστική φρουρά (μόνο Wikipedia, χωρίς παραπομπή)",
+   "Το ακριβές σημείο (κοντά στον Λευκό Πύργο κατά Wikipedia, οδός Αγίας Τριάδος κατά Βήμα)· διαφέρουν",
+   "Η ώρα (απόγευμα κατά Wikipedia, βράδυ κατά Βήμα)",
+   "Ότι ο Γεώργιος σκόπευε να παραιτηθεί μετά το ιωβηλαίο του Οκτωβρίου 1913 (μόνο Wikipedia/Christmas)",
+   "Η ορκωμοσία του Κωνσταντίνου στις 8 Μαρτίου (μία πηγή)",
+   "Θεωρίες για βουλγαρική ή γερμανική ανάμειξη (αναπόδεικτες)"
+  ],
+  "issues": [
+   "Το Βήμα (αγγλική έκδοση) χαρακτηρίζει λανθασμένα την 5η Μαρτίου «Gregorian»· είναι η ιουλιανή, όπως φαίνεται από Britannica/Wikipedia (18 Μαρτίου).",
+   "Η Britannica (Constantine I) γράφει ότι ανέβηκε στον θρόνο «March 6, 1913»· πιθανή σύγχυση ημερολογίων, δεν χρησιμοποιήθηκε."
+  ]
+ },
+ {
+  "id": "koumanovo",
+  "date": "10–11 Οκτωβρίου 1912",
+  "date_greg": "23–24 Οκτωβρίου 1912",
+  "place": "Κουμάνοβο",
+  "lon": 21.71,
+  "lat": 42.13,
+  "cat": "battle",
+  "title": "Η σερβική νίκη στο Κουμάνοβο",
+  "text": "Με την έναρξη του πολέμου ο σερβικός στρατός, με επικεφαλής τον Ράντομιρ Πούτνικ, προχωρά νότια προς τη Μακεδονία. Στις 10 Οκτωβρίου 1912 η οθωμανική Στρατιά του Βαρδάρη, με διοικητή τον Ζεκί πασά, επιτίθεται πρώτη κοντά στο Κουμάνοβο, όμως οι Σέρβοι κρατούν τις θέσεις τους. Την επόμενη μέρα οι Σέρβοι αντεπιτίθενται και οι Οθωμανοί υποχωρούν άτακτα προς τα νότια. Στη συνέχεια ο σερβικός στρατός μπαίνει στα Σκόπια και, ύστερα από νέες μάχες, στη Μπίτολα (Μοναστήρι).",
+  "why": "Η νίκη δίνει στη Σερβία τη βόρεια Μακεδονία, που τη διατηρεί με τη Συνθήκη του Βουκουρεστίου ως το Μοναστήρι. Οι διαφωνίες της με τη Βουλγαρία για τη Μακεδονία οδηγούν όμως στον Β′ Βαλκανικό Πόλεμο.",
+  "src": [
+   "Ιστορία ΣΤ′ Δημοτικού",
+   "Ιστορία Γ′ Γυμνασίου",
+   "Britannica",
+   "Hall",
+   "Carnegie Report"
+  ],
+  "people": [
+   "Ράντομιρ Πούτνικ",
+   "Ζεκί πασάς"
+  ],
+  "sources": [
+   "[ΣΤ′] PDF σσ. 133, 135",
+   "[Γ′] PDF σσ. 92–93",
+   "[Carnegie] σσ. 62–63",
+   "Britannica \"Balkan Wars\" https://www.britannica.com/topic/Balkan-Wars",
+   "Britannica \"Radomir Putnik\" https://www.britannica.com/biography/Radomir-Putnik",
+   "Wikipedia \"Battle of Kumanovo\" (Ratković, Đurišić & Skoko 1972 σσ. 70–87)",
+   "D. Wybranowski, \"The battle of Kumanovo (23-24 October 1912)\", Balcanica Posnaniensia 20 (2013) 137–179",
+   "E. Sass, \"Turks Defeated at Kirk Kilisse and Kumanovo\", Mental Floss https://mentalfloss.com/blogs/archives/148617",
+   "Wikipedia \"Battle of Monastir (1912)\" (Hall 2000· Erickson 2003)"
+  ],
+  "claims": [
+   {
+    "claim": "Ημερομηνία 10–11 Οκτωβρίου 1912 (23–24 Οκτωβρίου ν.ημ.)",
+    "sources": [
+     "Wikipedia \"Battle of Kumanovo\" (Ratković, Đurišić & Skoko 1972 σσ. 70–87)",
+     "D. Wybranowski, \"The battle of Kumanovo (23-24 October 1912)\", Balcanica Posnaniensia 20 (2013) 137–179",
+     "E. Sass, \"Turks Defeated at Kirk Kilisse and Kumanovo\", Mental Floss https://mentalfloss.com/blogs/archives/148617"
+    ]
+   },
+   {
+    "claim": "Τόπος: Κουμάνοβο (21.71, 42.13)",
+    "sources": [
+     "Wikipedia \"Battle of Kumanovo\" (Ratković, Đurišić & Skoko 1972 σσ. 70–87)",
+     "Britannica \"Balkan Wars\" https://www.britannica.com/topic/Balkan-Wars"
+    ]
+   },
+   {
+    "claim": "Επικεφαλής του σερβικού στρατού ο Ράντομιρ Πούτνικ",
+    "sources": [
+     "Britannica \"Radomir Putnik\" https://www.britannica.com/biography/Radomir-Putnik (commander in chief, «routing the Turks at Kumanovo»)",
+     "Wikipedia \"Battle of Kumanovo\" (Ratković, Đurišić & Skoko 1972 σσ. 70–87) (αρχηγός επιτελείου)"
+    ]
+   },
+   {
+    "claim": "Ο σερβικός στρατός κινείται νότια προς τη Μακεδονία",
+    "sources": [
+     "[Γ′] PDF σ. 92 («στράφηκε νότια προς το Μοναστήρι»)",
+     "Wikipedia \"Battle of Kumanovo\" (Ratković, Đurišić & Skoko 1972 σσ. 70–87)"
+    ]
+   },
+   {
+    "claim": "Οθωμανική Στρατιά του Βαρδάρη υπό τον Ζεκί πασά επιτίθεται πρώτη",
+    "sources": [
+     "Wikipedia \"Battle of Kumanovo\" (Ratković, Đurišić & Skoko 1972 σσ. 70–87)",
+     "E. Sass, \"Turks Defeated at Kirk Kilisse and Kumanovo\", Mental Floss https://mentalfloss.com/blogs/archives/148617"
+    ]
+   },
+   {
+    "claim": "Οι Σέρβοι κρατούν τις θέσεις τους",
+    "sources": [
+     "Wikipedia \"Battle of Kumanovo\" (Ratković, Đurišić & Skoko 1972 σσ. 70–87)",
+     "E. Sass, \"Turks Defeated at Kirk Kilisse and Kumanovo\", Mental Floss https://mentalfloss.com/blogs/archives/148617 (η επίθεση αποτυγχάνει)"
+    ]
+   },
+   {
+    "claim": "Σερβική αντεπίθεση και νίκη την επόμενη μέρα",
+    "sources": [
+     "Wikipedia \"Battle of Kumanovo\" (Ratković, Đurišić & Skoko 1972 σσ. 70–87)",
+     "D. Wybranowski, \"The battle of Kumanovo (23-24 October 1912)\", Balcanica Posnaniensia 20 (2013) 137–179",
+     "Britannica \"Balkan Wars\" https://www.britannica.com/topic/Balkan-Wars"
+    ]
+   },
+   {
+    "claim": "Οι Οθωμανοί υποχωρούν άτακτα προς τα νότια",
+    "sources": [
+     "Wikipedia \"Battle of Kumanovo\" (Ratković, Đurišić & Skoko 1972 σσ. 70–87) («in disorder»)",
+     "E. Sass, \"Turks Defeated at Kirk Kilisse and Kumanovo\", Mental Floss https://mentalfloss.com/blogs/archives/148617 («forced to retreat southwards»)"
+    ]
+   },
+   {
+    "claim": "Οι Σέρβοι μπαίνουν στα Σκόπια",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133",
+     "Britannica \"Balkan Wars\" https://www.britannica.com/topic/Balkan-Wars"
+    ]
+   },
+   {
+    "claim": "Οι Σέρβοι παίρνουν, ύστερα από νέες μάχες, το Μοναστήρι",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133",
+     "Britannica \"Balkan Wars\" https://www.britannica.com/topic/Balkan-Wars («enabled it to capture Bitola»)",
+     "Wikipedia \"Battle of Monastir (1912)\" (Hall 2000· Erickson 2003)"
+    ]
+   },
+   {
+    "claim": "Η νίκη δίνει στη Σερβία τη βόρεια Μακεδονία",
+    "sources": [
+     "E. Sass, \"Turks Defeated at Kirk Kilisse and Kumanovo\", Mental Floss https://mentalfloss.com/blogs/archives/148617 («ceding northern Macedonia to Serbian control»)",
+     "Britannica \"Balkan Wars\" https://www.britannica.com/topic/Balkan-Wars"
+    ]
+   },
+   {
+    "claim": "Με τη Συνθήκη Βουκουρεστίου η Σερβία κρατά τη βορειοδυτική Μακεδονία ως το Μοναστήρι",
+    "sources": [
+     "[Γ′] PDF σ. 93",
+     "[ΣΤ′] PDF σ. 135 (χάρτης: «Νέα Σερβία, στη Σερβία το 1913»)"
+    ]
+   },
+   {
+    "claim": "Οι διαφωνίες με τη Βουλγαρία για τη Μακεδονία οδηγούν στον Β′ Βαλκανικό",
+    "sources": [
+     "[Γ′] PDF σ. 93",
+     "[Carnegie] σσ. 62–63"
+    ]
+   }
+  ],
+  "dropped": [
+   "Αριθμοί (132.000 Σέρβοι, 65.000 Οθωμανοί): Wikipedia και Mental Floss συμφωνούν, αλλά η δεύτερη πιθανότατα αντιγράφει την πρώτη",
+   "Απώλειες: Wikipedia/Ratković περίπου 4.500 Οθωμανοί, Mental Floss 12.000, Erickson 7.000· διαφωνούν",
+   "Ο διάδοχος Αλέξανδρος ως διοικητής της Α′ Στρατιάς (μόνο Wikipedia)",
+   "Ημερομηνία εισόδου στα Σκόπια (13 Οκτωβρίου π.ημ.) και στο Μοναστήρι (6 Νοεμβρίου π.ημ.): η καθεμία από μία πηγή",
+   "Συνάντηση σερβικού ιππικού με τον ελληνικό στρατό στη Φλώρινα (μόνο Wikipedia)"
+  ],
+  "issues": [
+   "Το Carnegie (σ. 57) δίνει «Monastir (October 28)», που δεν ταιριάζει με καμία από τις άλλες πηγές (μάχη 16–19 Νοεμβρίου ν.ημ.)· δεν χρησιμοποιήθηκε.",
+   "Βρετανικές σελίδες (Britannica) δεν άνοιγαν απευθείας (403)· χρησιμοποιήθηκαν τα αποσπάσματά τους από αναζήτηση."
+  ]
+ },
+ {
+  "id": "loule",
+  "date": "9 Οκτωβρίου – 5 Νοεμβρίου 1912",
+  "date_greg": "22 Οκτωβρίου – 18 Νοεμβρίου 1912",
+  "place": "Λουλέ Μπουργκάς",
+  "lon": 27.36,
+  "lat": 41.4,
+  "cat": "battle",
+  "title": "Οι βουλγαρικές νίκες στη Θράκη",
+  "text": "Ο κύριος όγκος του βουλγαρικού στρατού επιτίθεται στην Ανατολική Θράκη. Στις 9–11 Οκτωβρίου 1912 νικά τους Οθωμανούς στις Σαράντα Εκκλησιές (Λοζένγκραντ), που ο οθωμανικός στρατός εγκαταλείπει, ενώ η Αδριανούπολη μένει αποκλεισμένη. Λίγες μέρες αργότερα οι Βούλγαροι νικούν ξανά στο Λουλέ Μπουργκάς, σε μάχη που τελειώνει στις 20 Οκτωβρίου, και οι Οθωμανοί υποχωρούν στις οχυρές γραμμές της Τσατάλτζας, την τελευταία άμυνα πριν από την Κωνσταντινούπολη. Εκεί, στις 4–5 Νοεμβρίου, η βουλγαρική επίθεση αποκρούεται με περίπου 12.000 απώλειες, ενώ στον στρατό απλώνεται η χολέρα.",
+  "why": "Μέσα σε έναν μήνα ο βουλγαρικός στρατός φτάνει κοντά στην Κωνσταντινούπολη, αλλά σταματά στην Τσατάλτζα. Η αποτυχία εκεί οδηγεί τη Βουλγαρία να δεχτεί ανακωχή με την Οθωμανική Αυτοκρατορία τον Νοέμβριο του 1912.",
+  "src": [
+   "Ιστορία Γ′ Γυμνασίου",
+   "Britannica",
+   "Hall",
+   "Carnegie Report"
+  ],
+  "people": [],
+  "sources": [
+   "[Γ′] PDF σ. 92",
+   "[Carnegie] σσ. 48, 57",
+   "Britannica \"Balkan Wars\" https://www.britannica.com/topic/Balkan-Wars",
+   "Wikipedia \"Battle of Kirk Kilisse\" (Hall 2000 σσ. 26–29· Markov 2012)",
+   "E. Sass, \"Turks Defeated at Kirk Kilisse and Kumanovo\", Mental Floss https://mentalfloss.com/blogs/archives/148617",
+   "Wikipedia \"Battle of Lule Burgas\" (Erickson 2003· Hall 2000 σσ. 28–31)",
+   "Balkan Military History (D. Watson), \"Çatalca Lines\" https://www.balkanhistory.org/catalca-lines.html (Erickson 2003· Hall 2000)",
+   "Wikipedia \"First Battle of Çatalca\" (Markov 2012 σ. 252· Erickson 2003 σσ. 134–135)",
+   "Wikipedia \"First Balkan War\" (Fotakis 2005· Erickson 2003)"
+  ],
+  "claims": [
+   {
+    "claim": "Ημερομηνίες κάρτας 9 Οκτωβρίου – 5 Νοεμβρίου 1912 (22 Οκτωβρίου – 18 Νοεμβρίου ν.ημ.)",
+    "sources": [
+     "Wikipedia \"Battle of Kirk Kilisse\" (Hall 2000 σσ. 26–29· Markov 2012) (22–24 Οκτ.)",
+     "E. Sass, \"Turks Defeated at Kirk Kilisse and Kumanovo\", Mental Floss https://mentalfloss.com/blogs/archives/148617 (22–24 Οκτ.)",
+     "Wikipedia \"First Battle of Çatalca\" (Markov 2012 σ. 252· Erickson 2003 σσ. 134–135) (17–18 Νοεμ. [O.S. 4–5 Νοεμ.])",
+     "Balkan Military History (D. Watson), \"Çatalca Lines\" https://www.balkanhistory.org/catalca-lines.html (Erickson 2003· Hall 2000) (17–18 Νοεμ.)"
+    ]
+   },
+   {
+    "claim": "Τόπος: Λουλέ Μπουργκάς (27.36, 41.40)",
+    "sources": [
+     "Wikipedia \"Battle of Lule Burgas\" (Erickson 2003· Hall 2000 σσ. 28–31)",
+     "Britannica \"Balkan Wars\" https://www.britannica.com/topic/Balkan-Wars"
+    ]
+   },
+   {
+    "claim": "Ο κύριος όγκος του βουλγαρικού στρατού στη Θράκη",
+    "sources": [
+     "[Carnegie] σ. 48 («The whole of the Bulgarian army will operate in the valley of the Maritza»)",
+     "[Γ′] PDF σ. 92"
+    ]
+   },
+   {
+    "claim": "Νίκη στις Σαράντα Εκκλησιές (Λοζένγκραντ / Kirk Kilisse) 9–11 Οκτωβρίου π.ημ.",
+    "sources": [
+     "Wikipedia \"Battle of Kirk Kilisse\" (Hall 2000 σσ. 26–29· Markov 2012)",
+     "E. Sass, \"Turks Defeated at Kirk Kilisse and Kumanovo\", Mental Floss https://mentalfloss.com/blogs/archives/148617",
+     "Britannica \"Balkan Wars\" https://www.britannica.com/topic/Balkan-Wars",
+     "[Carnegie] σ. 57"
+    ]
+   },
+   {
+    "claim": "Ο οθωμανικός στρατός εγκαταλείπει την πόλη",
+    "sources": [
+     "Wikipedia \"Battle of Kirk Kilisse\" (Hall 2000 σσ. 26–29· Markov 2012)",
+     "E. Sass, \"Turks Defeated at Kirk Kilisse and Kumanovo\", Mental Floss https://mentalfloss.com/blogs/archives/148617"
+    ]
+   },
+   {
+    "claim": "Η Αδριανούπολη μένει αποκλεισμένη",
+    "sources": [
+     "E. Sass, \"Turks Defeated at Kirk Kilisse and Kumanovo\", Mental Floss https://mentalfloss.com/blogs/archives/148617",
+     "Wikipedia \"Battle of Kirk Kilisse\" (Hall 2000 σσ. 26–29· Markov 2012) (η Β′ Στρατιά αποκλείει την Αδριανούπολη)",
+     "Britannica \"Siege of Adrianople (1912–13)\" https://www.britannica.com/event/Siege-of-Adrianople-1912-13"
+    ]
+   },
+   {
+    "claim": "Νίκη στο Λουλέ Μπουργκάς",
+    "sources": [
+     "Britannica \"Balkan Wars\" https://www.britannica.com/topic/Balkan-Wars",
+     "Wikipedia \"Battle of Lule Burgas\" (Erickson 2003· Hall 2000 σσ. 28–31)",
+     "[Carnegie] σ. 57"
+    ]
+   },
+   {
+    "claim": "Η μάχη τελειώνει στις 20 Οκτωβρίου π.ημ. (2 Νοεμβρίου ν.ημ.)",
+    "sources": [
+     "Wikipedia \"Battle of Lule Burgas\" (Erickson 2003· Hall 2000 σσ. 28–31)",
+     "Balkan Military History (D. Watson), \"Çatalca Lines\" https://www.balkanhistory.org/catalca-lines.html (Erickson 2003· Hall 2000)"
+    ]
+   },
+   {
+    "claim": "Οι Οθωμανοί υποχωρούν στη γραμμή της Τσατάλτζας",
+    "sources": [
+     "Wikipedia \"Battle of Lule Burgas\" (Erickson 2003· Hall 2000 σσ. 28–31)",
+     "Balkan Military History (D. Watson), \"Çatalca Lines\" https://www.balkanhistory.org/catalca-lines.html (Erickson 2003· Hall 2000)"
+    ]
+   },
+   {
+    "claim": "Η Τσατάλτζα, τελευταία άμυνα πριν από την Κωνσταντινούπολη",
+    "sources": [
+     "Wikipedia \"First Battle of Çatalca\" (Markov 2012 σ. 252· Erickson 2003 σσ. 134–135)",
+     "Britannica \"Balkan Wars\" https://www.britannica.com/topic/Balkan-Wars"
+    ]
+   },
+   {
+    "claim": "Η βουλγαρική επίθεση της 4–5 Νοεμβρίου αποκρούεται",
+    "sources": [
+     "Wikipedia \"First Battle of Çatalca\" (Markov 2012 σ. 252· Erickson 2003 σσ. 134–135)",
+     "Balkan Military History (D. Watson), \"Çatalca Lines\" https://www.balkanhistory.org/catalca-lines.html (Erickson 2003· Hall 2000)",
+     "Britannica \"Balkan Wars\" https://www.britannica.com/topic/Balkan-Wars"
+    ]
+   },
+   {
+    "claim": "Περίπου 12.000 βουλγαρικές απώλειες",
+    "sources": [
+     "Wikipedia \"First Battle of Çatalca\" (Markov 2012 σ. 252· Erickson 2003 σσ. 134–135) (12.012, Markov σ. 252)",
+     "Balkan Military History (D. Watson), \"Çatalca Lines\" https://www.balkanhistory.org/catalca-lines.html (Erickson 2003· Hall 2000) (πάνω από 12.000)"
+    ]
+   },
+   {
+    "claim": "Χολέρα στον βουλγαρικό στρατό",
+    "sources": [
+     "Balkan Military History (D. Watson), \"Çatalca Lines\" https://www.balkanhistory.org/catalca-lines.html (Erickson 2003· Hall 2000)",
+     "Wikipedia \"First Balkan War\" (Fotakis 2005· Erickson 2003)",
+     "Wikipedia \"First Battle of Çatalca\" (Markov 2012 σ. 252· Erickson 2003 σσ. 134–135)"
+    ]
+   },
+   {
+    "claim": "Η αποτυχία στην Τσατάλτζα οδηγεί σε ανακωχή τον Νοέμβριο 1912",
+    "sources": [
+     "Britannica \"Balkan Wars\" https://www.britannica.com/topic/Balkan-Wars (failure of the assault on the Çatalca line → armistice)",
+     "Balkan Military History (D. Watson), \"Çatalca Lines\" https://www.balkanhistory.org/catalca-lines.html (Erickson 2003· Hall 2000) (armistice 3 December)",
+     "Wikipedia \"First Battle of Çatalca\" (Markov 2012 σ. 252· Erickson 2003 σσ. 134–135)"
+    ]
+   }
+  ],
+  "dropped": [
+   "Αριθμοί και απώλειες στο Λουλέ Μπουργκάς (Wikipedia: 108.000 Βούλγαροι, 130.000 Οθωμανοί, περίπου 20.000 και 22.000 απώλειες)· μία πηγή",
+   "Ότι ήταν η πιο αιματηρή μάχη του πολέμου ή η μεγαλύτερη στην Ευρώπη από το 1870 ως το 1914 (μόνο Wikipedia)",
+   "Ημερομηνία έναρξης της μάχης του Λουλέ Μπουργκάς: 28 (Wikipedia) ή 29 Οκτωβρίου ν.ημ. (balkanhistory)",
+   "Ο Ράντκο Δημητρίεφ ως διοικητής (μία ελεγμένη πηγή)",
+   "Απόσταση της Τσατάλτζας από την Κωνσταντινούπολη (περίπου 30 χλμ., μόνο Wikipedia)"
+  ],
+  "issues": [
+   "Κανένα ελληνικό σχολικό βιβλίο δεν αναφέρει τις μάχες αυτές ονομαστικά· το Γ′ λέει γενικά ότι ο βουλγαρικός στρατός «κατέλαβε την περιοχή της Θράκης».",
+   "Το Carnegie (σ. 57) μιλά για «repulsion of the Turks at … Tchataldja», που αντιφάσκει με όλες τις άλλες πηγές (βουλγαρική αποτυχία)· δεν χρησιμοποιήθηκε γι’ αυτό.",
+   "Ελληνικό όνομα: χρησιμοποιήθηκαν «Σαράντα Εκκλησιές (Λοζένγκραντ)» και «Λουλέ Μπουργκάς»· σήμερα Kırklareli και Lüleburgaz."
+  ]
+ },
+ {
+  "id": "albania",
+  "date": "15 Νοεμβρίου 1912",
+  "date_greg": "28 Νοεμβρίου 1912",
+  "place": "Βλόρα (Αυλώνας)",
+  "lon": 19.49,
+  "lat": 40.47,
+  "cat": "pol",
+  "title": "Η ανακήρυξη της ανεξαρτησίας της Αλβανίας",
+  "text": "Καθώς οι στρατοί της Σερβίας, του Μαυροβουνίου και της Ελλάδας προχωρούν σε περιοχές όπου ζουν Αλβανοί, οι σύμμαχοι σχεδιάζουν να μοιράσουν τα οθωμανικά εδάφη της Ευρώπης. Στις 15 Νοεμβρίου 1912 συνέλευση αντιπροσώπων στον Αυλώνα, με επικεφαλής τον Ισμαήλ Κεμάλ, ανακηρύσσει την ανεξαρτησία της Αλβανίας. Το νέο κράτος το στηρίζουν η Αυστροουγγαρία και η Ιταλία, και η Αυστροουγγαρία το βλέπει ως τρόπο να κρατήσει τη Σερβία μακριά από την Αδριατική. Τον Δεκέμβριο η Διάσκεψη των Πρέσβεων στο Λονδίνο δέχεται τη δημιουργία αλβανικού κράτους και τον Ιούλιο του 1913 οι Δυνάμεις το αναγνωρίζουν ως ανεξάρτητο ηγεμονικό κράτος.",
+  "why": "Γεννιέται ένα νέο βαλκανικό κράτος με σύνορα που ορίζουν οι Μεγάλες Δυνάμεις. Η Σερβία χάνει την έξοδο στη θάλασσα που ήθελε, και η Βόρεια Ήπειρος, όπου είχε προχωρήσει ο ελληνικός στρατός, δίνεται στην Αλβανία.",
+  "src": [
+   "Ιστορία ΣΤ′ Δημοτικού",
+   "Ιστορία Γ′ Γυμνασίου",
+   "Britannica",
+   "Carnegie Report"
+  ],
+  "people": [
+   "Ισμαήλ Κεμάλ"
+  ],
+  "sources": [
+   "[ΣΤ′] PDF σσ. 133–135",
+   "[Γ′] PDF σ. 93",
+   "[Carnegie] σσ. 47, 62, 168",
+   "Britannica \"Vlorë proclamation\", \"Ismail Qemal\", \"History of Albania\" https://www.britannica.com/event/Vlore-proclamation",
+   "Wikipedia \"Albanian Declaration of Independence\" (Pollo & Pulaha· Radivojevic 2014· Mowat)",
+   "Πρώτο Θέμα, \"The forgotten day Greece chose the Aegean islands over Northern Epirus\" https://en.protothema.gr/article/971429/"
+  ],
+  "claims": [
+   {
+    "claim": "Ημερομηνία 15 Νοεμβρίου 1912 (28 Νοεμβρίου ν.ημ.)",
+    "sources": [
+     "Britannica \"Vlorë proclamation\", \"Ismail Qemal\", \"History of Albania\" https://www.britannica.com/event/Vlore-proclamation (28 Νοεμβρίου)",
+     "Wikipedia \"Albanian Declaration of Independence\" (Pollo & Pulaha· Radivojevic 2014· Mowat) (15/28)"
+    ]
+   },
+   {
+    "claim": "Τόπος: Αυλώνας (Βλόρα)",
+    "sources": [
+     "Britannica \"Vlorë proclamation\", \"Ismail Qemal\", \"History of Albania\" https://www.britannica.com/event/Vlore-proclamation",
+     "Wikipedia \"Albanian Declaration of Independence\" (Pollo & Pulaha· Radivojevic 2014· Mowat)"
+    ]
+   },
+   {
+    "claim": "Οι στρατοί Σερβίας, Μαυροβουνίου, Ελλάδας προχωρούν σε αλβανικές περιοχές",
+    "sources": [
+     "Britannica \"Vlorë proclamation\", \"Ismail Qemal\", \"History of Albania\" https://www.britannica.com/event/Vlore-proclamation («Greek, Serbian, and Montenegrin armies advanced into Albanian territories»)",
+     "[ΣΤ′] PDF σ. 133 (ο ελληνικός στρατός στη Βόρεια Ήπειρο)",
+     "Wikipedia \"Albanian Declaration of Independence\" (Pollo & Pulaha· Radivojevic 2014· Mowat)"
+    ]
+   },
+   {
+    "claim": "Οι σύμμαχοι σχεδιάζουν διανομή των ευρωπαϊκών εδαφών της Οθωμανικής Αυτοκρατορίας",
+    "sources": [
+     "Wikipedia \"Albanian Declaration of Independence\" (Pollo & Pulaha· Radivojevic 2014· Mowat)",
+     "[Carnegie] σ. 47 (σερβικό σχέδιο διανομής απέναντι στη «Μεγάλη Αλβανία»)"
+    ]
+   },
+   {
+    "claim": "Η συνέλευση, με επικεφαλής τον Ισμαήλ Κεμάλ, ανακηρύσσει την ανεξαρτησία",
+    "sources": [
+     "Britannica \"Vlorë proclamation\", \"Ismail Qemal\", \"History of Albania\" https://www.britannica.com/event/Vlore-proclamation",
+     "Wikipedia \"Albanian Declaration of Independence\" (Pollo & Pulaha· Radivojevic 2014· Mowat)"
+    ]
+   },
+   {
+    "claim": "Στήριξη από Αυστροουγγαρία και Ιταλία",
+    "sources": [
+     "Britannica \"Vlorë proclamation\", \"Ismail Qemal\", \"History of Albania\" https://www.britannica.com/event/Vlore-proclamation",
+     "Wikipedia \"Albanian Declaration of Independence\" (Pollo & Pulaha· Radivojevic 2014· Mowat)"
+    ]
+   },
+   {
+    "claim": "Η Αυστροουγγαρία βλέπει το κράτος ως τρόπο να κρατήσει τη Σερβία μακριά από την Αδριατική",
+    "sources": [
+     "Wikipedia \"Albanian Declaration of Independence\" (Pollo & Pulaha· Radivojevic 2014· Mowat) (Radivojevic 2014)",
+     "Britannica \"Vlorë proclamation\", \"Ismail Qemal\", \"History of Albania\" https://www.britannica.com/event/Vlore-proclamation (η Σερβία ήθελε έξοδο στη θάλασσα)",
+     "[Carnegie] σ. 62 (η Σερβία «had lost the Adriatic littoral»)"
+    ]
+   },
+   {
+    "claim": "Τον Δεκέμβριο η Διάσκεψη των Πρέσβεων στο Λονδίνο δέχεται αλβανικό κράτος",
+    "sources": [
+     "Britannica \"Vlorë proclamation\", \"Ismail Qemal\", \"History of Albania\" https://www.britannica.com/event/Vlore-proclamation",
+     "Wikipedia \"Albanian Declaration of Independence\" (Pollo & Pulaha· Radivojevic 2014· Mowat) (17 Δεκεμβρίου 1912 ν.ημ.)"
+    ]
+   },
+   {
+    "claim": "Τον Ιούλιο 1913 αναγνώριση ως ανεξάρτητο ηγεμονικό κράτος",
+    "sources": [
+     "Britannica \"Vlorë proclamation\", \"Ismail Qemal\", \"History of Albania\" https://www.britannica.com/event/Vlore-proclamation (29 Ιουλίου 1913)",
+     "Wikipedia \"Albanian Declaration of Independence\" (Pollo & Pulaha· Radivojevic 2014· Mowat)"
+    ]
+   },
+   {
+    "claim": "Τα σύνορα ορίζονται από τις Μεγάλες Δυνάμεις",
+    "sources": [
+     "Britannica \"Vlorë proclamation\", \"Ismail Qemal\", \"History of Albania\" https://www.britannica.com/event/Vlore-proclamation",
+     "Πρώτο Θέμα, \"The forgotten day Greece chose the Aegean islands over Northern Epirus\" https://en.protothema.gr/article/971429/ (Πρωτόκολλο Φλωρεντίας 1914)"
+    ]
+   },
+   {
+    "claim": "Η Σερβία χάνει την έξοδο στην Αδριατική",
+    "sources": [
+     "[Carnegie] σσ. 62, 168",
+     "Britannica \"Vlorë proclamation\", \"Ismail Qemal\", \"History of Albania\" https://www.britannica.com/event/Vlore-proclamation"
+    ]
+   },
+   {
+    "claim": "Η Βόρεια Ήπειρος δίνεται στην Αλβανία",
+    "sources": [
+     "[ΣΤ′] PDF σ. 134",
+     "[Γ′] PDF σ. 93",
+     "Πρώτο Θέμα, \"The forgotten day Greece chose the Aegean islands over Northern Epirus\" https://en.protothema.gr/article/971429/"
+    ]
+   }
+  ],
+  "dropped": [
+   "Αριθμός αντιπροσώπων: Britannica 83, Wikipedia 40 υπογραφές από 79 εγγεγραμμένους· διαφωνούν",
+   "Ο σχηματισμός προσωρινής κυβέρνησης (4 Δεκεμβρίου ν.ημ.) και η ύψωση της σημαίας (μόνο Wikipedia)",
+   "Η εξέγερση των Αλβανών την άνοιξη και το καλοκαίρι του 1912 (Carnegie σ. 47 και Wikipedia, παραλείφθηκε για το όριο λέξεων)",
+   "Η Συνθήκη του Λονδίνου ως αλβανική «αυτονομία υπό τον σουλτάνο» (Wikipedia/Mowat) έναντι ανεξαρτησίας (Wikipedia First Balkan War)· αντιφατικό"
+  ],
+  "issues": [
+   "Το ΣΤ′ (PDF σ. 133) γράφει ότι ο ελληνικός στρατός μετά τα Ιωάννινα «έφτασε έως τον Αυλώνα»· δεν το επιβεβαίωσε άλλη πηγή, γι’ αυτό η κάρτα λέει μόνο «Βόρεια Ήπειρος».",
+   "Ο Αυλώνας είναι αρσενικό στο ΣΤ′ («τον Αυλώνα»)· η κάρτα το ακολουθεί."
+  ]
+ },
+ {
+  "id": "adrianoupoli",
+  "date": "13 Μαρτίου 1913",
+  "date_greg": "26 Μαρτίου 1913",
+  "place": "Έντιρνε (Αδριανούπολη)",
+  "lon": 26.56,
+  "lat": 41.68,
+  "cat": "battle",
+  "title": "Η πτώση της Αδριανούπολης",
+  "text": "Από τα τέλη Οκτωβρίου 1912 ο βουλγαρικός στρατός πολιορκεί την Αδριανούπολη, ενισχυμένος από δύο σερβικές μεραρχίες με βαρύ πυροβολικό. Η ανακωχή του Νοεμβρίου διακόπτεται όταν τον Ιανουάριο του 1913 οι Νεότουρκοι ανατρέπουν με πραξικόπημα την οθωμανική κυβέρνηση, και ο πόλεμος ξαναρχίζει. Στις 11 Μαρτίου 1913 αρχίζει η τελική επίθεση και στις 13 Μαρτίου ο Οθωμανός διοικητής Μεχμέτ Σουκρή πασάς παραδίδεται στους Βουλγάρους. Οι αιχμάλωτοι στρατιώτες κρατούνται σε ένα νησάκι του ποταμού Τούντζα, όπου πολλοί πεθαίνουν από πείνα, κρύο και αρρώστιες.",
+  "why": "Η Αδριανούπολη πέφτει λίγο πριν από τη Συνθήκη του Λονδίνου, που τερματίζει τον Α′ Βαλκανικό Πόλεμο. Η Βουλγαρία όμως δεν την κρατά: τον Ιούλιο του 1913, στον Β′ Βαλκανικό Πόλεμο, την ανακαταλαμβάνει ο οθωμανικός στρατός.",
+  "src": [
+   "Ιστορία ΣΤ′ Δημοτικού",
+   "Ιστορία Γ′ Γυμνασίου",
+   "Britannica",
+   "Hall",
+   "Carnegie Report"
+  ],
+  "people": [
+   "Μεχμέτ Σουκρή πασάς"
+  ],
+  "sources": [
+   "[ΣΤ′] PDF σ. 133",
+   "[Γ′] PDF σ. 93",
+   "[Carnegie] σσ. 48, 57, 71, 109–113, 168",
+   "Britannica \"Siege of Adrianople (1912–13)\" https://www.britannica.com/event/Siege-of-Adrianople-1912-13",
+   "Britannica \"Enver Paşa\" και \"Sublime Porte Incident\" https://www.britannica.com/biography/Enver-Pasa",
+   "Wikipedia \"Siege of Adrianople (1912–1913)\" (Hall 2000 σ. 39· Ivanov)",
+   "Wikipedia \"First Balkan War\" (Fotakis 2005· Erickson 2003)",
+   "E. Sass, \"World War I Centennial: Fall of Adrianople\", Mental Floss https://www.mentalfloss.com/history/world-war-i/world-war-i-centennial-fall-adrianople",
+   "Balkan Military History (D. Watson), \"Çatalca Lines\" https://www.balkanhistory.org/catalca-lines.html (Erickson 2003· Hall 2000)",
+   "Wikipedia \"Balkan Wars Memorial Cemetery in Edirne\" (Alp, Karadeniz Araştırmaları 15/60· Levy 2002 σ. 187)"
+  ],
+  "claims": [
+   {
+    "claim": "Ημερομηνία 13 Μαρτίου 1913 (26 Μαρτίου ν.ημ.)",
+    "sources": [
+     "[Carnegie] σ. 168 («Adrianople (March 13/26)»)",
+     "Britannica \"Siege of Adrianople (1912–13)\" https://www.britannica.com/event/Siege-of-Adrianople-1912-13",
+     "Wikipedia \"Siege of Adrianople (1912–1913)\" (Hall 2000 σ. 39· Ivanov)"
+    ]
+   },
+   {
+    "claim": "Τόπος: Αδριανούπολη (Έντιρνε)",
+    "sources": [
+     "Britannica \"Siege of Adrianople (1912–13)\" https://www.britannica.com/event/Siege-of-Adrianople-1912-13",
+     "Wikipedia \"Siege of Adrianople (1912–1913)\" (Hall 2000 σ. 39· Ivanov)"
+    ]
+   },
+   {
+    "claim": "Η Αδριανούπολη καταλαμβάνεται από τους Βουλγάρους",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133",
+     "Britannica \"Siege of Adrianople (1912–13)\" https://www.britannica.com/event/Siege-of-Adrianople-1912-13",
+     "[Carnegie] σ. 109"
+    ]
+   },
+   {
+    "claim": "Πολιορκία από τα τέλη Οκτωβρίου 1912 (3 Νοεμβρίου ν.ημ.)",
+    "sources": [
+     "Britannica \"Siege of Adrianople (1912–13)\" https://www.britannica.com/event/Siege-of-Adrianople-1912-13",
+     "Wikipedia \"Siege of Adrianople (1912–1913)\" (Hall 2000 σ. 39· Ivanov)"
+    ]
+   },
+   {
+    "claim": "Δύο σερβικές μεραρχίες με βαρύ/πολιορκητικό πυροβολικό",
+    "sources": [
+     "[Carnegie] σ. 48 («two divisions with siege artillery»)",
+     "Wikipedia \"Siege of Adrianople (1912–1913)\" (Hall 2000 σ. 39· Ivanov)",
+     "E. Sass, \"World War I Centennial: Fall of Adrianople\", Mental Floss https://www.mentalfloss.com/history/world-war-i/world-war-i-centennial-fall-adrianople (Serbian heavy artillery)"
+    ]
+   },
+   {
+    "claim": "Ανακωχή τον Νοέμβριο 1912",
+    "sources": [
+     "Wikipedia \"First Balkan War\" (Fotakis 2005· Erickson 2003)",
+     "Balkan Military History (D. Watson), \"Çatalca Lines\" https://www.balkanhistory.org/catalca-lines.html (Erickson 2003· Hall 2000)"
+    ]
+   },
+   {
+    "claim": "Πραξικόπημα των Νεοτούρκων τον Ιανουάριο 1913",
+    "sources": [
+     "Britannica \"Enver Paşa\" και \"Sublime Porte Incident\" https://www.britannica.com/biography/Enver-Pasa (23 Ιανουαρίου ν.ημ.)",
+     "Wikipedia \"First Balkan War\" (Fotakis 2005· Erickson 2003) (23 Ιαν. [O.S. 10 Ιαν.])"
+    ]
+   },
+   {
+    "claim": "Μετά το πραξικόπημα ο πόλεμος ξαναρχίζει",
+    "sources": [
+     "Wikipedia \"First Balkan War\" (Fotakis 2005· Erickson 2003) (3 Φεβρ. [O.S. 21 Ιαν.])",
+     "Balkan Military History (D. Watson), \"Çatalca Lines\" https://www.balkanhistory.org/catalca-lines.html (Erickson 2003· Hall 2000)"
+    ]
+   },
+   {
+    "claim": "Τελική επίθεση από τις 11 Μαρτίου π.ημ. (24 Μαρτίου ν.ημ.)",
+    "sources": [
+     "Wikipedia \"Siege of Adrianople (1912–1913)\" (Hall 2000 σ. 39· Ivanov)",
+     "E. Sass, \"World War I Centennial: Fall of Adrianople\", Mental Floss https://www.mentalfloss.com/history/world-war-i/world-war-i-centennial-fall-adrianople"
+    ]
+   },
+   {
+    "claim": "Ο Μεχμέτ Σουκρή πασάς παραδίδεται στους Βουλγάρους",
+    "sources": [
+     "Wikipedia \"Siege of Adrianople (1912–1913)\" (Hall 2000 σ. 39· Ivanov)",
+     "E. Sass, \"World War I Centennial: Fall of Adrianople\", Mental Floss https://www.mentalfloss.com/history/world-war-i/world-war-i-centennial-fall-adrianople",
+     "Britannica \"Siege of Adrianople (1912–13)\" https://www.britannica.com/event/Siege-of-Adrianople-1912-13 (ο Οθωμανός διοικητής)"
+    ]
+   },
+   {
+    "claim": "Οι αιχμάλωτοι κρατούνται σε νησάκι του Τούντζα, πολλοί πεθαίνουν από πείνα, κρύο, αρρώστιες",
+    "sources": [
+     "[Carnegie] σσ. 111–113 (νησί της Τούντζα, Σαράι Εσκί)",
+     "Wikipedia \"Balkan Wars Memorial Cemetery in Edirne\" (Alp, Karadeniz Araştırmaları 15/60· Levy 2002 σ. 187) (Sarayiçi)"
+    ]
+   },
+   {
+    "claim": "Τον Ιούλιο 1913 ο οθωμανικός στρατός ανακαταλαμβάνει την πόλη",
+    "sources": [
+     "[Γ′] PDF σ. 93",
+     "Britannica \"Enver Paşa\" και \"Sublime Porte Incident\" https://www.britannica.com/biography/Enver-Pasa (22 Ιουλίου ν.ημ.)",
+     "[Carnegie] σ. 71"
+    ]
+   },
+   {
+    "claim": "Η πτώση προηγείται λίγο της Συνθήκης του Λονδίνου, που τερματίζει τον Α′ Βαλκανικό",
+    "sources": [
+     "[Carnegie] σ. 168 (Adrianople March 13/26· peace May 17/30)",
+     "[Γ′] PDF σ. 93 (Συνθήκη Λονδίνου 17 Μαΐου 1913)"
+    ]
+   }
+  ],
+  "dropped": [
+   "Η πείνα των κατοίκων και της φρουράς κατά την πολιορκία (Carnegie σσ. 110–111, ημερολόγιο «P. C.» και Cirilli)· δεν βρέθηκε δεύτερη ανεξάρτητη πηγή",
+   "Αριθμός νεκρών αιχμαλώτων: Carnegie 100–200 κατά τον στρατηγό Βάζοφ «και περισσότεροι», τουρκικές εκτιμήσεις 10.000–20.000· διαφωνούν πολύ",
+   "Αριθμός αιχμαλώτων (Britannica περίπου 60.000, Wikipedia 42.500 ή 65.000)",
+   "Απώλειες (Britannica: 1.800 νεκροί και 8.500 τραυματίες Βούλγαροι και Σέρβοι)· μία πηγή",
+   "Ότι Σέρβοι στρατιώτες συνέλαβαν τον Σουκρή (σερβικός ισχυρισμός)",
+   "Λεηλασίες στην πόλη κατά την είσοδο (Carnegie σ. 110)· μία πηγή"
+  ],
+  "issues": [
+   "Η Britannica γράφει ότι ο Οθωμανός διοικητής παραδόθηκε «to the Bulgarians»· η σερβική πλευρά ισχυρίζεται ότι τον συνέλαβαν Σέρβοι. Η κάρτα ακολουθεί τη διατύπωση των περισσότερων πηγών.",
+   "Η πολιορκία ξεκινά 3 Νοεμβρίου ν.ημ. = 21 Οκτωβρίου π.ημ.· η κάρτα λέει «από τα τέλη Οκτωβρίου 1912».",
+   "Ζήτημα σχετικό με βία: ο θάνατος αιχμαλώτων στο νησάκι της Τούντζας αναφέρεται χωρίς επίθετα, χωρίς αριθμό λόγω της μεγάλης διαφοράς."
+  ]
+ }
+]

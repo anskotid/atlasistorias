@@ -1,0 +1,1333 @@
+[
+ {
+  "id": "goudi",
+  "date": "15 Αυγούστου 1909",
+  "date_greg": "28 Αυγούστου 1909",
+  "place": "Γουδί (Αθήνα)",
+  "lon": 23.78,
+  "lat": 37.99,
+  "cat": "pol",
+  "title": "Το κίνημα στο Γουδί και ο Βενιζέλος",
+  "text": "Μετά την ήττα του 1897 και την οικονομική κρίση, πολλοί αξιωματικοί θεωρούν ότι ο στρατός δεν είναι έτοιμος για πόλεμο και ιδρύουν μυστικά τον Στρατιωτικό Σύνδεσμο με αρχηγό τον Νικόλαο Ζορμπά. Στις 15 Αυγούστου 1909 η φρουρά της Αθήνας συγκεντρώνεται στο Γουδί και ζητά μεταρρυθμίσεις σε στρατό, διοίκηση, δικαιοσύνη, εκπαίδευση και οικονομία. Ο Σύνδεσμος καλεί από την Κρήτη τον Ελευθέριο Βενιζέλο, που το 1910 γίνεται πρωθυπουργός και τον Νοέμβριο κερδίζει τις εκλογές με το κόμμα των Φιλελευθέρων. Η κυβέρνησή του καλεί γαλλική αποστολή για τον στρατό, αγγλική για το ναυτικό, και αγοράζει σύγχρονο οπλισμό.",
+  "why": "Το κίνημα ανοίγει τον δρόμο για τον Βενιζέλο και για μεταρρυθμίσεις σε όλο το κράτος. Η αναδιοργάνωση του στρατού και του στόλου προετοιμάζει τη χώρα για τους Βαλκανικούς Πολέμους που ακολουθούν.",
+  "src": [
+   "Ιστορία ΣΤ′ Δημοτικού",
+   "Ιστορία Γ′ Γυμνασίου",
+   "Ίδρυμα Μείζονος Ελληνισμού",
+   "Schurman",
+   "Κρασσάς",
+   "Wikipedia"
+  ],
+  "people": [
+   "Νικόλαος Ζορμπάς",
+   "Ελευθέριος Βενιζέλος"
+  ],
+  "sources": [
+   "[ΣΤ′] PDF σ. 123–125",
+   "[Γ′] PDF σ. 87–90",
+   "[FHW] Χρόνος 1897–1922, Εσωτερική πολιτική, Γεγονότα σελ. 02 https://fhw.gr/chronos/13/gr/domestic_policy/facts/02.html",
+   "[FHW] Χρόνος 1897–1922, Εσωτερική πολιτική, Γεγονότα σελ. 03 https://fhw.gr/chronos/13/gr/domestic_policy/facts/03.html",
+   "[FHW] Χρόνος 1897–1922, Εσωτερική πολιτική, Γεγονότα σελ. 04 https://fhw.gr/chronos/13/gr/domestic_policy/facts/04.html",
+   "Schurman, The Balkan Wars 1912–1913 (Princeton 1914), Project Gutenberg #11676 https://www.gutenberg.org/ebooks/11676",
+   "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Γ΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/Κρασσάς Α' Βαλκανικός Μερος Γ'.pdf",
+   "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf",
+   "Yellice G., «Sorunlu Ada Girit: Atina-Hanya İlişkileri ve Giritli Milletvekillerinin Yunan Parlamentosuna Dâhil Olma Girişimleri, 1910-1912», Atatürk Yolu Dergisi 62 (2018), σ. 335–366 (σ. 362) https://dergipark.org.tr/en/download/article-file/676244",
+   "Wikipedia \"Greece in the Balkan Wars\" https://en.wikipedia.org/wiki/Greece_in_the_Balkan_Wars"
+  ],
+  "claims": [
+   {
+    "claim": "Δυσαρέσκεια μετά την ήττα του 1897 και την οικονομική κρίση (πτώχευση 1893, κρίση 1908)",
+    "sources": [
+     "[Γ′] PDF σ. 87–88",
+     "[FHW] Χρόνος 1897–1922, Εσωτερική πολιτική, Γεγονότα σελ. 02 https://fhw.gr/chronos/13/gr/domestic_policy/facts/02.html"
+    ]
+   },
+   {
+    "claim": "Οι αξιωματικοί θεωρούν ότι ο στρατός δεν είναι προετοιμασμένος για πόλεμο",
+    "sources": [
+     "[Γ′] PDF σ. 88",
+     "[FHW] Χρόνος 1897–1922, Εσωτερική πολιτική, Γεγονότα σελ. 02 https://fhw.gr/chronos/13/gr/domestic_policy/facts/02.html"
+    ]
+   },
+   {
+    "claim": "Κατώτεροι κυρίως αξιωματικοί ιδρύουν μυστικά τον Στρατιωτικό Σύνδεσμο με αρχηγό τον Νικόλαο Ζορμπά",
+    "sources": [
+     "[ΣΤ′] PDF σ. 123",
+     "[Γ′] PDF σ. 88",
+     "[FHW] Χρόνος 1897–1922, Εσωτερική πολιτική, Γεγονότα σελ. 02 https://fhw.gr/chronos/13/gr/domestic_policy/facts/02.html"
+    ]
+   },
+   {
+    "claim": "Το κίνημα εκδηλώνεται στις 15 Αυγούστου 1909· η φρουρά της Αθήνας στασιάζει και κινείται προς το Γουδί",
+    "sources": [
+     "[ΣΤ′] PDF σ. 124",
+     "[Γ′] PDF σ. 88",
+     "[FHW] Χρόνος 1897–1922, Εσωτερική πολιτική, Γεγονότα σελ. 02 https://fhw.gr/chronos/13/gr/domestic_policy/facts/02.html"
+    ]
+   },
+   {
+    "claim": "Αιτήματα: μεταρρυθμίσεις σε στρατό, διοίκηση, δικαιοσύνη, εκπαίδευση, οικονομικά",
+    "sources": [
+     "[ΣΤ′] PDF σ. 124",
+     "[Γ′] PDF σ. 88"
+    ]
+   },
+   {
+    "claim": "Ο Σύνδεσμος καλεί τον Βενιζέλο από την Κρήτη",
+    "sources": [
+     "[ΣΤ′] PDF σ. 125",
+     "[Γ′] PDF σ. 89",
+     "[FHW] Χρόνος 1897–1922, Εσωτερική πολιτική, Γεγονότα σελ. 03 https://fhw.gr/chronos/13/gr/domestic_policy/facts/03.html"
+    ]
+   },
+   {
+    "claim": "Ο Βενιζέλος γίνεται πρωθυπουργός το 1910",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εσωτερική πολιτική, Γεγονότα σελ. 03 https://fhw.gr/chronos/13/gr/domestic_policy/facts/03.html (ο βασιλιάς του αναθέτει εντολή σχηματισμού κυβέρνησης το 1910)",
+     "Yellice G., «Sorunlu Ada Girit: Atina-Hanya İlişkileri ve Giritli Milletvekillerinin Yunan Parlamentosuna Dâhil Olma Girişimleri, 1910-1912», Atatürk Yolu Dergisi 62 (2018), σ. 335–366 (σ. 362) https://dergipark.org.tr/en/download/article-file/676244 (περίληψη: «1910'da Başbakan olması»)",
+     "Schurman, The Balkan Wars 1912–1913 (Princeton 1914), Project Gutenberg #11676 https://www.gutenberg.org/ebooks/11676 («selected as prime minister»)"
+    ]
+   },
+   {
+    "claim": "Τον Νοέμβριο του 1910 το νεοσύστατο κόμμα των Φιλελευθέρων κερδίζει τις εκλογές με μεγάλη πλειοψηφία",
+    "sources": [
+     "[Γ′] PDF σ. 89",
+     "[FHW] Χρόνος 1897–1922, Εσωτερική πολιτική, Γεγονότα σελ. 03 https://fhw.gr/chronos/13/gr/domestic_policy/facts/03.html"
+    ]
+   },
+   {
+    "claim": "Καλείται γαλλική αποστολή για τον στρατό και αγγλική για το ναυτικό",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εσωτερική πολιτική, Γεγονότα σελ. 04 https://fhw.gr/chronos/13/gr/domestic_policy/facts/04.html",
+     "Schurman, The Balkan Wars 1912–1913 (Princeton 1914), Project Gutenberg #11676 https://www.gutenberg.org/ebooks/11676 («French and English experts», Eydoux, Tufnell)",
+     "[Γ′] PDF σ. 90 («πρόσκληση ξένων εκπαιδευτών»)"
+    ]
+   },
+   {
+    "claim": "Ο στρατός και ο στόλος εφοδιάζονται με σύγχρονο οπλισμό",
+    "sources": [
+     "[Γ′] PDF σ. 90",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Γ΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/Κρασσάς Α' Βαλκανικός Μερος Γ'.pdf σ. 1 (νεότευκτα αντιτορπιλικά)",
+     "Wikipedia \"Greece in the Balkan Wars\" https://en.wikipedia.org/wiki/Greece_in_the_Balkan_Wars (Mannlicher–Schönauer, γαλλικό πυροβολικό)"
+    ]
+   },
+   {
+    "claim": "Το κίνημα ανοίγει τον δρόμο για μεταρρυθμίσεις και για τον Βενιζέλο",
+    "sources": [
+     "[ΣΤ′] PDF σ. 123 («άνοιξε οριστικά ο δρόμος»)",
+     "[FHW] Χρόνος 1897–1922, Εσωτερική πολιτική, Γεγονότα σελ. 02 https://fhw.gr/chronos/13/gr/domestic_policy/facts/02.html («άνοιξε το δρόμο για τον εκσυγχρονισμό»)"
+    ]
+   },
+   {
+    "claim": "Η αναδιοργάνωση προετοιμάζει τη χώρα για τον πόλεμο",
+    "sources": [
+     "[Γ′] PDF σ. 90 («να προετοιμαστεί κατάλληλα για πιθανούς πολέμους»)",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 3 («αποτελεσματικότητα του αναδιοργανωθέντος Ε.Σ.»)",
+     "Schurman, The Balkan Wars 1912–1913 (Princeton 1914), Project Gutenberg #11676 https://www.gutenberg.org/ebooks/11676"
+    ]
+   },
+   {
+    "claim": "Ημερομηνία 15 Αυγούστου 1909 (Ιουλιανό)· Γρηγοριανό 28 Αυγούστου 1909 (+13)",
+    "sources": [
+     "[ΣΤ′] PDF σ. 124",
+     "[Γ′] PDF σ. 87"
+    ]
+   },
+   {
+    "claim": "Τόπος: Γουδί, Αθήνα (37.99, 23.78)",
+    "sources": [
+     "[ΣΤ′] PDF σ. 124",
+     "OpenStreetMap Nominatim «Γουδή, Αμπελόκηποι» 37.9888, 23.7769"
+    ]
+   }
+  ],
+  "dropped": [
+   "Εκλογές Μαρτίου 1912: 146 από 181 βουλευτές για τους Φιλελεύθερους (μόνο Γ′ PDF σ. 90)",
+   "Ανάθεση της αρχηγίας του στρατού στον διάδοχο Κωνσταντίνο (Γ′ και FHW συμφωνούν, αλλά κόπηκε για τον περιορισμό λέξεων)",
+   "Ακριβής ημερομηνία ορκωμοσίας Βενιζέλου (6/18 Οκτωβρίου 1910): μόνο μία πηγή"
+  ],
+  "issues": [
+   "Η λεζάντα του ΣΤ′ (PDF σ. 124) και του Γ′ (PDF σ. 88) γράφει «συλλαλητήριο της 14ης Αυγούστου 1909», ενώ το κείμενο του Γ′ δίνει 14 Σεπτεμβρίου 1909· πιθανό λάθος λεζάντας, δεν χρησιμοποιείται.",
+   "FHW (Εσωτ. πολιτική 04) γράφει ότι η πρώτη κυβέρνηση Βενιζέλου σχηματίζεται μετά τις εκλογές του Νοεμβρίου 1910, ενώ FHW 03 ότι ο βασιλιάς τού έδωσε εντολή πριν· γι’ αυτό το κείμενο λέει μόνο «το 1910».",
+   "Οι συντεταγμένες του Γουδιού είναι της σημερινής συνοικίας (OSM), όχι του ακριβούς σημείου του στρατοπέδου."
+  ]
+ },
+ {
+  "id": "syndesmos",
+  "date": "16 Μαΐου 1912",
+  "date_greg": "29 Μαΐου 1912",
+  "place": "Σόφια",
+  "lon": 23.33,
+  "lat": 42.7,
+  "cat": "pol",
+  "title": "Ο Βαλκανικός Σύνδεσμος",
+  "text": "Οι Νεότουρκοι δεν τηρούν τις υποσχέσεις τους για ισότητα των λαών της Οθωμανικής Αυτοκρατορίας, και το 1912 τα χριστιανικά βαλκανικά κράτη συμμαχούν. Στις 29 Φεβρουαρίου η Σερβία και η Βουλγαρία, με την ενθάρρυνση της Ρωσίας, υπογράφουν συνθήκη που ορίζει και πώς θα μοιράσουν εδάφη της Μακεδονίας. Στις 16 Μαΐου η κυβέρνηση Βενιζέλου υπογράφει με τη Βουλγαρία αμυντική συμμαχία, χωρίς όμως συμφωνία για τη μοιρασιά της Μακεδονίας. Το Μαυροβούνιο μπαίνει στη συμμαχία με χωριστές συμφωνίες με τους άλλους.",
+  "why": "Ο Σύνδεσμος επιτρέπει στα βαλκανικά κράτη να επιτεθούν μαζί στην Οθωμανική Αυτοκρατορία. Επειδή όμως δεν έχει λυθεί ποιος θα πάρει τη Μακεδονία, οι σύμμαχοι συγκρούονται αργότερα μεταξύ τους στον Β′ Βαλκανικό Πόλεμο.",
+  "src": [
+   "Ιστορία ΣΤ′ Δημοτικού",
+   "Ιστορία Γ′ Γυμνασίου",
+   "Ίδρυμα Μείζονος Ελληνισμού",
+   "Carnegie Report",
+   "Price",
+   "Schurman",
+   "Wikipedia"
+  ],
+  "people": [
+   "Ελευθέριος Βενιζέλος"
+  ],
+  "sources": [
+   "[ΣΤ′] PDF σ. 132",
+   "[Γ′] PDF σ. 91–93",
+   "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 04 https://fhw.gr/chronos/13/gr/foreign_policy/facts/04.html",
+   "[Carnegie] Report 1914, σ. 46–47 (Origin of the two Balkan wars)",
+   "[Carnegie] Report 1914, σ. 62",
+   "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, σ. 88–89 (κεφ. «Vers la guerre»)",
+   "Schurman, The Balkan Wars 1912–1913 (Princeton 1914), Project Gutenberg #11676 https://www.gutenberg.org/ebooks/11676",
+   "Yellice G., «Sorunlu Ada Girit: Atina-Hanya İlişkileri ve Giritli Milletvekillerinin Yunan Parlamentosuna Dâhil Olma Girişimleri, 1910-1912», Atatürk Yolu Dergisi 62 (2018), σ. 335–366 (σ. 362) https://dergipark.org.tr/en/download/article-file/676244",
+   "Wikipedia \"Greece in the Balkan Wars\" https://en.wikipedia.org/wiki/Greece_in_the_Balkan_Wars",
+   "Wikipedia \"First Balkan War\" https://en.wikipedia.org/wiki/First_Balkan_War"
+  ],
+  "claims": [
+   {
+    "claim": "Οι Νεότουρκοι δεν τηρούν τις υποσχέσεις ισότητας",
+    "sources": [
+     "[ΣΤ′] PDF σ. 132",
+     "[Γ′] PDF σ. 91"
+    ]
+   },
+   {
+    "claim": "Το 1912 (πρώτο εξάμηνο / άνοιξη) τα βαλκανικά κράτη συνάπτουν σειρά συμμαχιών",
+    "sources": [
+     "[ΣΤ′] PDF σ. 132",
+     "[Γ′] PDF σ. 91"
+    ]
+   },
+   {
+    "claim": "Σερβοβουλγαρική συνθήκη 29 Φεβρουαρίου/13 Μαρτίου 1912",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 04 https://fhw.gr/chronos/13/gr/foreign_policy/facts/04.html",
+     "[Carnegie] Report 1914, σ. 62 (υποσημ.: «treaty of February 29/March 13, 1912»)",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, σ. 88–89 (κεφ. «Vers la guerre») («13th March, 1912»)"
+    ]
+   },
+   {
+    "claim": "Η Ρωσία ενθαρρύνει τη σερβοβουλγαρική συμμαχία",
+    "sources": [
+     "[Γ′] PDF σ. 91 («με την παρότρυνση της Ρωσίας»)",
+     "[Carnegie] Report 1914, σ. 46–47 (Origin of the two Balkan wars) (η «action» μόνο αν δεν αντιτίθεται η Ρωσία· η συμμαχία «which Russia wanted to build up»)",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, σ. 88–89 (κεφ. «Vers la guerre») («probably again as a result of Russian pressure»)"
+    ]
+   },
+   {
+    "claim": "Η σερβοβουλγαρική συνθήκη προβλέπει διανομή εδαφών της Μακεδονίας μεταξύ των δύο",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 04 https://fhw.gr/chronos/13/gr/foreign_policy/facts/04.html",
+     "Schurman, The Balkan Wars 1912–1913 (Princeton 1914), Project Gutenberg #11676 https://www.gutenberg.org/ebooks/11676 («the partition between them … of the conquered Turkish provinces»)",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, σ. 88–89 (κεφ. «Vers la guerre»)"
+    ]
+   },
+   {
+    "claim": "Ελληνοβουλγαρική συνθήκη 16/29 Μαΐου 1912",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 04 https://fhw.gr/chronos/13/gr/foreign_policy/facts/04.html",
+     "[Carnegie] Report 1914, σ. 46–47 (Origin of the two Balkan wars) («May 16/29, 1912»)",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, σ. 88–89 (κεφ. «Vers la guerre») («on 29th May»)",
+     "Yellice G., «Sorunlu Ada Girit: Atina-Hanya İlişkileri ve Giritli Milletvekillerinin Yunan Parlamentosuna Dâhil Olma Girişimleri, 1910-1912», Atatürk Yolu Dergisi 62 (2018), σ. 335–366 (σ. 362) https://dergipark.org.tr/en/download/article-file/676244 σ. 362 («29 Mayıs»)"
+    ]
+   },
+   {
+    "claim": "Η ελληνοβουλγαρική συνθήκη είναι αμυντική",
+    "sources": [
+     "[Γ′] PDF σ. 91",
+     "Schurman, The Balkan Wars 1912–1913 (Princeton 1914), Project Gutenberg #11676 https://www.gutenberg.org/ebooks/11676 («a defensive, not an offensive alliance»)",
+     "[Carnegie] Report 1914, σ. 46–47 (Origin of the two Balkan wars) («purely defensive»)"
+    ]
+   },
+   {
+    "claim": "Η κυβέρνηση Βενιζέλου διαπραγματεύεται και υπογράφει",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 04 https://fhw.gr/chronos/13/gr/foreign_policy/facts/04.html",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, σ. 88–89 (κεφ. «Vers la guerre») (Venizelos ανοίγει διαπραγματεύσεις, Πάνας υπογράφει)"
+    ]
+   },
+   {
+    "claim": "Ελλάδα και Βουλγαρία δεν συμφωνούν για τη μοιρασιά της Μακεδονίας",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 04 https://fhw.gr/chronos/13/gr/foreign_policy/facts/04.html («δεν περιείχε καμία συμφωνία αναφορικά με το μοίρασμα»)",
+     "[Carnegie] Report 1914, σ. 46–47 (Origin of the two Balkan wars) («decided to leave the war to settle the question»)",
+     "Wikipedia \"Greece in the Balkan Wars\" https://en.wikipedia.org/wiki/Greece_in_the_Balkan_Wars («no provisions were made for the division of territory», Hall 2000 σ. 15)"
+    ]
+   },
+   {
+    "claim": "Το Μαυροβούνιο μπαίνει με χωριστές συμφωνίες",
+    "sources": [
+     "[Carnegie] Report 1914, σ. 46–47 (Origin of the two Balkan wars) σ. 47 (συμφωνία με Βουλγαρία Απρ. 1912, με Ελλάδα αργότερα)",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, σ. 88–89 (κεφ. «Vers la guerre») (σερβομαυροβουνιακή συμμαχία Σεπτ. 1912)",
+     "[Γ′] PDF σ. 92 («προστέθηκε τέλος και το Μαυροβούνιο»)"
+    ]
+   },
+   {
+    "claim": "Ο Σύνδεσμος οδηγεί σε κοινή επίθεση κατά των Οθωμανών",
+    "sources": [
+     "[ΣΤ′] PDF σ. 132",
+     "[Γ′] PDF σ. 92"
+    ]
+   },
+   {
+    "claim": "Η διαφωνία για τη Μακεδονία οδηγεί στον Β′ Βαλκανικό Πόλεμο",
+    "sources": [
+     "[Γ′] PDF σ. 93",
+     "[Carnegie] Report 1914, σ. 46–47 (Origin of the two Balkan wars) (τίτλος κεφαλαίου «Origin of the two Balkan wars»· σ. 62 άρνηση Danev να παραδώσει τη Θεσσαλονίκη)"
+    ]
+   },
+   {
+    "claim": "Ημερομηνία κάρτας 16 Μαΐου 1912 (Ιουλ.)/29 Μαΐου 1912 (Γρηγ.)",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 04 https://fhw.gr/chronos/13/gr/foreign_policy/facts/04.html",
+     "[Carnegie] Report 1914, σ. 46–47 (Origin of the two Balkan wars)"
+    ]
+   },
+   {
+    "claim": "Τόπος: η ελληνοβουλγαρική συνθήκη υπογράφεται στη Σόφια",
+    "sources": [
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, σ. 88–89 (κεφ. «Vers la guerre») (υπογραφή Γκέσοφ–Πάνα, πρεσβευτή στη Σόφια)",
+     "Wikipedia \"Greece in the Balkan Wars\" https://en.wikipedia.org/wiki/Greece_in_the_Balkan_Wars («signed at Sofia»)"
+    ]
+   }
+  ],
+  "dropped": [
+   "Η ελληνοβουλγαρική συμμαχία έγινε με παρότρυνση της Βρετανίας (μόνο Γ′ PDF σ. 91· ο Price αναφέρει μόνο τον ανταποκριτή Bourchier)",
+   "Ο Βενιζέλος ήταν αρχικά διστακτικός (μόνο Γ′)",
+   "Στρατιωτικές συμβάσεις του φθινοπώρου 1912 (μόνο Carnegie)"
+  ],
+  "issues": [
+   "Η κάρτα καλύπτει διάστημα Φεβρουαρίου–Σεπτεμβρίου 1912· για ημερομηνία κάρτας επιλέχθηκε η ελληνοβουλγαρική συνθήκη (16 Μαΐου 1912), την οποία δεν δίνουν με ακρίβεια τα σχολικά βιβλία (μόνο «άνοιξη/πρώτο εξάμηνο 1912»).",
+   "Η ημερομηνία της σερβοβουλγαρικής συνθήκης (29 Φεβρουαρίου) δίνεται στο κείμενο κατά το Ιουλιανό· Γρηγοριανό 13 Μαρτίου 1912."
+  ]
+ },
+ {
+  "id": "kiryxi",
+  "date": "5 Οκτωβρίου 1912",
+  "date_greg": "18 Οκτωβρίου 1912",
+  "place": "Αθήνα",
+  "lon": 23.73,
+  "lat": 37.98,
+  "cat": "pol",
+  "title": "Η κήρυξη του Α′ Βαλκανικού Πολέμου",
+  "text": "Στα τέλη Σεπτεμβρίου 1912 τα κράτη του Βαλκανικού Συνδέσμου επιστρατεύουν, παρά τις προσπάθειες των Μεγάλων Δυνάμεων να τα αποτρέψουν. Πρώτο ξεκινά τον πόλεμο το Μαυροβούνιο. Στις 30 Σεπτεμβρίου Ελλάδα, Σερβία και Βουλγαρία ζητούν με τελεσίγραφο από τον σουλτάνο μεταρρυθμίσεις για τους χριστιανούς της αυτοκρατορίας, και όταν αυτό δεν γίνεται δεκτό μπαίνουν και αυτές στον πόλεμο, η Ελλάδα στις 5 Οκτωβρίου. Στις αρχές του μήνα η ελληνική Βουλή δέχεται τους βουλευτές της Κρήτης, κάτι που η Τουρκία είχε προειδοποιήσει ότι θα θεωρούσε αιτία πολέμου.",
+  "why": "Η Ελλάδα μπαίνει στον πόλεμο μαζί με τους συμμάχους της και πολεμά σε δύο μέτωπα, στη Μακεδονία και στην Ήπειρο. Με την είσοδο των Κρητικών στη Βουλή, η ένωση της Κρήτης με την Ελλάδα γίνεται στην πράξη δεκτή.",
+  "src": [
+   "Ιστορία ΣΤ′ Δημοτικού",
+   "Ιστορία Γ′ Γυμνασίου",
+   "Ίδρυμα Μείζονος Ελληνισμού",
+   "Carnegie Report",
+   "Price",
+   "Schurman",
+   "Κρασσάς",
+   "Wikipedia"
+  ],
+  "people": [
+   "Ελευθέριος Βενιζέλος"
+  ],
+  "sources": [
+   "[ΣΤ′] PDF σ. 132",
+   "[Γ′] PDF σ. 91–92",
+   "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 04 https://fhw.gr/chronos/13/gr/foreign_policy/facts/04.html",
+   "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html",
+   "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Χώρος 03 https://fhw.gr/chronos/13/gr/foreign_policy/choros/03.html",
+   "[Carnegie] Report 1914, σ. 46–47 (Origin of the two Balkan wars)",
+   "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, σ. 45–46 (διακοίνωση των Δυνάμεων και απάντηση των συμμάχων, 13 Οκτωβρίου ν.ημ.)",
+   "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. VI «The battle of Sarandaporon», σ. 58–65",
+   "Schurman, The Balkan Wars 1912–1913 (Princeton 1914), Project Gutenberg #11676 https://www.gutenberg.org/ebooks/11676",
+   "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Γ΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/Κρασσάς Α' Βαλκανικός Μερος Γ'.pdf",
+   "Yellice G., «Sorunlu Ada Girit: Atina-Hanya İlişkileri ve Giritli Milletvekillerinin Yunan Parlamentosuna Dâhil Olma Girişimleri, 1910-1912», Atatürk Yolu Dergisi 62 (2018), σ. 335–366 (σ. 362) https://dergipark.org.tr/en/download/article-file/676244",
+   "Wikipedia \"First Balkan War\" https://en.wikipedia.org/wiki/First_Balkan_War",
+   "Wikipedia \"Battle of Sarantaporo\" https://en.wikipedia.org/wiki/Battle_of_Sarantaporo",
+   "Wikipedia \"Greece in the Balkan Wars\" https://en.wikipedia.org/wiki/Greece_in_the_Balkan_Wars"
+  ],
+  "claims": [
+   {
+    "claim": "Στα τέλη Σεπτεμβρίου 1912 τα κράτη του Συνδέσμου επιστρατεύουν",
+    "sources": [
+     "Wikipedia \"First Balkan War\" https://en.wikipedia.org/wiki/First_Balkan_War («In late September, the League … mobilized»)",
+     "Yellice G., «Sorunlu Ada Girit: Atina-Hanya İlişkileri ve Giritli Milletvekillerinin Yunan Parlamentosuna Dâhil Olma Girişimleri, 1910-1912», Atatürk Yolu Dergisi 62 (2018), σ. 335–366 (σ. 362) https://dergipark.org.tr/en/download/article-file/676244 σ. 362 («Eylül ayı sonunda dört Balkan devleti ordularını mobilize etmiş»)",
+     "Schurman, The Balkan Wars 1912–1913 (Princeton 1914), Project Gutenberg #11676 https://www.gutenberg.org/ebooks/11676 (Σερβία και Βουλγαρία ενημερώνουν την Ελλάδα για επιστράτευση)"
+    ]
+   },
+   {
+    "claim": "Οι Μεγάλες Δυνάμεις προσπαθούν να αποτρέψουν τον πόλεμο",
+    "sources": [
+     "Wikipedia \"First Balkan War\" https://en.wikipedia.org/wiki/First_Balkan_War («trying unsuccessfully to dissuade the Balkan League»)",
+     "[Carnegie] Report 1914, σ. 46–47 (Origin of the two Balkan wars) σ. 47 (η Ρωσία προτρέπει τους συμμάχους να απέχουν)",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, σ. 45–46 (διακοίνωση των Δυνάμεων και απάντηση των συμμάχων, 13 Οκτωβρίου ν.ημ.)",
+     "[ΣΤ′] PDF σ. 132 (οι Δυνάμεις δηλώνουν ότι δεν θα ανεχθούν αλλαγή συνόρων)"
+    ]
+   },
+   {
+    "claim": "Πρώτο ξεκινά τον πόλεμο το Μαυροβούνιο",
+    "sources": [
+     "[ΣΤ′] PDF σ. 132 («διαδέχτηκαν το Μαυροβούνιο»)",
+     "Schurman, The Balkan Wars 1912–1913 (Princeton 1914), Project Gutenberg #11676 https://www.gutenberg.org/ebooks/11676 («Montenegro had fired the first shot»)",
+     "Wikipedia \"First Balkan War\" https://en.wikipedia.org/wiki/First_Balkan_War"
+    ]
+   },
+   {
+    "claim": "Τελεσίγραφο Ελλάδας, Σερβίας, Βουλγαρίας στις 30 Σεπτεμβρίου/13 Οκτωβρίου για τα δικαιώματα των χριστιανών",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html",
+     "[Γ′] PDF σ. 92 (τελεσίγραφο τον Οκτώβριο για τα δικαιώματα των χριστιανών)",
+     "Wikipedia \"First Balkan War\" https://en.wikipedia.org/wiki/First_Balkan_War (τελεσίγραφο 13 Οκτωβρίου ν.ημ.)",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, σ. 45–46 (διακοίνωση των Δυνάμεων και απάντηση των συμμάχων, 13 Οκτωβρίου ν.ημ.) (οι σύμμαχοι απαντούν στις 13 Οκτωβρίου με κατάλογο μεταρρυθμίσεων)"
+    ]
+   },
+   {
+    "claim": "Το τελεσίγραφο δεν γίνεται δεκτό και αρχίζει ο πόλεμος",
+    "sources": [
+     "[Γ′] PDF σ. 92",
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html"
+    ]
+   },
+   {
+    "claim": "Η Ελλάδα κηρύσσει τον πόλεμο στις 5/18 Οκτωβρίου 1912",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Γ΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/Κρασσάς Α' Βαλκανικός Μερος Γ'.pdf σ. 1 (σήμα προς τον στόλο 5/18 Οκτ. 1912: «Σήμερον ἐκηρύχθη ὁ πόλεμος»· «ημέρα κηρύξεως του πολέμου (5 Οκτ 1912)»)",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. VI «The battle of Sarandaporon», σ. 58–65 («war against Turkey should be declared on 18th October»)"
+    ]
+   },
+   {
+    "claim": "Στις αρχές Οκτωβρίου 1912 η Βουλή δέχεται τους Κρητικούς βουλευτές",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 04 https://fhw.gr/chronos/13/gr/foreign_policy/facts/04.html («έγιναν πανηγυρικά δεκτοί στη βουλή τον Οκτώβριο … με την έναρξη του Α′ Βαλκανικού Πολέμου»)",
+     "Yellice G., «Sorunlu Ada Girit: Atina-Hanya İlişkileri ve Giritli Milletvekillerinin Yunan Parlamentosuna Dâhil Olma Girişimleri, 1910-1912», Atatürk Yolu Dergisi 62 (2018), σ. 335–366 (σ. 362) https://dergipark.org.tr/en/download/article-file/676244 σ. 362 (14 Οκτωβρίου ν.ημ. = 1 Οκτωβρίου π.ημ.)"
+    ]
+   },
+   {
+    "claim": "Η Τουρκία είχε δηλώσει ότι η είσοδος των Κρητικών βουλευτών θα ήταν αιτία πολέμου",
+    "sources": [
+     "Schurman, The Balkan Wars 1912–1913 (Princeton 1914), Project Gutenberg #11676 https://www.gutenberg.org/ebooks/11676 («their admission to the chamber would be regarded as a casus belli»)",
+     "[Carnegie] Report 1914, σ. 46–47 (Origin of the two Balkan wars) (δήλωση για πόλεμο «because of the admission of Cretan deputies»)",
+     "Yellice G., «Sorunlu Ada Girit: Atina-Hanya İlişkileri ve Giritli Milletvekillerinin Yunan Parlamentosuna Dâhil Olma Girişimleri, 1910-1912», Atatürk Yolu Dergisi 62 (2018), σ. 335–366 (σ. 362) https://dergipark.org.tr/en/download/article-file/676244 (περίληψη: η αποδοχή θα οδηγούσε «kesin olarak» σε πόλεμο)"
+    ]
+   },
+   {
+    "claim": "Η Ελλάδα πολεμά σε δύο μέτωπα, Θεσσαλία/Μακεδονία και Ήπειρο",
+    "sources": [
+     "[Γ′] PDF σ. 92",
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, σ. 57–58"
+    ]
+   },
+   {
+    "claim": "Η ένωση της Κρήτης γίνεται στην πράξη δεκτή",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Χώρος 03 https://fhw.gr/chronos/13/gr/foreign_policy/choros/03.html («Με την κήρυξη του Α′ Βαλκανικού Πολέμου η Ελλάδα δέχτηκε αμέσως την Ένωση»)",
+     "Yellice G., «Sorunlu Ada Girit: Atina-Hanya İlişkileri ve Giritli Milletvekillerinin Yunan Parlamentosuna Dâhil Olma Girişimleri, 1910-1912», Atatürk Yolu Dergisi 62 (2018), σ. 335–366 (σ. 362) https://dergipark.org.tr/en/download/article-file/676244 σ. 362 (ο Βενιζέλος δηλώνει ότι Κρήτη και Ελλάδα έχουν πλέον μία Βουλή)"
+    ]
+   },
+   {
+    "claim": "Ημερομηνία κάρτας 5 Οκτωβρίου 1912 (Ιουλ.)/18 Οκτωβρίου 1912 (Γρηγ.)",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Γ΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/Κρασσάς Α' Βαλκανικός Μερος Γ'.pdf σ. 1",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. VI «The battle of Sarandaporon», σ. 58–65"
+    ]
+   },
+   {
+    "claim": "Τόπος: Αθήνα (κήρυξη και συνεδρίαση της Βουλής)",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 04 https://fhw.gr/chronos/13/gr/foreign_policy/facts/04.html",
+     "Schurman, The Balkan Wars 1912–1913 (Princeton 1914), Project Gutenberg #11676 https://www.gutenberg.org/ebooks/11676 (άφιξη των Κρητικών στην Αθήνα)"
+    ]
+   }
+  ],
+  "dropped": [
+   "Ημερομηνία κήρυξης του Μαυροβουνίου 25 Σεπτεμβρίου/8 Οκτωβρίου 1912 (μόνο Wikipedia)",
+   "Ακριβής ημερομηνία εισόδου των Κρητικών βουλευτών, 1 Οκτωβρίου 1912 (μόνο Yellice· το FHW δίνει μόνο «Οκτώβριο»)",
+   "Ημερομηνία κήρυξης Σερβίας και Βουλγαρίας (4/17 Οκτωβρίου): μόνο Wikipedia"
+  ],
+  "issues": [
+   "Η αγγλική Wikipedia («First Balkan War», «Greece in the Balkan Wars») γράφει ότι η Ελλάδα κήρυξε τον πόλεμο στις 17 Οκτωβρίου ν.ημ. (4 Οκτωβρίου π.ημ.), ενώ ο Price και το σήμα του στόλου (Κρασσάς) δίνουν 5/18 Οκτωβρίου. Τα σχολικά βιβλία δίνουν μόνο «Οκτώβριος 1912». Κρατήθηκε η 5η Οκτωβρίου.",
+   "Το ΣΤ′ γράφει ότι οι Δυνάμεις προειδοποίησαν «το καλοκαίρι του 1912»· η διακοίνωση που παραθέτει ο Price είναι των αρχών Οκτωβρίου ν.ημ. Το κείμενο αποφεύγει τον μήνα.",
+   "Τόπος «Αθήνα» είναι συμβατικός για πολιτικό γεγονός."
+  ]
+ },
+ {
+  "id": "limnos1912",
+  "date": "8 Οκτωβρίου 1912",
+  "date_greg": "21 Οκτωβρίου 1912",
+  "place": "Μούδρος (Λήμνος)",
+  "lon": 25.27,
+  "lat": 39.87,
+  "cat": "naval",
+  "title": "Ο στόλος παίρνει τη Λήμνο και κάνει βάση τον Μούδρο",
+  "text": "Με την κήρυξη του πολέμου ο ελληνικός στόλος, με αρχηγό τον υποναύαρχο Παύλο Κουντουριώτη και ναυαρχίδα το θωρηκτό «Αβέρωφ», έχει αποστολή να εμποδίσει τη μεταφορά οθωμανικού στρατού από τη θάλασσα. Με πρόταση του Κουντουριώτη, στις 8 Οκτωβρίου 1912 δύο λόχοι στρατού αποβιβάζονται στον όρμο του Μούδρου στη Λήμνο χωρίς σοβαρή αντίσταση, και την επομένη υψώνεται η ελληνική σημαία στο Κάστρο, τη σημερινή Μύρινα. Ο Μούδρος γίνεται η βάση του στόλου κοντά στα Δαρδανέλια, και μέσα στον Οκτώβριο απελευθερώνονται η Θάσος, η Σαμοθράκη, η Ίμβρος, η Τένεδος και άλλα νησιά.",
+  "why": "Από τον Μούδρο ο στόλος φρουρεί την έξοδο των Δαρδανελίων, και ο οθωμανικός στόλος μένει κλεισμένος στα Στενά. Έτσι η Ελλάδα κυριαρχεί στο Αιγαίο και οι Οθωμανοί δεν μπορούν να στείλουν ενισχύσεις από τη θάλασσα στη Μακεδονία.",
+  "src": [
+   "Ιστορία ΣΤ′ Δημοτικού",
+   "Ιστορία Γ′ Γυμνασίου",
+   "Ίδρυμα Μείζονος Ελληνισμού",
+   "Price",
+   "Κρασσάς",
+   "Wikipedia"
+  ],
+  "people": [
+   "Παύλος Κουντουριώτης"
+  ],
+  "sources": [
+   "[ΣΤ′] PDF σ. 133",
+   "[Γ′] PDF σ. 92",
+   "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html",
+   "[Carnegie] Report 1914, σ. 46–47 (Origin of the two Balkan wars)",
+   "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. «Work of the Greek navy», σ. 83",
+   "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Γ΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/Κρασσάς Α' Βαλκανικός Μερος Γ'.pdf",
+   "Wikipedia \"Capture of Lemnos\" https://en.wikipedia.org/wiki/Capture_of_Lemnos",
+   "Wikipedia \"First Balkan War\" https://en.wikipedia.org/wiki/First_Balkan_War"
+  ],
+  "claims": [
+   {
+    "claim": "Αρχηγός του στόλου ο Παύλος Κουντουριώτης, με βαθμό υποναυάρχου",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133",
+     "[Γ′] PDF σ. 92",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Γ΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/Κρασσάς Α' Βαλκανικός Μερος Γ'.pdf σ. 1 («Ο Υποναύαρχος Παύλος Κουντουριώτης τοποθετήθηκε Αρχηγός του Στόλου»)",
+     "Wikipedia \"First Balkan War\" https://en.wikipedia.org/wiki/First_Balkan_War («newly promoted Rear Admiral»)"
+    ]
+   },
+   {
+    "claim": "Ναυαρχίδα το θωρηκτό «Αβέρωφ»",
+    "sources": [
+     "[Γ′] PDF σ. 92",
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html"
+    ]
+   },
+   {
+    "claim": "Αποστολή του στόλου να εμποδίσει μεταφορά οθωμανικών στρατευμάτων από τη θάλασσα",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Γ΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/Κρασσάς Α' Βαλκανικός Μερος Γ'.pdf σ. 1",
+     "[Carnegie] Report 1914, σ. 46–47 (Origin of the two Balkan wars) («the Greek navy was needed to cut Turkey's communication with Anatolia»)"
+    ]
+   },
+   {
+    "claim": "Η κατάληψη της Λήμνου έγινε με πρόταση/πρωτοβουλία του Κουντουριώτη",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Γ΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/Κρασσάς Α' Βαλκανικός Μερος Γ'.pdf σ. 2",
+     "Wikipedia \"Capture of Lemnos\" https://en.wikipedia.org/wiki/Capture_of_Lemnos (Fotakis 2005, σ. 47–48)"
+    ]
+   },
+   {
+    "claim": "Στις 8/21 Οκτωβρίου 1912 διλοχία αποβιβάζεται στον όρμο του Μούδρου",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Γ΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/Κρασσάς Α' Βαλκανικός Μερος Γ'.pdf σ. 2",
+     "Wikipedia \"Capture of Lemnos\" https://en.wikipedia.org/wiki/Capture_of_Lemnos",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. «Work of the Greek navy», σ. 83 («seized the Island of Lemnos on 21st October»)"
+    ]
+   },
+   {
+    "claim": "Χωρίς σοβαρή αντίσταση",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Γ΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/Κρασσάς Α' Βαλκανικός Μερος Γ'.pdf σ. 2 («χωρίς η μικρή τουρκική φρουρά να προβάλλει καμμιά αντίσταση»)",
+     "Wikipedia \"Capture of Lemnos\" https://en.wikipedia.org/wiki/Capture_of_Lemnos (αποβίβαση «unopposed», μικρή αντίσταση αργότερα)"
+    ]
+   },
+   {
+    "claim": "Την επομένη η ελληνική σημαία υψώνεται στο Κάστρο (Μύρινα)",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Γ΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/Κρασσάς Α' Βαλκανικός Μερος Γ'.pdf σ. 2",
+     "Wikipedia \"Capture of Lemnos\" https://en.wikipedia.org/wiki/Capture_of_Lemnos (22 Οκτ. ν.ημ./9 Οκτ. π.ημ.)"
+    ]
+   },
+   {
+    "claim": "Ο Μούδρος γίνεται βάση του στόλου κοντά στα Δαρδανέλια",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Γ΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/Κρασσάς Α' Βαλκανικός Μερος Γ'.pdf σ. 2",
+     "Wikipedia \"Capture of Lemnos\" https://en.wikipedia.org/wiki/Capture_of_Lemnos",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. «Work of the Greek navy», σ. 83 («As a base of operations … strict watch over the mouth of the Dardanelles»)"
+    ]
+   },
+   {
+    "claim": "Μέσα στον Οκτώβριο απελευθερώνονται Θάσος, Σαμοθράκη, Ίμβρος, Τένεδος κ.ά.",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Γ΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/Κρασσάς Α' Βαλκανικός Μερος Γ'.pdf σ. 2–3 (18–24 Οκτ.)",
+     "[Γ′] PDF σ. 92 (κατάλογος νησιών)"
+    ]
+   },
+   {
+    "claim": "Ο οθωμανικός στόλος μένει κλεισμένος στα Στενά",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133",
+     "[Γ′] PDF σ. 92",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. «Work of the Greek navy», σ. 83 («the Turkish fleet showed no inclination to leave»)"
+    ]
+   },
+   {
+    "claim": "Κυριαρχία στο Αιγαίο· οι Οθωμανοί δεν στέλνουν ενισχύσεις από τη θάλασσα",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html («απέτρεψε την όποια ενίσχυση των τουρκικών στρατευμάτων»)",
+     "[ΣΤ′] PDF σ. 133",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. «Work of the Greek navy», σ. 83"
+    ]
+   },
+   {
+    "claim": "Ημερομηνία 8 Οκτωβρίου 1912 (Ιουλ.)/21 Οκτωβρίου 1912 (Γρηγ.)",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Γ΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/Κρασσάς Α' Βαλκανικός Μερος Γ'.pdf σ. 2 («8η/21η Οκτ 1912»)",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. «Work of the Greek navy», σ. 83",
+     "Wikipedia \"Capture of Lemnos\" https://en.wikipedia.org/wiki/Capture_of_Lemnos"
+    ]
+   },
+   {
+    "claim": "Τόπος: όρμος Μούδρου, Λήμνος (39.87, 25.27)",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Γ΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/Κρασσάς Α' Βαλκανικός Μερος Γ'.pdf σ. 2",
+     "Wikipedia \"Capture of Lemnos\" https://en.wikipedia.org/wiki/Capture_of_Lemnos"
+    ]
+   }
+  ],
+  "dropped": [
+   "Ονομαστικά ο λοχαγός Ιουλιανός Κονταράτος (Κρασσάς, Wikipedia: συμφωνούν, αλλά παραλείφθηκε για τον περιορισμό λέξεων)",
+   "Φράση του Κουντουριώτη «Καταλαβών την νήσον αναμένω υμέτερον στόλον» (αφορά την Τένεδο, μία πηγή, παραδοσιακή)",
+   "Απόσταση Μούδρου από τα Στενά 50 ν.μ. (μόνο Κρασσάς)"
+  ],
+  "issues": [
+   "Η Wikipedia («Capture of Lemnos») σημειώνει μικρή αντίσταση φρουράς και ενόπλων χωρικών μετά την αποβίβαση, ο Κρασσάς καμία· το κείμενο λέει «χωρίς σοβαρή αντίσταση».",
+   "Το Γ′ λέει ότι ο στόλος απελευθέρωσε τα νησιά «την ίδια περίοδο» με τις ναυμαχίες Έλλης και Λήμνου· οι ναυμαχίες (Δεκ. 1912, Ιαν. 1913) δεν μπαίνουν εδώ, ανήκουν σε άλλη κάρτα."
+  ]
+ },
+ {
+  "id": "sarantaporo",
+  "date": "9–10 Οκτωβρίου 1912",
+  "date_greg": "22–23 Οκτωβρίου 1912",
+  "place": "Σαραντάπορο",
+  "lon": 22.05,
+  "lat": 40.07,
+  "cat": "battle",
+  "title": "Η μάχη του Σαρανταπόρου",
+  "text": "Ο Στρατός Θεσσαλίας, με αρχιστράτηγο τον διάδοχο Κωνσταντίνο, περνά τα σύνορα στις 5 Οκτωβρίου και την επόμενη μέρα παίρνει την Ελασσόνα. Οι Οθωμανοί του Χασάν Ταχσίν πασά οχυρώνονται στα στενά του Σαρανταπόρου, μια θέση που θεωρείται σχεδόν απόρθητη. Στις 9 Οκτωβρίου τρεις ελληνικές μεραρχίες επιτίθενται από μπροστά, ενώ η 4η Μεραρχία περνά από τα βουνά στα δυτικά και απειλεί να τους κυκλώσει. Τη νύχτα οι Οθωμανοί υποχωρούν, και στις 10 Οκτωβρίου, στο πέρασμά τους προς τα Σέρβια, εγκαταλείπουν πάνω από είκοσι πυροβόλα.",
+  "why": "Είναι η πρώτη μεγάλη μάχη που κερδίζει ο ελληνικός στρατός στον πόλεμο. Ανοίγει τον δρόμο προς τη δυτική και κεντρική Μακεδονία, και στις επόμενες μέρες ο στρατός μπαίνει στα Σέρβια και στην Κοζάνη.",
+  "src": [
+   "Ιστορία Γ′ Γυμνασίου",
+   "Ίδρυμα Μείζονος Ελληνισμού",
+   "Price",
+   "Schurman",
+   "Κρασσάς",
+   "Wikipedia"
+  ],
+  "people": [
+   "Κωνσταντίνος (διάδοχος)",
+   "Χασάν Ταχσίν πασάς"
+  ],
+  "sources": [
+   "[Γ′] PDF σ. 92",
+   "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html",
+   "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. VI «The battle of Sarandaporon», σ. 58–65",
+   "Schurman, The Balkan Wars 1912–1913 (Princeton 1914), Project Gutenberg #11676 https://www.gutenberg.org/ebooks/11676",
+   "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf",
+   "Wikipedia \"Battle of Sarantaporo\" https://en.wikipedia.org/wiki/Battle_of_Sarantaporo"
+  ],
+  "claims": [
+   {
+    "claim": "Ο Στρατός Θεσσαλίας έχει αρχιστράτηγο τον διάδοχο Κωνσταντίνο",
+    "sources": [
+     "[Γ′] PDF σ. 92",
+     "Wikipedia \"Battle of Sarantaporo\" https://en.wikipedia.org/wiki/Battle_of_Sarantaporo",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, σ. 57–58 («the Duke of Sparta's command»)"
+    ]
+   },
+   {
+    "claim": "Περνά τα σύνορα στις 5/18 Οκτωβρίου",
+    "sources": [
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. VI «The battle of Sarandaporon», σ. 58–65 («at 6 a.m. on 18th October the Greek army … crossed the frontier»)",
+     "Wikipedia \"Battle of Sarantaporo\" https://en.wikipedia.org/wiki/Battle_of_Sarantaporo (5 Οκτωβρίου π.ημ.)"
+    ]
+   },
+   {
+    "claim": "Την επόμενη μέρα (6 Οκτωβρίου) παίρνει την Ελασσόνα",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 2 («Την 6η/19η Οκτ … απελευθέρωσε την Ελασσόνα»)",
+     "Wikipedia \"Battle of Sarantaporo\" https://en.wikipedia.org/wiki/Battle_of_Sarantaporo",
+     "Schurman, The Balkan Wars 1912–1913 (Princeton 1914), Project Gutenberg #11676 https://www.gutenberg.org/ebooks/11676 (σύντομη μάχη στην Ελασσόνα)"
+    ]
+   },
+   {
+    "claim": "Οι Οθωμανοί διοικούνται από τον Χασάν Ταχσίν πασά",
+    "sources": [
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. VI «The battle of Sarandaporon», σ. 58–65",
+     "Wikipedia \"Battle of Sarantaporo\" https://en.wikipedia.org/wiki/Battle_of_Sarantaporo",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 2 («Ταξίν Πασάς»)"
+    ]
+   },
+   {
+    "claim": "Τα στενά θεωρούνται σχεδόν απόρθητα",
+    "sources": [
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. VI «The battle of Sarandaporon», σ. 58–65 («well-nigh impregnable»)",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 2 («από την φύση της οχυρά»)"
+    ]
+   },
+   {
+    "claim": "Στις 9 Οκτωβρίου επίθεση των Ι, ΙΙ, ΙΙΙ Μεραρχιών κατά μέτωπο",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 2",
+     "Wikipedia \"Battle of Sarantaporo\" https://en.wikipedia.org/wiki/Battle_of_Sarantaporo"
+    ]
+   },
+   {
+    "claim": "Η 4η Μεραρχία παρακάμπτει από τα δυτικά και απειλεί να τους κυκλώσει",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 2",
+     "Wikipedia \"Battle of Sarantaporo\" https://en.wikipedia.org/wiki/Battle_of_Sarantaporo",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. VI «The battle of Sarandaporon», σ. 58–65"
+    ]
+   },
+   {
+    "claim": "Οι Οθωμανοί υποχωρούν τη νύχτα φοβούμενοι την υπερκέραση",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 2",
+     "Wikipedia \"Battle of Sarantaporo\" https://en.wikipedia.org/wiki/Battle_of_Sarantaporo (Apostolidis 1913)",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. VI «The battle of Sarandaporon», σ. 58–65"
+    ]
+   },
+   {
+    "claim": "Στις 10 Οκτωβρίου εγκαταλείπουν πάνω από είκοσι πυροβόλα",
+    "sources": [
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. VI «The battle of Sarandaporon», σ. 58–65 («twenty-four field guns», 23 Οκτ. ν.ημ.)",
+     "Wikipedia \"Battle of Sarantaporo\" https://en.wikipedia.org/wiki/Battle_of_Sarantaporo («over twenty Krupp guns»)"
+    ]
+   },
+   {
+    "claim": "Είναι η πρώτη μεγάλη νικηφόρα μάχη του ελληνικού στρατού",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html («κέρδισαν την πρώτη μάχη στο Σαραντάπορο»)",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 3"
+    ]
+   },
+   {
+    "claim": "Ανοίγει τον δρόμο προς δυτική και κεντρική Μακεδονία",
+    "sources": [
+     "[Γ′] PDF σ. 92",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. VI «The battle of Sarandaporon», σ. 58–65 («the southern gate of Macedonia»)"
+    ]
+   },
+   {
+    "claim": "Ο στρατός μπαίνει στα Σέρβια και στην Κοζάνη τις επόμενες μέρες",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html (Κοζάνη)",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 3 (Κοζάνη 11/24 Οκτ.)",
+     "Wikipedia \"Battle of Sarantaporo\" https://en.wikipedia.org/wiki/Battle_of_Sarantaporo (Σέρβια 10 Οκτ., Κοζάνη 11 Οκτ.)",
+     "Schurman, The Balkan Wars 1912–1913 (Princeton 1914), Project Gutenberg #11676 https://www.gutenberg.org/ebooks/11676 (Σέρβια)"
+    ]
+   },
+   {
+    "claim": "Ημερομηνία 9–10 Οκτωβρίου 1912 (Ιουλ.)/22–23 Οκτωβρίου (Γρηγ.)",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 2",
+     "Wikipedia \"Battle of Sarantaporo\" https://en.wikipedia.org/wiki/Battle_of_Sarantaporo",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. VI «The battle of Sarandaporon», σ. 58–65 (22–23 Οκτ. ν.ημ.)"
+    ]
+   },
+   {
+    "claim": "Τόπος: στενά Σαρανταπόρου (40.07, 22.05)",
+    "sources": [
+     "Wikipedia \"Battle of Sarantaporo\" https://en.wikipedia.org/wiki/Battle_of_Sarantaporo",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf"
+    ]
+   }
+  ],
+  "dropped": [
+   "Ελληνικές απώλειες: Κρασσάς 184 νεκροί και 995 τραυματίες, Wikipedia 182 και πάνω από 1.000· συμφωνούν σε «περίπου 180 νεκρούς και 1.000 τραυματίες», αλλά παραλείφθηκαν για τον περιορισμό λέξεων",
+   "Χαρακτηρισμός «νεκροταφείο του ελληνικού στρατού» από τον von der Goltz (μόνο αναζήτηση, πιθανώς θρύλος)"
+  ],
+  "issues": [
+   "Το ΣΤ′ δεν αναφέρει τη μάχη· το Γ′ την αναφέρει χωρίς ημερομηνία.",
+   "Η ημερομηνία που δίνει ο Schurman για τα Σέρβια («October 23», ν.ημ.) συμφωνεί με 10 Οκτωβρίου π.ημ."
+  ]
+ },
+ {
+  "id": "epirus1912",
+  "date": "21 Οκτωβρίου 1912",
+  "date_greg": "3 Νοεμβρίου 1912",
+  "place": "Πρέβεζα",
+  "lon": 20.75,
+  "lat": 38.96,
+  "cat": "battle",
+  "title": "Ο Στρατός Ηπείρου παίρνει την Πρέβεζα",
+  "text": "Στο μέτωπο της Ηπείρου ο ελληνικός στρατός, με αρχηγό τον αντιστράτηγο Κωνσταντίνο Σαπουντζάκη, είναι μικρός, περίπου μία μεραρχία, και έχει δευτερεύουσα, κυρίως αμυντική αποστολή. Παρόλα αυτά προχωρεί νότια, και μετά από μάχη στη Νικόπολη, στις 21 Οκτωβρίου 1912 ελληνικά τμήματα μπαίνουν στην Πρέβεζα. Λίγες μέρες αργότερα ο στρατός αποκρούει οθωμανική αντεπίθεση στα Πέντε Πηγάδια. Από τον Νοέμβριο, με ενισχύσεις από τη Μακεδονία, προχωρεί προς τα Ιωάννινα, όμως τον σταματούν τα οχυρά του Μπιζανίου, που τα έχουν οργανώσει Γερμανοί αξιωματικοί.",
+  "why": "Η Πρέβεζα είναι η πρώτη μεγάλη επιτυχία του ελληνικού στρατού στην Ήπειρο. Τα Ιωάννινα όμως, πίσω από το Μπιζάνι, αντέχουν σε πολιορκία πολλών μηνών, ως τον Φεβρουάριο του 1913.",
+  "src": [
+   "Ιστορία ΣΤ′ Δημοτικού",
+   "Ιστορία Γ′ Γυμνασίου",
+   "Ίδρυμα Μείζονος Ελληνισμού",
+   "Κρασσάς",
+   "in.gr (ΓΑΚ Πρέβεζας)",
+   "Wikipedia"
+  ],
+  "people": [
+   "Κωνσταντίνος Σαπουντζάκης"
+  ],
+  "sources": [
+   "[ΣΤ′] PDF σ. 133",
+   "[Γ′] PDF σ. 92",
+   "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html",
+   "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, σ. 57–58",
+   "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf",
+   "Στεργιόπουλος Β., «21 Οκτωβρίου 1912: Η απελευθέρωση της Πρέβεζας», in.gr 21/10/2020 (με βάση τα ΓΑΚ Πρέβεζας) https://www.in.gr/2020/10/21/stories/features/21-oktovriou-1912-apeleytherosi-tis-prevezas/",
+   "Wikipedia \"Konstantinos Sapountzakis\" https://en.wikipedia.org/wiki/Konstantinos_Sapountzakis",
+   "Wikipedia \"First Balkan War\" https://en.wikipedia.org/wiki/First_Balkan_War"
+  ],
+  "claims": [
+   {
+    "claim": "Αρχηγός του στρατού στην Ήπειρο ο αντιστράτηγος Κωνσταντίνος Σαπουντζάκης",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133 («αντιστράτηγο Κωνσταντίνο Σαπουτζάκη»)",
+     "Wikipedia \"Konstantinos Sapountzakis\" https://en.wikipedia.org/wiki/Konstantinos_Sapountzakis",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 10 («Αντιστρατήγου Σαπουντζάκη»)"
+    ]
+   },
+   {
+    "claim": "Ο στρατός της Ηπείρου είναι μικρός, περίπου μία μεραρχία",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html («παρά το μικρό αριθμό των δυνάμεων»)",
+     "Wikipedia \"Konstantinos Sapountzakis\" https://en.wikipedia.org/wiki/Konstantinos_Sapountzakis («a small infantry division», ΓΕΣ/ΔΙΣ 2001 σ. 135)"
+    ]
+   },
+   {
+    "claim": "Η αποστολή είναι δευτερεύουσα, κυρίως αμυντική",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html («ο σχεδιασμός προέβλεπε αμυντικές κυρίως επιχειρήσεις»)",
+     "Wikipedia \"Konstantinos Sapountzakis\" https://en.wikipedia.org/wiki/Konstantinos_Sapountzakis («entirely secondary»)"
+    ]
+   },
+   {
+    "claim": "Μάχη στη Νικόπολη πριν από την κατάληψη της Πρέβεζας",
+    "sources": [
+     "Στεργιόπουλος Β., «21 Οκτωβρίου 1912: Η απελευθέρωση της Πρέβεζας», in.gr 21/10/2020 (με βάση τα ΓΑΚ Πρέβεζας) https://www.in.gr/2020/10/21/stories/features/21-oktovriou-1912-apeleytherosi-tis-prevezas/ (επίθεση το πρωί της 20ής Οκτωβρίου)",
+     "Wikipedia \"First Balkan War\" https://en.wikipedia.org/wiki/First_Balkan_War («after the battle of Nicopolis», Karabelas 1992)"
+    ]
+   },
+   {
+    "claim": "Στις 21 Οκτωβρίου 1912 ελληνικά τμήματα μπαίνουν στην Πρέβεζα",
+    "sources": [
+     "Στεργιόπουλος Β., «21 Οκτωβρίου 1912: Η απελευθέρωση της Πρέβεζας», in.gr 21/10/2020 (με βάση τα ΓΑΚ Πρέβεζας) https://www.in.gr/2020/10/21/stories/features/21-oktovriou-1912-apeleytherosi-tis-prevezas/ («Γύρω στις 14:00 της 21ης Οκτωβρίου 1912 το ΙΙΙ/15 Τάγμα … κατέλαβε την πόλη»)",
+     "Wikipedia \"Konstantinos Sapountzakis\" https://en.wikipedia.org/wiki/Konstantinos_Sapountzakis («took Preveza on 21 October 1912»)",
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html (απελευθέρωση της Πρέβεζας, χωρίς ημερομηνία)"
+    ]
+   },
+   {
+    "claim": "Απόκρουση οθωμανικής αντεπίθεσης στα Πέντε Πηγάδια λίγες μέρες αργότερα",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 13 υποσημ. 16 («Πέντε Πηγάδια (24 Οκτ. 1912)»)",
+     "Wikipedia \"Konstantinos Sapountzakis\" https://en.wikipedia.org/wiki/Konstantinos_Sapountzakis («repulsed an Ottoman counteroffensive in the Battle of Pente Pigadia on 24–30 October»)"
+    ]
+   },
+   {
+    "claim": "Από τον Νοέμβριο, με ενισχύσεις από τη Μακεδονία, προέλαση προς τα Ιωάννινα",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html",
+     "Wikipedia \"First Balkan War\" https://en.wikipedia.org/wiki/First_Balkan_War («needed to wait for reinforcements from the Macedonian front»)"
+    ]
+   },
+   {
+    "claim": "Τα οχυρά του Μπιζανίου σταματούν την προέλαση",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133",
+     "[Γ′] PDF σ. 92",
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html"
+    ]
+   },
+   {
+    "claim": "Την άμυνα του Μπιζανίου την οργάνωσαν Γερμανοί",
+    "sources": [
+     "[Γ′] PDF σ. 92",
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html («γερμανούς ειδικούς»)",
+     "Wikipedia \"First Balkan War\" https://en.wikipedia.org/wiki/First_Balkan_War («German-designed defensive positions»)"
+    ]
+   },
+   {
+    "claim": "Η Πρέβεζα είναι η πρώτη μεγάλη επιτυχία στο μέτωπο της Ηπείρου",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html",
+     "Wikipedia \"First Balkan War\" https://en.wikipedia.org/wiki/First_Balkan_War («initially victorious … the major port of Epirus, Preveza»)"
+    ]
+   },
+   {
+    "claim": "Τα Ιωάννινα αντέχουν πολιορκία ως τον Φεβρουάριο 1913",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133",
+     "[Γ′] PDF σ. 92",
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html"
+    ]
+   },
+   {
+    "claim": "Ημερομηνία 21 Οκτωβρίου 1912 (Ιουλ.)/3 Νοεμβρίου 1912 (Γρηγ.)",
+    "sources": [
+     "Στεργιόπουλος Β., «21 Οκτωβρίου 1912: Η απελευθέρωση της Πρέβεζας», in.gr 21/10/2020 (με βάση τα ΓΑΚ Πρέβεζας) https://www.in.gr/2020/10/21/stories/features/21-oktovriou-1912-apeleytherosi-tis-prevezas/",
+     "Wikipedia \"Konstantinos Sapountzakis\" https://en.wikipedia.org/wiki/Konstantinos_Sapountzakis"
+    ]
+   },
+   {
+    "claim": "Τόπος: Πρέβεζα (38.96, 20.75)",
+    "sources": [
+     "Στεργιόπουλος Β., «21 Οκτωβρίου 1912: Η απελευθέρωση της Πρέβεζας», in.gr 21/10/2020 (με βάση τα ΓΑΚ Πρέβεζας) https://www.in.gr/2020/10/21/stories/features/21-oktovriou-1912-apeleytherosi-tis-prevezas/",
+     "Wikipedia \"Konstantinos Sapountzakis\" https://en.wikipedia.org/wiki/Konstantinos_Sapountzakis"
+    ]
+   }
+  ],
+  "dropped": [
+   "Ο ελληνικός στόλος του Ιονίου βομβαρδίζει το φρούριο της Πρέβεζας την ίδια μέρα (μόνο in.gr· η Wikipedia το αναφέρει μόνο σε απόσπασμα αναζήτησης που δεν διάβασα)",
+   "Παραδίδονται 450 Οθωμανοί στρατιώτες και 150 ένοπλοι (μόνο in.gr)",
+   "Κατάληψη Φιλιππιάδας 30 Σεπτ./12 Οκτ. (μόνο Wikipedia)",
+   "Αριθμός ανδρών 8.197 και 24 πυροβόλα (μόνο Wikipedia/ΓΕΣ)",
+   "Αρχηγός της επίθεσης στην Πρέβεζα ο ταγματάρχης μηχανικού Παναγιώτης Σπηλιάδης (απόσπασμα Πρεβεζάνικων Χρονικών και greekcitytimes, δεν διαβάστηκαν ολόκληρα)"
+  ],
+  "issues": [
+   "Η αγγλική Wikipedia «First Balkan War» δίνει για την Πρέβεζα «8 October [O.S.]/21 October» 1912, δηλαδή ανακατεύει τα ημερολόγια· οι ελληνικές πηγές (in.gr/ΓΑΚ Πρέβεζας, τίτλος βιβλίου Καραμπελά 1992 «21 Οκτωβρίου 1912», Wikipedia Sapountzakis) δίνουν 21 Οκτωβρίου π.ημ. = 3 Νοεμβρίου ν.ημ.",
+   "Τα άρθρα των «Πρεβεζάνικων Χρονικών» (ejournals.epublishing.ekt.gr) δεν ήταν προσβάσιμα (403)· θα ήταν καλύτερη δεύτερη πηγή από το in.gr.",
+   "Η Wikipedia Sapountzakis δίνει έναρξη της προέλασης προς τα Ιωάννινα 12 Δεκεμβρίου, το FHW «μετά τον Νοέμβριο»· το κείμενο λέει «από τον Νοέμβριο» κατά FHW, ίσως καλύτερα «από τα τέλη του φθινοπώρου»."
+  ]
+ },
+ {
+  "id": "giannitsa",
+  "date": "19–20 Οκτωβρίου 1912",
+  "date_greg": "1–2 Νοεμβρίου 1912",
+  "place": "Γιαννιτσά",
+  "lon": 22.4,
+  "lat": 40.78,
+  "cat": "battle",
+  "title": "Η μάχη των Γιαννιτσών",
+  "text": "Μετά το Σαραντάπορο η κυβέρνηση του Βενιζέλου πιέζει τον διάδοχο Κωνσταντίνο να κινηθεί γρήγορα προς τη Θεσσαλονίκη και όχι προς το Μοναστήρι, γιατί την πόλη θέλει να την πάρει πρώτη και η Βουλγαρία. Ο Χασάν Ταχσίν πασάς οχυρώνεται μπροστά στα Γιαννιτσά, ανάμεσα σε λίμνη και βάλτους, και στις 19 Οκτωβρίου οι ελληνικές μεραρχίες επιτίθενται κάτω από δυνατά πυρά πυροβολικού. Στις 20 Οκτωβρίου οι Οθωμανοί εγκαταλείπουν την πόλη και υποχωρούν άτακτα προς τον Αξιό. Στη διάρκεια της μάχης και μετά από αυτήν, η μουσουλμανική συνοικία των Γιαννιτσών καίγεται σχεδόν ολόκληρη και πολλοί μουσουλμάνοι κάτοικοι φεύγουν πρόσφυγες.",
+  "why": "Η νίκη στα Γιαννιτσά κρίνει τις ελληνικές επιχειρήσεις στη Μακεδονία και ανοίγει στον ελληνικό στρατό τον δρόμο για τη Θεσσαλονίκη.",
+  "src": [
+   "Ιστορία Γ′ Γυμνασίου",
+   "Ίδρυμα Μείζονος Ελληνισμού",
+   "Carnegie Report",
+   "Price",
+   "Κρασσάς",
+   "Wikipedia"
+  ],
+  "people": [
+   "Κωνσταντίνος (διάδοχος)",
+   "Ελευθέριος Βενιζέλος",
+   "Χασάν Ταχσίν πασάς"
+  ],
+  "sources": [
+   "[Γ′] PDF σ. 92",
+   "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html",
+   "[Carnegie] Report 1914, σ. 71–72",
+   "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. IX–X «Battle of Yenidje-Vardar», «The Turkish debacle», σ. 86–97",
+   "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf",
+   "Wikipedia \"Battle of Yenidje\" https://en.wikipedia.org/wiki/Battle_of_Yenidje"
+  ],
+  "claims": [
+   {
+    "claim": "Η κυβέρνηση Βενιζέλου πιέζει τον Κωνσταντίνο να κινηθεί προς τη Θεσσαλονίκη αντί για το Μοναστήρι",
+    "sources": [
+     "[Γ′] PDF σ. 92 (ο Βενιζέλος δίνει διαταγή, ενώ ο Κωνσταντίνος ήθελε το Μοναστήρι)",
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html («Με παρέμβαση της κυβέρνησης και προσωπικά του Βενιζέλου … συναίνεσε»)",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 9 (τηλεγραφήματα Κορομηλά και Βενιζέλου 13 Οκτ.: «νὰ εὑρεθῶμεν μίαν ὥραν ταχύτερον εἰς Θεσσαλονίκην»)"
+    ]
+   },
+   {
+    "claim": "Η Βουλγαρία θέλει να πάρει πρώτη τη Θεσσαλονίκη",
+    "sources": [
+     "[Γ′] PDF σ. 92 (ο βουλγαρικός στρατός κινείται για την κατάληψη της Θεσσαλονίκης)",
+     "[Carnegie] Report 1914, σ. 46–47 (Origin of the two Balkan wars) («designs on Salonica … secret intention of being the first to reach the desired spot»)",
+     "Wikipedia \"First Balkan War\" https://en.wikipedia.org/wiki/First_Balkan_War («Bulgaria believed that its army could occupy … Salonica before the Greeks»)"
+    ]
+   },
+   {
+    "claim": "Ο Χασάν Ταχσίν πασάς οχυρώνεται μπροστά στα Γιαννιτσά",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 4",
+     "Wikipedia \"Battle of Yenidje\" https://en.wikipedia.org/wiki/Battle_of_Yenidje",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. IX–X «Battle of Yenidje-Vardar», «The Turkish debacle», σ. 86–97"
+    ]
+   },
+   {
+    "claim": "Η θέση βρίσκεται ανάμεσα σε λίμνη και βάλτους",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 4 (λίμνη Γιαννιτσών, «απέραντοι βάλτοι»)",
+     "Wikipedia \"Battle of Yenidje\" https://en.wikipedia.org/wiki/Battle_of_Yenidje (Giannitsa Lake, swampy ground)"
+    ]
+   },
+   {
+    "claim": "Στις 19 Οκτωβρίου επίθεση των ελληνικών μεραρχιών κάτω από δυνατά πυρά πυροβολικού",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 5 («υπό τα καταιγιστικά πυρά του εχθρικού πυροβολικού»)",
+     "Wikipedia \"Battle of Yenidje\" https://en.wikipedia.org/wiki/Battle_of_Yenidje («heavy shelling»)"
+    ]
+   },
+   {
+    "claim": "Στις 20 Οκτωβρίου οι Οθωμανοί εγκαταλείπουν την πόλη και υποχωρούν άτακτα προς τον Αξιό",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 5",
+     "Wikipedia \"Battle of Yenidje\" https://en.wikipedia.org/wiki/Battle_of_Yenidje",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. IX–X «Battle of Yenidje-Vardar», «The Turkish debacle», σ. 86–97 (οι Τούρκοι υποχωρούν πέρα από τον Βαρδάρη)"
+    ]
+   },
+   {
+    "claim": "Η μουσουλμανική συνοικία καίγεται σχεδόν ολόκληρη και μουσουλμάνοι κάτοικοι φεύγουν πρόσφυγες",
+    "sources": [
+     "[Carnegie] Report 1914, σ. 71–72 («The Moslem quarter of the town of Jenidje Vardar was almost totally burned down»· πρόσφυγες στη Θεσσαλονίκη)",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. IX–X «Battle of Yenidje-Vardar», «The Turkish debacle», σ. 86–97 σ. 96–97 (μουσουλμάνοι χωρικοί φεύγουν από τα Γιαννιτσά όταν τα ελληνικά κανόνια βάζουν φωτιά στα σπίτια τους)"
+    ]
+   },
+   {
+    "claim": "Η νίκη κρίνει τις επιχειρήσεις στη Μακεδονία",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 5 («έκρινε το αποτέλεσμα των επιχειρήσεων στην Μακεδονία»)",
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html («Η αποφασιστική μάχη»)"
+    ]
+   },
+   {
+    "claim": "Ανοίγει τον δρόμο για τη Θεσσαλονίκη",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 5",
+     "Wikipedia \"Battle of Yenidje\" https://en.wikipedia.org/wiki/Battle_of_Yenidje",
+     "Schurman, The Balkan Wars 1912–1913 (Princeton 1914), Project Gutenberg #11676 https://www.gutenberg.org/ebooks/11676 («This victory opened the way to Saloniki»)"
+    ]
+   },
+   {
+    "claim": "Ημερομηνία 19–20 Οκτωβρίου 1912 (Ιουλ.)/1–2 Νοεμβρίου (Γρηγ.)",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 5, 12 (υποσημ. 5)",
+     "Wikipedia \"Battle of Yenidje\" https://en.wikipedia.org/wiki/Battle_of_Yenidje",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XVI «Defeat and victory», σ. 164–167 («Yenidje-Vardar (1st and 2nd November)»)"
+    ]
+   },
+   {
+    "claim": "Τόπος: Γιαννιτσά (40.78, 22.40)",
+    "sources": [
+     "Wikipedia \"Battle of Yenidje\" https://en.wikipedia.org/wiki/Battle_of_Yenidje",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf"
+    ]
+   }
+  ],
+  "dropped": [
+   "Ελληνικές απώλειες: Κρασσάς 188 νεκροί/790 τραυματίες και Wikipedia 188/785, αλλά Price και Schurman «περίπου 2.000» συνολικά· παραλείφθηκαν",
+   "Αιχμάλωτοι: Κρασσάς και Price 3.000, Wikipedia 200· ασυμφωνία",
+   "Τα Γιαννιτσά ως «ιερή πόλη» των μουσουλμάνων της Μακεδονίας (Κρασσάς, Wikipedia: συμφωνούν, παραλείφθηκε για λόγους έκτασης)",
+   "Ποιος έβαλε τη φωτιά στη μουσουλμανική συνοικία: ο Price λέει τα ελληνικά κανόνια στη μάχη, η Carnegie ότι κάηκε ενώ η πόλη ήταν υπό τον ελληνικό στρατό· το κείμενο δεν αποδίδει ευθύνη"
+  ],
+  "issues": [
+   "Το ΣΤ′ δεν αναφέρει τη μάχη.",
+   "Αμφισβητούμενο: τα σχολικά βιβλία (Γ′) και το FHW λένε ότι ο Βενιζέλος επέβαλε την κίνηση προς τη Θεσσαλονίκη· ο Κρασσάς (σ. 3, 9–10) σημειώνει ότι το θέμα έγινε αντικείμενο διαμάχης την εποχή του Διχασμού και ότι η διαταγή του Κωνσταντίνου προς Θεσσαλονίκη είχε ήδη εκδοθεί πριν από το τηλεγράφημα του Βενιζέλου. Το κείμενο λέει μόνο ότι η κυβέρνηση «πιέζει».",
+   "Η είδηση για το κάψιμο της μουσουλμανικής συνοικίας στηρίζεται σε Carnegie και Price (ξένες πηγές του 1914)· ελληνικές πηγές που διάβασα δεν την αναφέρουν. Σύμφωνα με τον κανόνα για τη βία κατά αμάχων μπαίνει, να το ελέγξει ο επιμελητής.",
+   "Σύμφωνα με κάποιες ελληνικές αφηγήσεις και η χριστιανική συνοικία υπέστη ζημιές· δεν βρήκα δύο πηγές."
+  ]
+ },
+ {
+  "id": "thessaloniki",
+  "date": "26 Οκτωβρίου 1912",
+  "date_greg": "8 Νοεμβρίου 1912",
+  "place": "Θεσσαλονίκη",
+  "lon": 22.94,
+  "lat": 40.64,
+  "cat": "event",
+  "title": "Η παράδοση της Θεσσαλονίκης",
+  "text": "Μετά τα Γιαννιτσά ο ελληνικός στρατός περνά τον Αξιό και πλησιάζει τη Θεσσαλονίκη, ενώ από τα ανατολικά κατεβαίνει προς την πόλη και βουλγαρικός στρατός. Ο Χασάν Ταχσίν πασάς ζητά να συζητήσει την παράδοση της πόλης, όμως ο διάδοχος Κωνσταντίνος απαιτεί να παραδοθεί και να αφοπλιστεί και ο στρατός του. Στις 26 Οκτωβρίου, γύρω στις 11 το βράδυ, υπογράφεται το πρωτόκολλο, περίπου 25.000 Οθωμανοί στρατιώτες παραδίνονται και ελληνικά τμήματα μπαίνουν στην πόλη. Λίγο αργότερα φτάνει μια βουλγαρική μεραρχία, και ο Κωνσταντίνος επιτρέπει να μπουν στην πόλη μόνο δύο βουλγαρικά τάγματα.",
+  "why": "Η Ελλάδα αποκτά τη Θεσσαλονίκη, το μεγάλο λιμάνι της Μακεδονίας. Η Βουλγαρία όμως συνεχίζει να τη διεκδικεί, και η διαφορά τους για τη Μακεδονία οδηγεί στον Β′ Βαλκανικό Πόλεμο.",
+  "src": [
+   "Ιστορία ΣΤ′ Δημοτικού",
+   "Ιστορία Γ′ Γυμνασίου",
+   "Ίδρυμα Μείζονος Ελληνισμού",
+   "Carnegie Report",
+   "Price",
+   "Κρασσάς",
+   "Wikipedia"
+  ],
+  "people": [
+   "Κωνσταντίνος (διάδοχος)",
+   "Χασάν Ταχσίν πασάς"
+  ],
+  "sources": [
+   "[ΣΤ′] PDF σ. 133",
+   "[Γ′] PDF σ. 92–93",
+   "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html",
+   "[Carnegie] Report 1914, σ. 46–47 (Origin of the two Balkan wars)",
+   "[Carnegie] Report 1914, σ. 62",
+   "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XIII «The capitulation of Salonika», σ. 117–128",
+   "Schurman, The Balkan Wars 1912–1913 (Princeton 1914), Project Gutenberg #11676 https://www.gutenberg.org/ebooks/11676",
+   "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf",
+   "Wikipedia \"Battle of Yenidje\" https://en.wikipedia.org/wiki/Battle_of_Yenidje",
+   "Wikipedia \"Liberation of Thessaloniki\" https://en.wikipedia.org/wiki/Liberation_of_Thessaloniki",
+   "Wikipedia \"Greece in the Balkan Wars\" https://en.wikipedia.org/wiki/Greece_in_the_Balkan_Wars"
+  ],
+  "claims": [
+   {
+    "claim": "Ο ελληνικός στρατός περνά τον Αξιό (25 Οκτ./7 Νοε.)",
+    "sources": [
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XIII «The capitulation of Salonika», σ. 117–128 («crossed the River Vardar on 7th November»)",
+     "Wikipedia \"Battle of Yenidje\" https://en.wikipedia.org/wiki/Battle_of_Yenidje (25 Οκτωβρίου)"
+    ]
+   },
+   {
+    "claim": "Από τα ανατολικά κινείται προς την πόλη βουλγαρικός στρατός",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html («τα βουλγαρικά στρατιωτικά τμήματα κατευθύνονταν από τα ανατολικά»)",
+     "[Γ′] PDF σ. 92",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XIII «The capitulation of Salonika», σ. 117–128 (στήλη από τον δρόμο των Σερρών)"
+    ]
+   },
+   {
+    "claim": "Ο Ταχσίν πασάς ζητά διαπραγμάτευση· ο Κωνσταντίνος απαιτεί παράδοση και αφοπλισμό του στρατού",
+    "sources": [
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XIII «The capitulation of Salonika», σ. 117–128",
+     "Wikipedia \"Battle of Yenidje\" https://en.wikipedia.org/wiki/Battle_of_Yenidje («Constantine demanded full disarmament»)"
+    ]
+   },
+   {
+    "claim": "Το πρωτόκολλο υπογράφεται στις 26 Οκτωβρίου γύρω στις 11 το βράδυ",
+    "sources": [
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XIII «The capitulation of Salonika», σ. 117–128 («towards 11 p.m.», 8 Νοε. ν.ημ.)",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 6 («Tην 26η Οκτωβρίου 1912, στις 23:00»)",
+     "Wikipedia \"Battle of Yenidje\" https://en.wikipedia.org/wiki/Battle_of_Yenidje"
+    ]
+   },
+   {
+    "claim": "Παραδίδονται περίπου 25.000 Οθωμανοί στρατιώτες",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 6 (1.000 αξιωματικοί και 25.000 στρατιώτες)",
+     "Wikipedia \"Liberation of Thessaloniki\" https://en.wikipedia.org/wiki/Liberation_of_Thessaloniki (25.000 αιχμάλωτοι)",
+     "Wikipedia \"Battle of Yenidje\" https://en.wikipedia.org/wiki/Battle_of_Yenidje (26.000)"
+    ]
+   },
+   {
+    "claim": "Ελληνικά τμήματα μπαίνουν στην πόλη στις 26 Οκτωβρίου",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133 («μπήκε στην πόλη στις 26 Οκτωβρίου 1912»)",
+     "[Γ′] PDF σ. 92",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XIII «The capitulation of Salonika», σ. 117–128 (τα δύο τάγματα ευζώνων φτάνουν στην πόλη τη νύχτα της 8ης Νοε. ν.ημ.)"
+    ]
+   },
+   {
+    "claim": "Η Θεσσαλονίκη παραδίδεται στον διάδοχο Κωνσταντίνο / στον ελληνικό στρατό",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133",
+     "Schurman, The Balkan Wars 1912–1913 (Princeton 1914), Project Gutenberg #11676 https://www.gutenberg.org/ebooks/11676 («surrendered to Crown Prince Constantine on the eighth of November»)"
+    ]
+   },
+   {
+    "claim": "Λίγο αργότερα φτάνει βουλγαρική μεραρχία",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133 (οι Έλληνες έφτασαν «μόνο μερικές ώρες νωρίτερα»)",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 6 («μία ημέρα καθυστέρηση»)",
+     "Wikipedia \"Greece in the Balkan Wars\" https://en.wikipedia.org/wiki/Greece_in_the_Balkan_Wars («just hours ahead of a Bulgarian division»)"
+    ]
+   },
+   {
+    "claim": "Επιτρέπεται η είσοδος μόνο δύο βουλγαρικών ταγμάτων",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 12 υποσημ. 11",
+     "Wikipedia \"Battle of Yenidje\" https://en.wikipedia.org/wiki/Battle_of_Yenidje (Kargakos 2012 σ. 99–101)"
+    ]
+   },
+   {
+    "claim": "Η Θεσσαλονίκη είναι το μεγάλο λιμάνι της Μακεδονίας",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133 («το σπουδαιότερο λιμάνι στο Βόρειο Αιγαίο»)",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XIII «The capitulation of Salonika», σ. 117–128 («the great Macedonian seaport»)"
+    ]
+   },
+   {
+    "claim": "Η Βουλγαρία συνεχίζει να διεκδικεί την πόλη",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133",
+     "[Carnegie] Report 1914, σ. 62 (ο Danev αρνείται να παραδώσει τη Θεσσαλονίκη)"
+    ]
+   },
+   {
+    "claim": "Η διαφορά για τη Μακεδονία οδηγεί στον Β′ Βαλκανικό Πόλεμο",
+    "sources": [
+     "[Γ′] PDF σ. 93",
+     "Wikipedia \"Battle of Yenidje\" https://en.wikipedia.org/wiki/Battle_of_Yenidje («contributed to the Second Balkan War»)",
+     "[Carnegie] Report 1914, σ. 46–47 (Origin of the two Balkan wars)"
+    ]
+   },
+   {
+    "claim": "Ημερομηνία 26 Οκτωβρίου 1912 (Ιουλ.)/8 Νοεμβρίου 1912 (Γρηγ.)",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133",
+     "[Γ′] PDF σ. 92",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XIII «The capitulation of Salonika», σ. 117–128"
+    ]
+   },
+   {
+    "claim": "Τόπος: Θεσσαλονίκη (40.64, 22.94)",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133",
+     "[Γ′] PDF σ. 92"
+    ]
+   }
+  ],
+  "dropped": [
+   "Το πρωτόκολλο υπογράφεται από τους Βίκτωρα Δούσμανη και Ιωάννη Μεταξά (Price, Κρασσάς, Wikipedia: συμφωνούν, παραλείφθηκε για τον περιορισμό λέξεων)",
+   "Είσοδος του βασιλιά Γεωργίου Α′ και του διαδόχου στις 29 Οκτωβρίου (λεζάντες ΣΤ′ και Γ′· ο Κρασσάς δίνει για τον Κωνσταντίνο 28 Οκτωβρίου)",
+   "Η ημέρα συμπίπτει με τη γιορτή του Αγίου Δημητρίου (μόνο ΣΤ′)",
+   "Λάφυρα: 70 πυροβόλα, 30 πολυβόλα, 70.000 τυφέκια (Κρασσάς και Wikipedia συμφωνούν, παραλείφθηκε)",
+   "Το όνομα της βουλγαρικής μεραρχίας (7η Ρίλα) και του διοικητή της (Τοντόροφ): μόνο Price (Theodoroff) και λεζάντα Wikipedia"
+  ],
+  "issues": [
+   "Το FHW γράφει ότι ο ελληνικός στρατός «κατέλαβε» την πόλη στις 27 Οκτωβρίου, και ο Price ότι η VII Μεραρχία μπήκε το πρωί της 9ης Νοεμβρίου ν.ημ. (27 Οκτ. π.ημ.)· τα σχολικά βιβλία δίνουν 26 Οκτωβρίου και αυτή κρατήθηκε.",
+   "Η Wikipedia «Liberation of Thessaloniki» (με μία μόνο πηγή) λέει ότι το πρωτόκολλο υπογράφηκε στις 27 και χρονολογήθηκε 26· ο Price και ο Κρασσάς λένε 11 μ.μ. της 26ης.",
+   "Η Carnegie (σ. 57) δίνει «Salonica (October 27)» χωρίς διευκρίνιση ημερολογίου· αγνοήθηκε."
+  ]
+ },
+ {
+  "id": "sorovits",
+  "date": "21–24 Οκτωβρίου 1912",
+  "date_greg": "3–6 Νοεμβρίου 1912",
+  "place": "Αμύνταιο (Σόροβιτς)",
+  "lon": 21.68,
+  "lat": 40.68,
+  "cat": "battle",
+  "title": "Η ήττα στο Σόροβιτς και η δυτική Μακεδονία",
+  "text": "Ενώ ο κύριος στρατός κατευθύνεται προς τη Θεσσαλονίκη, η 5η Μεραρχία του συνταγματάρχη Δημήτριου Ματθαιόπουλου κινείται χωριστά στη δυτική Μακεδονία, στις 18 Οκτωβρίου φτάνει στο Σόροβιτς (Αμύνταιο) και προχωρεί βόρεια προς το Μοναστήρι. Από τις 21 Οκτωβρίου ισχυρότερες οθωμανικές δυνάμεις την αναγκάζουν να υποχωρήσει, και την αυγή της 24ης Οκτωβρίου, μετά από αιφνιδιαστική επίθεση, οι μονάδες της φεύγουν άτακτα προς την Κοζάνη. Μετά την παράδοση της Θεσσαλονίκης ο ελληνικός στρατός στρέφεται δυτικά, τον Νοέμβριο απελευθερώνει τη Φλώρινα και την Καστοριά, και στις 7 Δεκεμβρίου μπαίνει στην Κορυτσά.",
+  "why": "Το Σόροβιτς είναι η μόνη σοβαρή αποτυχία του ελληνικού στρατού στη Μακεδονία σε αυτόν τον πόλεμο. Το Μοναστήρι το παίρνουν οι Σέρβοι, και η Κορυτσά δίνεται αργότερα στο νέο κράτος της Αλβανίας.",
+  "src": [
+   "Ιστορία ΣΤ′ Δημοτικού",
+   "Ιστορία Γ′ Γυμνασίου",
+   "Ίδρυμα Μείζονος Ελληνισμού",
+   "Price",
+   "Κρασσάς",
+   "Wikipedia"
+  ],
+  "people": [
+   "Δημήτριος Ματθαιόπουλος"
+  ],
+  "sources": [
+   "[ΣΤ′] PDF σ. 133–134",
+   "[Γ′] PDF σ. 92–93",
+   "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html",
+   "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Χώρος 05 https://fhw.gr/chronos/13/gr/foreign_policy/choros/05.html",
+   "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XVI «Defeat and victory», σ. 164–167",
+   "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf",
+   "Wikipedia \"Battle of Sorovich\" https://en.wikipedia.org/wiki/Battle_of_Sorovich",
+   "Wikipedia \"Capture of Korytsa\" https://en.wikipedia.org/wiki/Capture_of_Korytsa"
+  ],
+  "claims": [
+   {
+    "claim": "Η 5η Μεραρχία κινείται χωριστά στη δυτική Μακεδονία",
+    "sources": [
+     "Wikipedia \"Battle of Sorovich\" https://en.wikipedia.org/wiki/Battle_of_Sorovich",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XVI «Defeat and victory», σ. 164–167",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 5"
+    ]
+   },
+   {
+    "claim": "Διοικητής ο συνταγματάρχης Δημήτριος Ματθαιόπουλος",
+    "sources": [
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XVI «Defeat and victory», σ. 164–167 («Colonel Mathiopoulos»)",
+     "Wikipedia \"Battle of Sorovich\" https://en.wikipedia.org/wiki/Battle_of_Sorovich"
+    ]
+   },
+   {
+    "claim": "Στις 18 Οκτωβρίου φτάνει στο Σόροβιτς (Αμύνταιο)",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 5 («Την 18η Οκτ, η Vη ΜΠ απελευθέρωσε το Αμύνταιο(Σόροβιτς)»)",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XVI «Defeat and victory», σ. 164–167 («reached Sorovitch … on 31st October» ν.ημ.)"
+    ]
+   },
+   {
+    "claim": "Προχωρεί βόρεια προς το Μοναστήρι",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 5",
+     "Wikipedia \"Battle of Sorovich\" https://en.wikipedia.org/wiki/Battle_of_Sorovich (Μπάνιτσα/Βεύη 19 Οκτ., διαταγή προέλασης προς Μοναστήρι 21 Οκτ.)",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XVI «Defeat and victory», σ. 164–167 (Banitza 1 Νοε. ν.ημ.)"
+    ]
+   },
+   {
+    "claim": "Από τις 21 Οκτωβρίου ισχυρότερες οθωμανικές δυνάμεις την αναγκάζουν να υποχωρήσει",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 5 (21 Οκτ.)",
+     "Wikipedia \"Battle of Sorovich\" https://en.wikipedia.org/wiki/Battle_of_Sorovich (21 Οκτ., ~20.000 έναντι 7.080)",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XVI «Defeat and victory», σ. 164–167 («superior force», νύχτα 2 Νοε. ν.ημ.)"
+    ]
+   },
+   {
+    "claim": "Την αυγή της 24ης Οκτωβρίου αιφνιδιαστική επίθεση και άτακτη υποχώρηση προς την Κοζάνη",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 5 («Με το πρώτο φως της 24ης Οκτ./6ης Νοε.»)",
+     "Wikipedia \"Battle of Sorovich\" https://en.wikipedia.org/wiki/Battle_of_Sorovich (24 Οκτ., 6:30 π.μ.)",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XVI «Defeat and victory», σ. 164–167 (αιφνιδιασμός τη νύχτα της 5ης Νοε. ν.ημ., άφιξη στην Κοζάνη 7 Νοε.)"
+    ]
+   },
+   {
+    "claim": "Μετά τη Θεσσαλονίκη ο ελληνικός στρατός στρέφεται δυτικά",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 6",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XVI «Defeat and victory», σ. 164–167",
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html"
+    ]
+   },
+   {
+    "claim": "Τον Νοέμβριο απελευθερώνονται η Φλώρινα και η Καστοριά",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Γεγονότα σελ. 05 https://fhw.gr/chronos/13/gr/foreign_policy/facts/05.html",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 6 (3/16 έως 11/24 Νοε.)",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XVI «Defeat and victory», σ. 164–167 (Φλώρινα μετά τη συγκέντρωση στη Μπάνιτσα, 20 Νοε. ν.ημ.)"
+    ]
+   },
+   {
+    "claim": "Στις 7 Δεκεμβρίου ο ελληνικός στρατός μπαίνει στην Κορυτσά",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 6 («την 7η Δεκεμβρίου η γαλανόλευκη κυμάτισε για πρώτη φορά στην Κορυτσά»)",
+     "Wikipedia \"Capture of Korytsa\" https://en.wikipedia.org/wiki/Capture_of_Korytsa (20 Δεκεμβρίου ν.ημ. = 7 Δεκ. π.ημ.)",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XVI «Defeat and victory», σ. 164–167 (μετά τις 15 Δεκ. ν.ημ., πριν το τέλος του χρόνου)"
+    ]
+   },
+   {
+    "claim": "Η μόνη σοβαρή αποτυχία του ελληνικού στρατού στη Μακεδονία στον Α′ Βαλκανικό",
+    "sources": [
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XVI «Defeat and victory», σ. 164–167 («With the exception of the unfortunate catastrophe which befell the V Division at Sorovitch…»)",
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 5 («η μαύρη σελίδα της μέχρι τότε λαμπρής πορείας»)",
+     "Wikipedia \"Battle of Sorovich\" https://en.wikipedia.org/wiki/Battle_of_Sorovich («one of the few Ottoman successes»)"
+    ]
+   },
+   {
+    "claim": "Το Μοναστήρι το παίρνουν οι Σέρβοι",
+    "sources": [
+     "[ΣΤ′] PDF σ. 133",
+     "[Γ′] PDF σ. 92–93",
+     "Price, The Balkan Cockpit (London 1914), archive.org/details/balkancockpitpol00pric, κεφ. XVI «Defeat and victory», σ. 164–167"
+    ]
+   },
+   {
+    "claim": "Η Κορυτσά δίνεται αργότερα στην Αλβανία",
+    "sources": [
+     "[FHW] Χρόνος 1897–1922, Εξωτερική πολιτική, Χώρος 05 https://fhw.gr/chronos/13/gr/foreign_policy/choros/05.html (πρωτόκολλο Φλωρεντίας 4/17 Δεκ. 1913· η Βόρειος Ήπειρος, με την Κορυτσά, στην Αλβανία)",
+     "[ΣΤ′] PDF σ. 134 (η Βόρειος Ήπειρος ενσωματώνεται στην Αλβανία)",
+     "[Γ′] PDF σ. 93"
+    ]
+   },
+   {
+    "claim": "Ημερομηνία 21–24 Οκτωβρίου 1912 (Ιουλ.)/3–6 Νοεμβρίου (Γρηγ.)",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 5",
+     "Wikipedia \"Battle of Sorovich\" https://en.wikipedia.org/wiki/Battle_of_Sorovich"
+    ]
+   },
+   {
+    "claim": "Τόπος: Αμύνταιο, παλιά Σόροβιτς (40.68, 21.68)",
+    "sources": [
+     "Κρασσάς Ι. (αντιστρ. ε.α.), «Α΄ Βαλκανικός Πόλεμος (Οκτ. 1912–Μάιος 1913), Β΄ Μέρος», ΕΑΑΣ https://www.eaas.gr/sites/default/files/κρασσας Β'μέρος Βαλκανικοι πολεμοι.pdf σ. 5",
+     "Wikipedia \"Battle of Sorovich\" https://en.wikipedia.org/wiki/Battle_of_Sorovich"
+    ]
+   }
+  ],
+  "dropped": [
+   "Ελληνικές απώλειες στο Σόροβιτς: Wikipedia 211 νεκροί/320 τραυματίες, Price «περίπου 2.000»· ασυμφωνία",
+   "Οθωμανός διοικητής: Price Τζαβίντ πασάς, Wikipedia (infobox) Χασάν Ριζά πασάς· ασυμφωνία",
+   "Απώλεια 16 πυροβόλων (μόνο Price)",
+   "Ημερομηνία Φλώρινας 7 Νοεμβρίου (καμία πηγή που διάβασα δεν τη δίνει ρητά)",
+   "Η ήττα προκάλεσε ή διευκόλυνε την κατάληψη του Μοναστηριού από τους Σέρβους (μόνο εισαγωγή Wikipedia)"
+  ],
+  "issues": [
+   "Η κάρτα καλύπτει Οκτώβριο–Δεκέμβριο 1912· ως κύριο γεγονός κρατήθηκε η μάχη του Σόροβιτς (21–24 Οκτωβρίου). Ο Κρασσάς στην υποσημ. 5 δίνει «Σόροβιτς (23–24 Οκτ.)», ο Price περιγράφει την πρώτη επίθεση τη νύχτα 2 Νοε. ν.ημ. (20/21 Οκτ. π.ημ.).",
+   "Κορυτσά: ο Κρασσάς δίνει 7 Δεκεμβρίου, η Wikipedia «Capture of Korytsa» 20 Δεκεμβρίου ν.ημ. (= 7 Δεκ.), η Wikipedia «First Balkan War» 20 Νοεμβρίου, άλλες ελληνικές ιστοσελίδες 6 Δεκεμβρίου. Κρατήθηκε 7 Δεκεμβρίου.",
+   "Τα σχολικά βιβλία δεν αναφέρουν το Σόροβιτς, τη Φλώρινα ή την Κορυτσά (μόνο ότι οι Σέρβοι πήραν το Μοναστήρι).",
+   "Ο Ματθαιόπουλος: ο Price τον λέει συνταγματάρχη· να ελεγχθεί αν ήταν ήδη υποστράτηγος."
+  ]
+ }
+]
