@@ -560,6 +560,22 @@ function syncToScroll() {
 }
 addEventListener('scroll', () => { if (!scrollQueued) { scrollQueued = true; requestAnimationFrame(syncToScroll); } }, {passive: true});
 addEventListener('resize', () => requestAnimationFrame(syncToScroll));
+// ↓/↑ step to the next or previous card, centred like a click on the map or the rail
+let kbSec = null, kbAt = 0;
+addEventListener('keydown', e => {
+  if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp' || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || e.defaultPrevented) return;
+  if (e.target.closest && e.target.closest('input,textarea,select,[contenteditable]')) return;
+  // presses in quick succession count from the card already on its way, not from where the scroll has got to
+  const from = kbSec && performance.now() - kbAt < 900 ? kbSec : activeSec || SECS[0], at = SECS.indexOf(from), down = e.key === 'ArrowDown';
+  let to = null;
+  if (down) to = SECS.slice(at + 1).find(s => s.classList.contains('step'));
+  else to = SECS.slice(0, Math.max(at, 0)).reverse().find(s => s.classList.contains('step')) || (at > 0 ? SECS[0] : null);
+  if (!to) return;
+  e.preventDefault();
+  kbSec = to; kbAt = performance.now();
+  if (to === SECS[0]) scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+  else to.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'center'});
+});
 addEventListener('resize', () => { apply(camFor(cur)); drawRail(); });
 
 apply(camFor(null)); drawTerritory(1814); curYear = 1814; drawRail(); drawInset(null);
