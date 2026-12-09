@@ -1,6 +1,16 @@
-"""Build assets/greece.svg, the light map of the home page, from a story's land.js.
+"""Build the home page map layers from a story's land.js.
 
 Usage: python3 -I tools/build_home_map.py 1821/data/land.js assets/greece.svg
+
+Writes two files: greece.svg (graticule and the shallow-water glow, under the land) and
+coast.svg next to it (the coastline, over the land). Between them the page shows
+assets/relief.webp, the 1821 story's own hillshade, so the home map looks like the story map.
+An SVG shown with <img> cannot load other images, hence three layers.
+
+To rebuild relief.webp after the land changes: open /1821/ in a browser, run in its console
+  const d = {W, H, K, paths: Object.values(POLYS).map(pathOf), mountains: MOUNTAINS.map(([lo, la, r]) => [...P(lo, la), r])};
+  const c = document.createElement('canvas'); reliefPaint(c, d); c.toBlob(b => open(URL.createObjectURL(b)));
+save the PNG, then: cwebp -q 82 -alpha_q 90 -m 6 relief.png -o assets/relief.webp
 
 Same box and projection as the 1821 map (lon 19.3–29.3, lat 34.8–41.85, x scaled by cos 38.3°),
 so a story's point on the home page sits at x=(lon-19.3)/10, y=(41.85-lat)/7.05 of the image.
@@ -68,15 +78,23 @@ def main(src, out):
             continue
         paths.append('M' + 'L'.join(f'{x} {y}' for x, y in r) + 'Z')
     d = ''.join(paths)
-    svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 785 705">'
-           '<defs><filter id="g" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="2.2"/></filter>'
-           f'<path id="l" d="{d}"/></defs>'
-           '<use href="#l" fill="none" stroke="#4da3ff" stroke-opacity=".55" stroke-width="5" filter="url(#g)"/>'
-           '<use href="#l" fill="#13202f" stroke="#7fbfff" stroke-opacity=".7" stroke-width=".8" stroke-linejoin="round"/>'
-           '</svg>\n')
-    with open(out, 'w', encoding='utf-8') as fh:
-        fh.write(svg)
-    print(f'{len(paths)} rings, {len(d)} bytes of path -> {out}')
+    head = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 785 705">'
+    # Same look as the story map (1821/index.html): faint graticule, then glow along the coasts
+    # in widths scaled from the story's 110 units per degree to this map's 100.
+    grid = ''.join(f'M{round(project(lo, 0)[0], 1)} 0V705' for lo in range(20, 30))
+    grid += ''.join(f'M0 {round(project(0, la)[1], 1)}H785' for la in range(35, 42))
+    glow = ''.join(f'<use href="#l" stroke-width="{w}" stroke-opacity="{o}"/>'
+                   for w, o in [(31, .035), (20, .05), (11, .08), (4.5, .16)])
+    under = (head + f'<path d="{grid}" stroke="#8cbeff" stroke-opacity=".07" stroke-width=".4"/>'
+             f'<defs><path id="l" d="{d}"/></defs>'
+             f'<g fill="none" stroke="#5fc8ff" stroke-linejoin="round">{glow}</g></svg>\n')
+    over = (head + f'<path d="{d}" fill="none" stroke="#c8e6ff" stroke-opacity=".55" '
+            'stroke-width=".45" stroke-linejoin="round"/></svg>\n')
+    coast = out.rsplit('/', 1)[0] + '/coast.svg' if '/' in out else 'coast.svg'
+    for path, svg in ((out, under), (coast, over)):
+        with open(path, 'w', encoding='utf-8') as fh:
+            fh.write(svg)
+    print(f'{len(paths)} rings, {len(d)} bytes of path -> {out}, {coast}')
 
 
 if __name__ == '__main__':
