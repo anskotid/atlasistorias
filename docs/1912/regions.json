@@ -1031,5 +1031,113 @@
     "Kütahya"
    ]
   ]
+ },
+ "bg_north": {
+  "label_el": "Βόρεια Βουλγαρία (Βιδίνιο, Πλέβεν, Ρούσε)",
+  "admin1": [
+   [
+    "BGR",
+    "Vidin"
+   ],
+   [
+    "BGR",
+    "Montana"
+   ],
+   [
+    "BGR",
+    "Vratsa"
+   ],
+   [
+    "BGR",
+    "Pleven"
+   ],
+   [
+    "BGR",
+    "Ruse"
+   ],
+   [
+    "BGR",
+    "Razgrad"
+   ]
+  ]
+ },
+ "bg_dobruja": {
+  "label_el": "Νότια Δοβρουτσά (Σιλίστρα, Ντόμπριτς)",
+  "admin1": [
+   [
+    "BGR",
+    "Silistra"
+   ],
+   [
+    "BGR",
+    "Dobrich"
+   ]
+  ]
+ },
+ "rs_core": {
+  "label_el": "Σερβία πριν από τον πόλεμο (κεντρική)",
+  "admin1": [
+   [
+    "SRB",
+    "Nišavski"
+   ],
+   [
+    "SRB",
+    "Zajecarski"
+   ],
+   [
+    "SRB",
+    "Borski"
+   ],
+   [
+    "SRB",
+    "Pomoravski"
+   ],
+   [
+    "SRB",
+    "Šumadijski"
+   ],
+   [
+    "SRB",
+    "Moravicki"
+   ],
+   [
+    "SRB",
+    "Kolubarski"
+   ],
+   [
+    "SRB",
+    "Macvanski"
+   ],
+   [
+    "SRB",
+    "Podunavski"
+   ],
+   [
+    "SRB",
+    "Branicevski"
+   ],
+   [
+    "SRB",
+    "Grad Beograd"
+   ]
+  ]
+ },
+ "sanjak": {
+  "label_el": "Σαντζάκι του Νόβι Παζάρ και γύρω (μεικτό: Ράσκα, Ζλατιμπόρ, Πλιέβλια)",
+  "admin1": [
+   [
+    "SRB",
+    "Raški"
+   ],
+   [
+    "SRB",
+    "Zlatiborski"
+   ],
+   [
+    "MNE",
+    "Pljevlja"
+   ]
+  ]
  }
 }

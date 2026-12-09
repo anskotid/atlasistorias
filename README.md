@@ -56,7 +56,7 @@ The site is served from `main`, root (Settings → Pages). Pushing to `main` pub
 
 ```bash
 python3 -I tools/build_land.py path/to/ne_10m_land.geojson path/to/ne_10m_minor_islands.geojson 1821/data/land.js
-python3 -I tools/build_land.py --land-window 18.8,34.4,29.9,43.0 path/to/ne_10m_land.geojson path/to/ne_10m_minor_islands.geojson 1912/data/land.js
+python3 -I tools/build_land.py --land-window 17.1,33.9,30.1,45.8 path/to/ne_10m_land.geojson path/to/ne_10m_minor_islands.geojson 1912/data/land.js
 ```
 
 `--land-window lon0,lat0,lon1,lat1` sets the box of a story whose map is larger than 1821's; without it the 1821 box is used.

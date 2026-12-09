@@ -37,7 +37,9 @@
   body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
   #world{position:fixed;inset:0;overflow:hidden;background:radial-gradient(120% 90% at 60% 55%,#10243a 0,#0a1524 45%,#060a11 80%)}
   #stage{position:absolute;left:0;top:0;transform-origin:0 0;
-    -webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%)}
+    /* the map runs into the continent on three sides: fade only a thin band at the frame (a round fade dimmed the Danube) */
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent),linear-gradient(transparent,#000 12%,#000 88%,transparent);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent),linear-gradient(transparent,#000 12%,#000 88%,transparent);mask-composite:intersect}
   #over{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
   #over .hit{pointer-events:auto;cursor:pointer}
   #over .fort{pointer-events:auto;cursor:help}
@@ -234,7 +236,7 @@ defs.innerHTML = `<clipPath id="landclip"><path d="${allLand}"/></clipPath><clip
   <linearGradient id="routeG" x1="0" x2="1"><stop offset="0" stop-color="#ff5a4e" stop-opacity=".2"/><stop offset="1" stop-color="#ffb199"/></linearGradient>`;
 el('rect', {x: -W, y: -H, width: W * 3, height: H * 3, fill: 'url(#seaG)'}, stage);
 // graticule
-let gr = ''; for (let lo = 20; lo <= 29; lo++) { const [x] = P(lo, 0); gr += `M${x},0V${H}`; } for (let la = 35; la <= 42; la++) { const [, y] = P(0, la); gr += `M0,${y}H${W}`; }
+let gr = ''; for (let lo = 18; lo <= 29; lo++) { const [x] = P(lo, 0); gr += `M${x},0V${H}`; } for (let la = 35; la <= 45; la++) { const [, y] = P(0, la); gr += `M0,${y}H${W}`; }
 el('path', {d: gr, stroke: 'rgba(140,190,255,.07)', 'stroke-width': .4}, stage);
 // bathymetry glow along coasts
 [[34, .035], [22, .05], [12, .08], [5, .16]].forEach(([w, o]) => el('path', {d: allLand, fill: 'none', stroke: `rgba(95,200,255,${o})`, 'stroke-width': w, 'stroke-linejoin': 'round'}, stage));
@@ -370,16 +372,18 @@ const PERSP = 1300;
 let camNow = null, anim = null, cur = null, curYear = null;
 const isMobile = () => innerWidth <= 820;
 function base() { return Math.min(innerWidth / W, innerHeight / H) * (isMobile() ? 1.15 : .98); }
+// cards zoom against the first frame (10° × 8°), so widening the map does not push them further away
+function cardBase() { return Math.min(innerWidth / (10 * K * CS), innerHeight / (8 * K)) * (isMobile() ? 1.15 : .98); }
 function camFor(e, yearOnly) {
   const sx = isMobile() ? innerWidth / 2 : innerWidth * .62, sy = isMobile() ? innerHeight * .36 : innerHeight * .52;
-  const b = base();
+  const b = base(), c = cardBase();
   if (!e) return {cx: W * .52, cy: H * .5, z: b, pitch: 0, bear: 0, sx, sy};
   if (yearOnly) return {cx: W * .45, cy: H * .52, z: b * 1.15, pitch: 32, bear: 0, sx, sy};
   // a wide event (a treaty off the map, a front): the camera frames the lands it is about
-  if (e.view) { const [x, y] = P(e.view[0], e.view[1]); return {cx: x, cy: y, z: b * e.view[2], pitch: 22, bear: 0, sx, sy}; }
+  if (e.view) { const [x, y] = P(e.view[0], e.view[1]); return {cx: x, cy: y, z: c * e.view[2], pitch: 10, bear: 0, sx, sy}; }
   if (e.inset || e.offmap) return {cx: W * .5, cy: H * .5, z: b * 1.05, pitch: 26, bear: 0, sx, sy};
   const [x, y] = P(e.lon, e.lat), i = EVENTS.indexOf(e);
-  return {cx: x, cy: y + 14, z: b * 3.1, pitch: 52, bear: ((i % 5) - 2) * 5, sx, sy};
+  return {cx: x, cy: y + 14, z: c * 3.1, pitch: 52, bear: ((i % 5) - 2) * 5, sx, sy};
 }
 function apply(c) {
   camNow = c;

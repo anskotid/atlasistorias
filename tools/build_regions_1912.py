@@ -90,17 +90,20 @@ def main(gj_path, kall_path, list_path, adm1_path, spec_path, out_path):
         'muni_unit': [(g.replace("''", ''), u) for g, u in br.units(open(kall_path, encoding='utf-8').read())],
         'en': br.english(open(list_path, encoding='utf-8').read()),
     }
-    adm1 = {(f['properties']['adm0_a3'], f['properties']['name']): f for f in json.load(open(adm1_path, encoding='utf-8'))['features']}
+    # a name can belong to several features (Serbia has two «Pomoravski» in Natural Earth): keep them all
+    adm1 = {}
+    for f in json.load(open(adm1_path, encoding='utf-8'))['features']:
+        adm1.setdefault((f['properties']['adm0_a3'], f['properties']['name']), []).append(f)
     out, members, missing, notes = {}, {}, [], []
     for reg, s in spec.items():
         if reg.startswith('_'):
             continue
         rings, names = greek_rings(reg, s, ctx, missing, notes) if s.get('units') or s.get('add_municipalities') else ([], [])
         for cc, name in s.get('admin1', []):
-            f = adm1.get((cc, name))
-            if not f:
+            fs = adm1.get((cc, name))
+            if not fs:
                 missing.append(f'{reg}: admin-1 {cc} {name}'); continue
-            rings += polys(f['geometry'])
+            for f in fs: rings += polys(f['geometry'])
             names.append(f'{cc} {name}')
         if not rings:
             missing.append(f'{reg}: no shapes')

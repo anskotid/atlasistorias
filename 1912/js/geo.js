@@ -1,7 +1,9 @@
 // Geography for the 1912–1913 map: projection, real coastlines (data/land.js), relief zones, cities.
 // Coordinates are degrees (lon, lat). Zones and treaty lines are approximate and marked as such on the page.
-const LON0 = 19.3, LON1 = 29.3, LAT0 = 34.8, LAT1 = 42.8;
-const CS = Math.cos(38.7 * Math.PI / 180), K = 110;
+// the frame reaches past the Danube (all of Bulgaria, southern Serbia) and Montenegro, with a margin: the stage fades
+// at its edges (the mask on #stage), so places near the frame would be dimmed
+const LON0 = 17.6, LON1 = 29.6, LAT0 = 34.4, LAT1 = 45.3;
+const CS = Math.cos(39.9 * Math.PI / 180), K = 110;
 const W = (LON1 - LON0) * K * CS, H = (LAT1 - LAT0) * K;
 const P = (lon, lat) => [(lon - LON0) * K * CS, (LAT1 - lat) * K];
 const invP = (x, y) => [x / (K * CS) + LON0, LAT1 - y / K];

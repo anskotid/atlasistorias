@@ -149,6 +149,10 @@ Known gaps: Ίος has no shape in geoBoundaries and is left out; Άγιον Ό�
 | `tr_istanbul` | Κωνσταντινούπολη και Τσατάλτζα | TUR Istanbul |
 | `tr_canakkale` | Καλλίπολη και Δαρδανέλια | TUR Çanakkale |
 | `tr_asia` | Μικρά Ασία | TUR Balikesir, TUR Bursa, TUR Yalova, TUR Izmir, TUR Manisa, TUR Aydin, TUR Mugla, TUR Denizli, TUR Usak, TUR Kütahya |
+| `bg_north` | Βόρεια Βουλγαρία (Βιδίνιο, Πλέβεν, Ρούσε) | BGR Vidin, BGR Montana, BGR Vratsa, BGR Pleven, BGR Ruse, BGR Razgrad |
+| `bg_dobruja` | Νότια Δοβρουτσά (Σιλίστρα, Ντόμπριτς) | BGR Silistra, BGR Dobrich |
+| `rs_core` | Σερβία πριν από τον πόλεμο (κεντρική) | SRB Nišavski, SRB Zajecarski, SRB Borski, SRB Pomoravski, SRB Šumadijski, SRB Moravicki, SRB Kolubarski, SRB Macvanski, SRB Podunavski, SRB Branicevski, SRB Grad Beograd |
+| `sanjak` | Σαντζάκι του Νόβι Παζάρ και γύρω (μεικτό: Ράσκα, Ζλατιμπόρ, Πλιέβλια) | SRB Raški, SRB Zlatiborski, MNE Pljevlja |
 
 ### Phases
 
@@ -195,7 +199,10 @@ A region is coloured only when two sources agree on who held it; otherwise it is
 | `tr_istanbul` | O | Οθωμανικό: [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Schurman, The Balkan Wars 1912–1913 (1914), Project Gutenberg #11676 |
 | `tr_canakkale` | O | Οθωμανικό: [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Schurman, The Balkan Wars 1912–1913 (1914), Project Gutenberg #11676 |
 | `tr_asia` | O | Οθωμανικό: [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Schurman, The Balkan Wars 1912–1913 (1914), Project Gutenberg #11676 |
-| U | | `samos`, `ikaria`, `kriti`, `dodekanisa`, `rs_pcinja`, `bg_haskovo`, `bg_rodopi` |
+| `rs_core` | S | Σερβία πριν από τον πόλεμο (και μετά): [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 (παλιά σερβοβουλγαρική μεθόριος) |
+| `bg_north` | B | Βουλγαρία πριν από τον πόλεμο: [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 («l'ancienne frontière turco-bulgare»). Η επαρχία Μπουργκάς περιλαμβάνει και το Μάλκο Τάρνοβο, οθωμανικό ως το 1913 (μικρό τμήμα) |
+| `bg_dobruja` | B | Βουλγαρία πριν από τον πόλεμο: [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 («l'ancienne frontière turco-bulgare»). Η επαρχία Μπουργκάς περιλαμβάνει και το Μάλκο Τάρνοβο, οθωμανικό ως το 1913 (μικρό τμήμα) |
+| U | | `samos`, `ikaria`, `kriti`, `dodekanisa`, `rs_pcinja`, `bg_haskovo`, `bg_rodopi`, `sanjak` |
 
 Ως την ανακωχή του Νοεμβρίου 1912 οι ζώνες δείχνουν τα σύνορα πριν από τον πόλεμο· η προέλαση των στρατών φαίνεται στα κάστρα και τις πόλεις.
 
@@ -227,7 +234,10 @@ A region is coloured only when two sources agree on who held it; otherwise it is
 | `tr_canakkale` | O | Οθωμανική (Καλλίπολη, Μπουλαΐρ): [Carnegie] σ. 59: Boulair· Schurman, The Balkan Wars 1912–1913 (1914), Project Gutenberg #11676. Η Ίμβρος και η Τένεδος, ελληνικές από τον Οκτώβριο 1912 ([Γ′] σ. 92), δεν ξεχωρίζουν σε αυτή τη μονάδα |
 | `tr_asia` | O | Οθωμανική: [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Schurman, The Balkan Wars 1912–1913 (1914), Project Gutenberg #11676 |
 | `ikaria` | G | Ενσωματώνεται τον Νοέμβριο 1912: [Γ′] Ιστορία Γ′ Γυμνασίου, PDF σ. 92 (ο στόλος απελευθέρωσε την Ικαρία)· Wikipedia «Free State of Icaria» (ένωση 4 Νοε. 1912, Papalas, Rebels and Radicals, 2004) |
-| U | | `ipeiros`, `kilkis`, `kavala`, `didymoteicho`, `lesvos`, `chios`, `samos`, `kriti`, `dodekanisa`, `al_gjirokaster`, `al_korce`, `al_shkoder`, `al_rest`, `mk_east`, `mk_strumica`, `mk_gevgelija`, `kosovo`, `me_new`, `tr_edirne`, `tr_tekirdag` |
+| `rs_core` | S | Σερβία πριν από τον πόλεμο (και μετά): [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 (παλιά σερβοβουλγαρική μεθόριος) |
+| `bg_north` | B | Βουλγαρία πριν από τον πόλεμο: [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 («l'ancienne frontière turco-bulgare»). Η επαρχία Μπουργκάς περιλαμβάνει και το Μάλκο Τάρνοβο, οθωμανικό ως το 1913 (μικρό τμήμα) |
+| `bg_dobruja` | B | Βουλγαρία πριν από τον πόλεμο: [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 («l'ancienne frontière turco-bulgare»). Η επαρχία Μπουργκάς περιλαμβάνει και το Μάλκο Τάρνοβο, οθωμανικό ως το 1913 (μικρό τμήμα) |
+| U | | `ipeiros`, `kilkis`, `kavala`, `didymoteicho`, `lesvos`, `chios`, `samos`, `kriti`, `dodekanisa`, `al_gjirokaster`, `al_korce`, `al_shkoder`, `al_rest`, `mk_east`, `mk_strumica`, `mk_gevgelija`, `kosovo`, `me_new`, `tr_edirne`, `tr_tekirdag`, `sanjak` |
 
 Την ανακωχή κλείνει η Οθωμανική Αυτοκρατορία με τη Βουλγαρία· η Ελλάδα δεν τη δέχεται και συνεχίζει τον πόλεμο.
 
@@ -260,7 +270,10 @@ A region is coloured only when two sources agree on who held it; otherwise it is
 | `tr_asia` | O | Οθωμανική: [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Schurman, The Balkan Wars 1912–1913 (1914), Project Gutenberg #11676 |
 | `ikaria` | G | Ενσωματώνεται τον Νοέμβριο 1912: [Γ′] Ιστορία Γ′ Γυμνασίου, PDF σ. 92 (ο στόλος απελευθέρωσε την Ικαρία)· Wikipedia «Free State of Icaria» (ένωση 4 Νοε. 1912, Papalas, Rebels and Radicals, 2004) |
 | `ipeiros` | G | Ελληνική μετά τα Ιωάννινα (21 Φεβρ. 1913): [Γ′] Ιστορία Γ′ Γυμνασίου, PDF σ. 92 («απελευθερώνοντας ολόκληρη τη νότια Ήπειρο»)· [ΣΤ′] Ιστορία ΣΤ′ Δημοτικού, PDF σ. 133· see sources.md «Κάστρα και πόλεις», row Ιωάννινα |
-| U | | `kilkis`, `kavala`, `didymoteicho`, `lesvos`, `chios`, `samos`, `kriti`, `dodekanisa`, `al_gjirokaster`, `al_korce`, `al_shkoder`, `al_rest`, `mk_east`, `mk_strumica`, `mk_gevgelija`, `kosovo`, `me_new`, `tr_edirne`, `tr_tekirdag` |
+| `rs_core` | S | Σερβία πριν από τον πόλεμο (και μετά): [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 (παλιά σερβοβουλγαρική μεθόριος) |
+| `bg_north` | B | Βουλγαρία πριν από τον πόλεμο: [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 («l'ancienne frontière turco-bulgare»). Η επαρχία Μπουργκάς περιλαμβάνει και το Μάλκο Τάρνοβο, οθωμανικό ως το 1913 (μικρό τμήμα) |
+| `bg_dobruja` | B | Βουλγαρία πριν από τον πόλεμο: [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 («l'ancienne frontière turco-bulgare»). Η επαρχία Μπουργκάς περιλαμβάνει και το Μάλκο Τάρνοβο, οθωμανικό ως το 1913 (μικρό τμήμα) |
+| U | | `kilkis`, `kavala`, `didymoteicho`, `lesvos`, `chios`, `samos`, `kriti`, `dodekanisa`, `al_gjirokaster`, `al_korce`, `al_shkoder`, `al_rest`, `mk_east`, `mk_strumica`, `mk_gevgelija`, `kosovo`, `me_new`, `tr_edirne`, `tr_tekirdag`, `sanjak` |
 
 #### 13 Μαρτίου 1913: 13 Μαρτίου 1913: η Αδριανούπολη
 
@@ -292,7 +305,10 @@ A region is coloured only when two sources agree on who held it; otherwise it is
 | `ikaria` | G | Ενσωματώνεται τον Νοέμβριο 1912: [Γ′] Ιστορία Γ′ Γυμνασίου, PDF σ. 92 (ο στόλος απελευθέρωσε την Ικαρία)· Wikipedia «Free State of Icaria» (ένωση 4 Νοε. 1912, Papalas, Rebels and Radicals, 2004) |
 | `ipeiros` | G | Ελληνική μετά τα Ιωάννινα (21 Φεβρ. 1913): [Γ′] Ιστορία Γ′ Γυμνασίου, PDF σ. 92 («απελευθερώνοντας ολόκληρη τη νότια Ήπειρο»)· [ΣΤ′] Ιστορία ΣΤ′ Δημοτικού, PDF σ. 133· see sources.md «Κάστρα και πόλεις», row Ιωάννινα |
 | `tr_edirne` | B | Βουλγαρική μετά την άλωση της Αδριανούπολης (13 Μαρτ. 1913): [ΣΤ′] PDF σ. 133· Schurman, The Balkan Wars 1912–1913 (1914), Project Gutenberg #11676· see sources.md «Κάστρα και πόλεις», row Αδριανούπολη |
-| U | | `kilkis`, `kavala`, `didymoteicho`, `lesvos`, `chios`, `samos`, `kriti`, `dodekanisa`, `al_gjirokaster`, `al_korce`, `al_shkoder`, `al_rest`, `mk_east`, `mk_strumica`, `mk_gevgelija`, `kosovo`, `me_new`, `tr_tekirdag` |
+| `rs_core` | S | Σερβία πριν από τον πόλεμο (και μετά): [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 (παλιά σερβοβουλγαρική μεθόριος) |
+| `bg_north` | B | Βουλγαρία πριν από τον πόλεμο: [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 («l'ancienne frontière turco-bulgare»). Η επαρχία Μπουργκάς περιλαμβάνει και το Μάλκο Τάρνοβο, οθωμανικό ως το 1913 (μικρό τμήμα) |
+| `bg_dobruja` | B | Βουλγαρία πριν από τον πόλεμο: [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 («l'ancienne frontière turco-bulgare»). Η επαρχία Μπουργκάς περιλαμβάνει και το Μάλκο Τάρνοβο, οθωμανικό ως το 1913 (μικρό τμήμα) |
+| U | | `kilkis`, `kavala`, `didymoteicho`, `lesvos`, `chios`, `samos`, `kriti`, `dodekanisa`, `al_gjirokaster`, `al_korce`, `al_shkoder`, `al_rest`, `mk_east`, `mk_strumica`, `mk_gevgelija`, `kosovo`, `me_new`, `tr_tekirdag`, `sanjak` |
 
 #### 17 Μαΐου 1913: 17 Μαΐου 1913: Συνθήκη του Λονδίνου
 
@@ -329,7 +345,10 @@ A region is coloured only when two sources agree on who held it; otherwise it is
 | `al_gjirokaster` | G | Ελληνικός στρατός: [ΣΤ′] Ιστορία ΣΤ′ Δημοτικού, PDF σ. 133 (Αργυρόκαστρο, Χειμάρρα, Πρεμετή ως τον Αυλώνα)· [Γ′] Ιστορία Γ′ Γυμνασίου, PDF σ. 92 («περιοχές της βορείου Ηπείρου») |
 | `al_korce` | G | Ελληνικός στρατός από τις 7 Δεκ. 1912 (βλ. Κορυτσά στα forts)· [Γ′] Ιστορία Γ′ Γυμνασίου, PDF σ. 92 |
 | `tr_edirne` | B | Βουλγαρική μετά την άλωση της Αδριανούπολης (13 Μαρτ. 1913) και δυτικά της γραμμής Αίνου–Μήδειας: [ΣΤ′] Ιστορία ΣΤ′ Δημοτικού, PDF σ. 133· Schurman, The Balkan Wars 1912–1913 (1914), Project Gutenberg #11676· Συνθήκη Λονδίνου 17/30 Μαΐου 1913, κείμενο (mjp.univ-perp.fr/traites/1913londres.htm) άρθρο 2 |
-| U | | `kilkis`, `kavala`, `didymoteicho`, `kriti`, `dodekanisa`, `al_shkoder`, `al_rest`, `mk_east`, `mk_strumica`, `mk_gevgelija`, `kosovo`, `me_new`, `tr_tekirdag` |
+| `rs_core` | S | Σερβία πριν από τον πόλεμο (και μετά): [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 (παλιά σερβοβουλγαρική μεθόριος) |
+| `bg_north` | B | Βουλγαρία πριν από τον πόλεμο: [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 («l'ancienne frontière turco-bulgare»). Η επαρχία Μπουργκάς περιλαμβάνει και το Μάλκο Τάρνοβο, οθωμανικό ως το 1913 (μικρό τμήμα) |
+| `bg_dobruja` | B | Βουλγαρία πριν από τον πόλεμο: [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 («l'ancienne frontière turco-bulgare»). Η επαρχία Μπουργκάς περιλαμβάνει και το Μάλκο Τάρνοβο, οθωμανικό ως το 1913 (μικρό τμήμα) |
+| U | | `kilkis`, `kavala`, `didymoteicho`, `kriti`, `dodekanisa`, `al_shkoder`, `al_rest`, `mk_east`, `mk_strumica`, `mk_gevgelija`, `kosovo`, `me_new`, `tr_tekirdag`, `sanjak` |
 
 #### 1 Ιουλίου 1913: Ιούλιος 1913: ο Β΄ Βαλκανικός Πόλεμος
 
@@ -366,7 +385,8 @@ A region is coloured only when two sources agree on who held it; otherwise it is
 | `al_korce` | G | Ελληνικός στρατός από τις 7 Δεκ. 1912 (βλ. Κορυτσά στα forts)· [Γ′] Ιστορία Γ′ Γυμνασίου, PDF σ. 92 |
 | `kilkis` | G | Ελληνική μετά την είσοδο του ελληνικού στρατού (21 Ιουνίου 1913): see sources.md «Κάστρα και πόλεις», row Κιλκίς· card kilkis in cards.md |
 | `kavala` | G | Ελληνική μετά την είσοδο του ελληνικού στρατού (26 Ιουνίου 1913): see sources.md «Κάστρα και πόλεις», row Καβάλα |
-| U | | `didymoteicho`, `kriti`, `dodekanisa`, `al_shkoder`, `al_rest`, `mk_east`, `mk_strumica`, `mk_gevgelija`, `kosovo`, `me_new`, `tr_tekirdag`, `tr_edirne`, `dytiki_thraki` |
+| `rs_core` | S | Σερβία πριν από τον πόλεμο (και μετά): [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 (παλιά σερβοβουλγαρική μεθόριος) |
+| U | | `didymoteicho`, `kriti`, `dodekanisa`, `al_shkoder`, `al_rest`, `mk_east`, `mk_strumica`, `mk_gevgelija`, `kosovo`, `me_new`, `tr_tekirdag`, `tr_edirne`, `dytiki_thraki`, `sanjak`, `bg_north`, `bg_dobruja` |
 
 #### 28 Ιουλίου 1913: 28 Ιουλίου 1913: Συνθήκη του Βουκουρεστίου
 
@@ -405,7 +425,10 @@ A region is coloured only when two sources agree on who held it; otherwise it is
 | `tr_istanbul` | O | Οι Οθωμανοί κρατούν τις γραμμές της Τσατάλτζας: [Carnegie] σ. 57: Tchataldja· Schurman, The Balkan Wars 1912–1913 (1914), Project Gutenberg #11676 |
 | `tr_canakkale` | O | Οθωμανική (Καλλίπολη, Μπουλαΐρ): [Carnegie] σ. 59: Boulair· Schurman, The Balkan Wars 1912–1913 (1914), Project Gutenberg #11676. Η Ίμβρος και η Τένεδος, ελληνικές από τον Οκτώβριο 1912 ([Γ′] σ. 92), δεν ξεχωρίζουν σε αυτή τη μονάδα |
 | `tr_asia` | O | Οθωμανική: [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Schurman, The Balkan Wars 1912–1913 (1914), Project Gutenberg #11676 |
-| U | | `didymoteicho`, `dodekanisa`, `al_gjirokaster`, `al_korce`, `al_shkoder`, `al_rest`, `mk_strumica`, `kosovo`, `me_new`, `bg_haskovo`, `kriti` |
+| `rs_core` | S | Σερβία πριν από τον πόλεμο (και μετά): [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 (παλιά σερβοβουλγαρική μεθόριος) |
+| `bg_north` | B | Βουλγαρία πριν από τον πόλεμο: [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 («l'ancienne frontière turco-bulgare»). Η επαρχία Μπουργκάς περιλαμβάνει και το Μάλκο Τάρνοβο, οθωμανικό ως το 1913 (μικρό τμήμα) |
+| `bg_dobruja` | R | Ρουμανική με τη Συνθήκη του Βουκουρεστίου (γραμμή Τουρτουκάι–Εκρενέ, κατά προσέγγιση οι σημερινές επαρχίες Σιλίστρα και Ντόμπριτς): card voukouresti in cards.md ([Carnegie] σ. 69· Schurman) |
+| U | | `didymoteicho`, `dodekanisa`, `al_gjirokaster`, `al_korce`, `al_shkoder`, `al_rest`, `mk_strumica`, `kosovo`, `me_new`, `bg_haskovo`, `kriti`, `sanjak` |
 
 Για την Ελλάδα, τη Σερβία και τη Βουλγαρία η φάση δείχνει τα σύνορα που ορίζει η συνθήκη, όχι ποιος κρατά κάθε περιοχή εκείνη την ημέρα.
 
@@ -447,11 +470,14 @@ A region is coloured only when two sources agree on who held it; otherwise it is
 | `tr_canakkale` | O | Οθωμανική (Καλλίπολη, Μπουλαΐρ): [Carnegie] σ. 59: Boulair· Schurman, The Balkan Wars 1912–1913 (1914), Project Gutenberg #11676. Η Ίμβρος και η Τένεδος, ελληνικές από τον Οκτώβριο 1912 ([Γ′] σ. 92), δεν ξεχωρίζουν σε αυτή τη μονάδα |
 | `tr_asia` | O | Οθωμανική: [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Schurman, The Balkan Wars 1912–1913 (1914), Project Gutenberg #11676 |
 | `kriti` | G | Ένωση της Κρήτης 1 Δεκ. 1913, ύψωση της σημαίας στον Φιρκά: see card athina1913 in cards.md (Χαλκιαδάκης; Schurman). |
-| U | | `didymoteicho`, `dodekanisa`, `al_gjirokaster`, `al_korce`, `al_shkoder`, `al_rest`, `mk_strumica`, `kosovo`, `me_new`, `bg_haskovo` |
+| `rs_core` | S | Σερβία πριν από τον πόλεμο (και μετά): [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 (παλιά σερβοβουλγαρική μεθόριος) |
+| `bg_north` | B | Βουλγαρία πριν από τον πόλεμο: [Γ′] PDF σ. 94, χάρτης 1 «Τα Βαλκάνια πριν από τους Βαλκανικούς Πολέμους»· Συνθήκη Βουκουρεστίου 28 Ιουλ./10 Αυγ. 1913, κείμενο (mjp.univ-perp.fr/traites/1913bucarest.htm) άρθρο 3 («l'ancienne frontière turco-bulgare»). Η επαρχία Μπουργκάς περιλαμβάνει και το Μάλκο Τάρνοβο, οθωμανικό ως το 1913 (μικρό τμήμα) |
+| `bg_dobruja` | R | Ρουμανική με τη Συνθήκη του Βουκουρεστίου (γραμμή Τουρτουκάι–Εκρενέ, κατά προσέγγιση οι σημερινές επαρχίες Σιλίστρα και Ντόμπριτς): card voukouresti in cards.md ([Carnegie] σ. 69· Schurman) |
+| U | | `didymoteicho`, `dodekanisa`, `al_gjirokaster`, `al_korce`, `al_shkoder`, `al_rest`, `mk_strumica`, `kosovo`, `me_new`, `bg_haskovo`, `sanjak` |
 
 Η Κρήτη ενώνεται τυπικά με την Ελλάδα την 1η Δεκεμβρίου 1913.
 
-The Bucharest phase (and the one after it) shows the borders the treaty sets, not who held each area that day: in late July 1913 western Thrace was under the Greek army and Διδυμότειχο under the Ottoman. Crete is U in the Bucharest phase and G from Νοέμβριος 1913 (card athina1913).
+The map reaches past the Danube, so the rest of Serbia (`rs_core`) and Bulgaria (`bg_north`, `bg_dobruja`) are drawn too. Southern Dobruja goes to Romania (owner R, zones only) with the Treaty of Bucharest; in July 1913 it and northern Bulgaria are uncoloured, as the Romanian army crosses the Danube. The Sanjak of Novi Pazar and its neighbours (`sanjak`: today's Raška and Zlatibor districts and Pljevlja) mix land that was Serbian before 1912 with Ottoman land, so it stays uncoloured in every phase. The Bucharest phase (and the one after it) shows the borders the treaty sets, not who held each area that day: in late July 1913 western Thrace was under the Greek army and Διδυμότειχο under the Ottoman. Crete is U in the Bucharest phase and G from Νοέμβριος 1913 (card athina1913).
 
 ## Σύνορα
 

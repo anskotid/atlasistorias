@@ -1,12 +1,13 @@
 // Key forts and towns, and who held them. Each change: [date as taught (Julian), new owner, what happened, optional decimal year
 // when the date is not a day]. Every change is checked against two sources: docs/1912/sources.md.
-// zone: the fill of the control zones; owners without one (I) appear only on forts.
+// zone: the fill of the control zones; owners without one (I) appear only on forts, fort: false (R) only on zones.
 const OWNER = {
   G: {label: 'Ελλάδα', col: '#4da3ff', zone: 'rgba(77,163,255,.30)'},
   O: {label: 'Οθωμανική Αυτοκρατορία', col: '#ff5a4e', zone: 'rgba(255,70,60,.17)'},
   B: {label: 'Βουλγαρία', col: '#4fd08a', zone: 'rgba(79,208,138,.34)'},
   S: {label: 'Σερβία', col: '#f0a04b', zone: 'rgba(240,160,75,.36)'},
   M: {label: 'Μαυροβούνιο', col: '#c58cf0', zone: 'rgba(197,140,240,.36)'},
+  R: {label: 'Ρουμανία', col: '#f2d24b', zone: 'rgba(242,210,75,.32)', fort: false},
   I: {label: 'Διεθνής δύναμη των Μεγάλων Δυνάμεων', col: '#e8edf2'}
 };
 const FORTS = [

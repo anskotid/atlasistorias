@@ -1,7 +1,7 @@
 """Crop and simplify Natural Earth 10m land + minor islands into a story's data/land.js.
 
 Usage: python3 -I tools/build_land.py <ne_10m_land.geojson> <ne_10m_minor_islands.geojson> 1821/data/land.js
-       python3 -I tools/build_land.py <land> <islands> 1912/data/land.js --land-window 18.8,34.4,29.9,43.0
+       python3 -I tools/build_land.py <land> <islands> 1912/data/land.js --land-window 17.1,33.9,30.1,45.8
 --land-window lon0,lat0,lon1,lat1 replaces the LAND box (same tolerance and minimum area); without it the 1821 box is used.
 Source: Natural Earth (public domain), https://www.naturalearthdata.com
 """
