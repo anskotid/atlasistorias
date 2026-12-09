@@ -65,7 +65,8 @@ def units(wiki):
     out, unit, want, bad = [], None, {}, []
     for line in wiki.splitlines():
         # a regional unit starts a rowspan row; the article links some as «Περιφερειακή Ενότητα …», others as «Νομός …»
-        m = re.search(r'rowspan="(\d+)"\s*\|\s*\[\[[^|\]]*\|([^\]]+)\]\]', line)
+        # the rowspan's quotes are optional: the article writes «rowspan=5» for Έβρου
+        m = re.search(r'rowspan="?(\d+)"?\s*\|\s*\[\[[^|\]]*\|([^\]]+)\]\]', line)
         if m:
             unit = m.group(2).strip()
             want[unit] = int(m.group(1))
