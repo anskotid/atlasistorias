@@ -429,7 +429,9 @@ function drawMoves(e) {
     // the arrowhead appears when the line reaches it
     const a = p.getPointAtLength(len), b = p.getPointAtLength(Math.max(0, len - 3)), ang = Math.atan2(a.y - b.y, a.x - b.x) * 180 / Math.PI, s = 2.4 + K.w * 1.6;
     const head = el('path', {d: `M${s},0L${-s * .7},${s * .7}L${-s * .35},0L${-s * .7},${-s * .7}Z`, fill: col, transform: `translate(${a.x},${a.y}) rotate(${ang})`, style: `filter:drop-shadow(0 0 2px ${col})`}, moveG);
-    if (!reduce) { head.style.opacity = 0; head.style.transition = `opacity .3s ${delay + Math.min(2.6, 1 + len / 120) - .15}s`; requestAnimationFrame(() => requestAnimationFrame(() => head.style.opacity = dirEnd ? .45 : 1)); }
+    // a timer, not a delayed CSS transition: a transition waiting on an element inside the tilted map makes the browser
+    // repaint the whole map on every frame, and the camera flight stutters
+    if (!reduce) { head.style.opacity = 0; setTimeout(() => { head.style.transition = 'opacity .3s'; head.style.opacity = dirEnd ? .45 : 1; }, (delay + Math.min(2.6, 1 + len / 120) - .15) * 1000); }
     else if (dirEnd) head.style.opacity = .45;
     if (m.label) { const mid = p.getPointAtLength(len * (m.at ?? .5)); moveLabels.push({x: mid.x, y: mid.y, text: m.label, col}); }
   });
