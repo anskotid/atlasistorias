@@ -1,0 +1,687 @@
+[
+ {
+  "id": "hellespont",
+  "title": "Ο Ξέρξης περνά τον Ελλήσποντο",
+  "year": "480 π.Χ.",
+  "text": "Ο Ξέρξης, ο βασιλιάς των Περσών, ξεκινά με πολύ μεγάλο στρατό για την Ελλάδα. Περνά τον Ελλήσποντο πάνω σε γέφυρες από πλοία, δεμένα το ένα δίπλα στο άλλο. Διασχίζει τη Θράκη και τη Μακεδονία, και οι Θεσσαλοί πηγαίνουν με το μέρος του.",
+  "word": {
+   "new": [
+    "πορθμός",
+    "στενή θάλασσα ανάμεσα σε δύο στεριές, όπως ο Ελλήσποντος"
+   ]
+  },
+  "trad": null,
+  "moves": [
+   {
+    "who": "P",
+    "kind": "army",
+    "via": [
+     [
+      26.4113,
+      40.1943
+     ],
+     [
+      26.4225,
+      40.2327
+     ],
+     [
+      26.1182,
+      40.8673
+     ],
+     [
+      23.8475,
+      40.8203
+     ],
+     [
+      22.9353,
+      40.6403
+     ],
+     [
+      22.4348,
+      40.2478
+     ],
+     [
+      22.5299,
+      39.8597
+     ],
+     [
+      22.4161,
+      39.6383
+     ]
+    ],
+    "places": [
+     "Άβυδος",
+     "Σηστός",
+     "Δορίσκος",
+     "Στρυμόνας (Εννέα Οδοί / Αμφίπολη)",
+     "Θέρμη (Θεσσαλονίκη)",
+     "Πιερία",
+     "Τέμπη",
+     "Λάρισα"
+    ],
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 7.1–56 (μτφρ. A. D. Godley, Loeb· LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7A*.html): 7.33–36 (γέφυρες από την Άβυδο στην ακτή ανάμεσα στη Σηστό και τη Μάδυτο)· Ηρόδοτος, Ιστορίαι 7.57–137 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7b*.html): 7.58–59 (Δορίσκος), 7.113–114 (Στρυμόνας, Ηιών, Εννέα Οδοί), 7.121–127 (Θέρμη), 7.128 και 7.131 (Πιερία, δρόμος προς Γόννο/Τέμπη)· Ηρόδοτος, Ιστορίαι 7.175–239 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7d*.html): 7.196 (μέσα από τη Θεσσαλία)",
+     "Wikipedia, «Second Persian invasion of Greece», https://en.wikipedia.org/wiki/Second_Persian_invasion_of_Greece (παραπέμπει σε T. Holland, Persian Fire, 2005, σ. 213, 248, 276, 305–306, και Shahbazi 2012): Άβυδος, Δορίσκος, Ηιών στον Στρυμόνα, Θέρμη, περίπου τρεις μήνες ως τη Θέρμη· J. Lendering, Livius.org, «Xerxes' Campaign Diary», https://www.livius.org/articles/concept/persian-wars/xerxes-campaign-diary/: Θέρμη, Μακεδονία, Πιερία, Τέμπη, Θεσσαλία (Λάρισα)· J. Lendering, Livius.org, «Thessaly», https://www.livius.org/articles/place/thessaly/: «through Tempe, passes through Larisa»"
+    ]
+   }
+  ],
+  "places": [
+   {
+    "name": "Ελλήσποντος (Άβυδος, αρχή της γέφυρας)",
+    "lon": 26.4113,
+    "lat": 40.1943,
+    "source": "OpenStreetMap Nominatim: Abydus, archaeological site, Çanakkale (way 183603236)"
+   },
+   {
+    "name": "Σηστός",
+    "lon": 26.4225,
+    "lat": 40.2327,
+    "source": "OpenStreetMap Nominatim: Sestos, archaeological site, Eceabat (node 13669210899)"
+   },
+   {
+    "name": "Δορίσκος",
+    "lon": 26.1182,
+    "lat": 40.8673,
+    "source": "OpenStreetMap Nominatim: Δορίσκος, Δήμος Αλεξανδρούπολης (σύγχρονο χωριό στις εκβολές του Έβρου· η αρχαία θέση είναι κοντά, όχι ακριβώς εδώ) (node 299276959)"
+   },
+   {
+    "name": "Στρυμόνας (Εννέα Οδοί / Αμφίπολη)",
+    "lon": 23.8475,
+    "lat": 40.8203,
+    "source": "OpenStreetMap Nominatim: Αμφίπολη, archaeological site (way 161541017)"
+   },
+   {
+    "name": "Θέρμη (Θεσσαλονίκη)",
+    "lon": 22.9353,
+    "lat": 40.6403,
+    "source": "OpenStreetMap Nominatim: Θεσσαλονίκη, city (node 57554537)"
+   },
+   {
+    "name": "Πιερία",
+    "lon": 22.4348,
+    "lat": 40.2478,
+    "source": "OpenStreetMap Nominatim: Περιφερειακή Ενότητα Πιερίας, κέντρο περιοχής (relation 563226)"
+   },
+   {
+    "name": "Τέμπη",
+    "lon": 22.5299,
+    "lat": 39.8597,
+    "source": "OpenStreetMap Nominatim: Τέμπη, village (node 303443062)"
+   },
+   {
+    "name": "Λάρισα",
+    "lon": 22.4161,
+    "lat": 39.6383,
+    "source": "OpenStreetMap Nominatim: Λάρισα, city (node 57549546)"
+   },
+   {
+    "name": "Θεσσαλία (ετικέτα περιοχής)",
+    "lon": 22.3192,
+    "lat": 39.5061,
+    "source": "OpenStreetMap Nominatim: Περιφέρεια Θεσσαλίας, κέντρο περιοχής (relation 958236)"
+   },
+   {
+    "name": "Θράκη (ετικέτα περιοχής, κατά προσέγγιση)",
+    "lon": 25.6,
+    "lat": 41.0,
+    "source": "Σημείο ετικέτας ανάμεσα στον Δορίσκο και τα Άβδηρα, ελεγμένο οπτικά στο OpenStreetMap· όχι συγκεκριμένο τοπωνύμιο"
+   },
+   {
+    "name": "Μακεδονία (ετικέτα περιοχής, κατά προσέγγιση)",
+    "lon": 22.6,
+    "lat": 40.75,
+    "source": "Σημείο ετικέτας δυτικά της Θέρμης, ελεγμένο οπτικά στο OpenStreetMap· όχι συγκεκριμένο τοπωνύμιο"
+   }
+  ],
+  "claims": [
+   {
+    "fact": "Η εκστρατεία και το πέρασμα του Ελλησπόντου γίνονται το 480 π.Χ.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.40–96 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8b*.html): 8.51 (επί άρχοντος Καλλιάδη, 480/479 π.Χ.)· Ηρόδοτος, Ιστορίαι 7.1–56 (μτφρ. A. D. Godley, Loeb· LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7A*.html): 7.37 (αναχώρηση από τις Σάρδεις την άνοιξη)",
+     "Ιστορία Δ′ Δημοτικού «Στα αρχαία χρόνια» (ΙΤΥΕ Διόφαντος), κεφ. 17 «Η μάχη των Θερμοπυλών», http://ebooks.edu.gr/ebooks/v/html/8547/2174/Istoria_D-Dimotikou_html-empl/index3_17.html (η html έκδοση δεν δείχνει αριθμό σελίδας): «ξεκίνησε την άνοιξη του 480 π.Χ.»· Wikipedia, «Second Persian invasion of Greece», https://en.wikipedia.org/wiki/Second_Persian_invasion_of_Greece (παραπέμπει σε T. Holland, Persian Fire, 2005, σ. 213, 248, 276, 305–306, και Shahbazi 2012): «crossed into Europe in April 480 BC»"
+    ]
+   },
+   {
+    "fact": "Ο Ξέρξης είναι βασιλιάς των Περσών και οργανώνει νέα εκστρατεία κατά της Ελλάδας.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 7.1–56 (μτφρ. A. D. Godley, Loeb· LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7A*.html): 7.1–19",
+     "Ιστορία Δ′ Δημοτικού «Στα αρχαία χρόνια» (ΙΤΥΕ Διόφαντος), κεφ. 17 «Η μάχη των Θερμοπυλών», http://ebooks.edu.gr/ebooks/v/html/8547/2174/Istoria_D-Dimotikou_html-empl/index3_17.html (η html έκδοση δεν δείχνει αριθμό σελίδας): «Ο Ξέρξης, ο βασιλιάς των Περσών, οργάνωσε νέα εκστρατεία εναντίον της Ελλάδος»"
+    ]
+   },
+   {
+    "fact": "Ο στρατός είναι πολύ μεγάλος (χωρίς αριθμό).",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 7.1–56 (μτφρ. A. D. Godley, Loeb· LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7A*.html): 7.20–21 («by much the greatest» από όσους ήξερε)",
+     "Wikipedia, «Second Persian invasion of Greece», https://en.wikipedia.org/wiki/Second_Persian_invasion_of_Greece (παραπέμπει σε T. Holland, Persian Fire, 2005, σ. 213, 248, 276, 305–306, και Shahbazi 2012): η σύγχρονη εκτίμηση γύρω στις 200.000 (Shahbazi 2012, σ. 129), αλλά οι αριθμοί του Ηροδότου απορρίπτονται· Υπουργείο Πολιτισμού, ψηφιακή έκθεση «Ιστορίης απόδεξις» για τα 2.500 χρόνια, ενότητα «The Battle of Thermopylae», https://2500years.culture.gov.gr/en/chapters/i-machi-ton-thermopilon: «Xerxes' numerous army», σύγχρονες εκτιμήσεις 70.000–300.000"
+    ]
+   },
+   {
+    "fact": "Ο στρατός περνά τον Ελλήσποντο πάνω σε γέφυρες από πλοία δεμένα το ένα δίπλα στο άλλο, από την Άβυδο στην ακτή κοντά στη Σηστό.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 7.1–56 (μτφρ. A. D. Godley, Loeb· LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7A*.html): 7.33–36 (οι πρώτες γέφυρες χαλούν από θύελλα· οι καινούργιες από πεντηκοντόρους και τριήρεις δεμένες πλάι πλάι)",
+     "Wikipedia, «Xerxes' pontoon bridges», https://en.wikipedia.org/wiki/Xerxes%27_pontoon_bridges (παραπέμπει σε N. G. L. Hammond & L. J. Roseman, «The construction of Xerxes' bridge over the Hellespont», JHS 116, 1996, 88–107): «Most modern historians accept the building of the bridges as such», «lashing penteconters and triremes together»"
+    ]
+   },
+   {
+    "fact": "Ο στρατός διασχίζει τη Θράκη και τη Μακεδονία (Δορίσκος, Στρυμόνας, Θέρμη, Πιερία) και μπαίνει στη Θεσσαλία.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 7.57–137 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7b*.html): 7.58–59, 7.108–131· Ηρόδοτος, Ιστορίαι 7.175–239 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7d*.html): 7.196",
+     "Wikipedia, «Second Persian invasion of Greece», https://en.wikipedia.org/wiki/Second_Persian_invasion_of_Greece (παραπέμπει σε T. Holland, Persian Fire, 2005, σ. 213, 248, 276, 305–306, και Shahbazi 2012): «roughly three months to travel unopposed from the Hellespont to Therme»· J. Lendering, Livius.org, «Xerxes' Campaign Diary», https://www.livius.org/articles/concept/persian-wars/xerxes-campaign-diary/: Therma, Macedonia, Pieria, Tempe, Thessaly (Larisa)"
+    ]
+   },
+   {
+    "fact": "Οι Θεσσαλοί πηγαίνουν με το μέρος των Περσών (αφού οι Έλληνες αφήνουν τα Τέμπη).",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 7.138–174 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7c*.html): 7.172–174 («The Thessalians… did thereupon take the Persian part»)· 7.132 (οι Θεσσαλοί ανάμεσα σε όσους έδωσαν γη και ύδωρ)",
+     "J. Lendering, Livius.org, «Thessaly», https://www.livius.org/articles/place/thessaly/: οι Αλευάδες «offer earth and water to the Persians», γιατί οι Έλληνες δεν μπορούσαν να κρατήσουν τα Τέμπη· Wikipedia, «Second Persian invasion of Greece», https://en.wikipedia.org/wiki/Second_Persian_invasion_of_Greece (παραπέμπει σε T. Holland, Persian Fire, 2005, σ. 213, 248, 276, 305–306, και Shahbazi 2012): «all of Thessaly submitted to the Persians»"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "fact": "Ο αριθμός του στρατού του Ξέρξη (Ηρόδοτος 7.60, 7.184–186: πάνω από 1.700.000 πεζοί / 2.600.000 μαχητές).",
+    "why": "Οι σύγχρονοι ιστορικοί τον απορρίπτουν· οι σύγχρονες εκτιμήσεις διαφέρουν πολύ (70.000–300.000), άρα κανένας αριθμός."
+   },
+   {
+    "fact": "Το πέρασμα κράτησε επτά μέρες και επτά νύχτες (Ηρόδοτος 7.56).",
+    "why": "Μόνο αρχαία πηγή· δεν βρήκα σύγχρονο έργο που να το δέχεται ρητά."
+   },
+   {
+    "fact": "Ο Ξέρξης διατάζει να μαστιγώσουν τον Ελλήσποντο μετά τη θύελλα (Ηρόδοτος 7.35).",
+    "why": "Ανέκδοτο που δείχνει τον Ξέρξη γελοίο ή σκληρό· οι σύγχρονοι το διαβάζουν ως ελληνική εικόνα του «αλαζονικού» βασιλιά. Αντίκειται στον κανόνα της ουδετερότητας."
+   },
+   {
+    "fact": "Η διώρυγα του Άθω (Ηρόδοτος 7.22–24).",
+    "why": "Επιβεβαιωμένη (Ηρόδοτος· Wikipedia/Holland σ. 213), αλλά δεν χωρά στις 45 λέξεις και αφορά τον στόλο, όχι την πορεία του στρατού. Μπορεί να μπει σε λεζάντα ή στο κουίζ."
+   },
+   {
+    "fact": "Η συνέλευση των ελληνικών πόλεων στον Ισθμό το 481 π.Χ. (Ηρόδοτος 7.145, 7.172· Δ′ Δημοτικού κεφ. 17: «συνέλευση στον Ισθμό της Κορίνθου»).",
+    "why": "Επιβεβαιωμένη με δύο πηγές, αλλά δεν χωρά· ταιριάζει ήδη στο lead της ιστορίας («ενώνονται για να αμυνθούν»)."
+   }
+  ],
+  "merge_or_drop": null,
+  "issues": [
+   "Draft places ['thermopyles','athina']: το κείμενο δεν τις ονομάζει. Προτείνω places: Άβυδος/Σηστός, Δορίσκος, Θέρμη, Λάρισα και ετικέτες περιοχών Θράκη, Μακεδονία, Θεσσαλία. Το PLACES.ellispontos [26.41, 40.2] συμπίπτει με την Άβυδο (OSM 26.4113, 40.1943): σωστό.",
+   "Η γραμμή Σηστός → Δορίσκος σε ευθεία περνά πάνω από τον κόλπο του Σάρου. Ο Ηρόδοτος (7.58) λέει ότι ο στρατός περνά από τη Χερσόνησο και την Αγορά (κοντά στην Καρδία), αλλά αυτό έχει μόνο μία πηγή, γι' αυτό δεν το έβαλα. Αν η γραμμή σχεδιάζεται ευθεία, ας λυγίσει λίγο βόρεια· ομοίως Δορίσκος → Στρυμόνας περνά λίγο πάνω από τη θάλασσα κοντά στην Καβάλα, και Θέρμη → Πιερία λίγο πάνω από τον Θερμαϊκό.",
+   "Πιερία/Τέμπη: ο Ηρόδοτος (7.128, 7.131) βάζει τον στρατό να περνά από τα ορεινά της Μακεδονίας προς τον Γόννο (δίπλα στα Τέμπη), ενώ το Livius γράφει «through Tempe». Το σημείο Τέμπη είναι κοινό και στους δύο.",
+   "View [24.6, 39.4, 5.2]: πρέπει να χωρά από την Άβυδο (26.41) ως τη Λάρισα (22.42, 39.64)· έλεγξε ότι η Λάρισα δεν κόβεται."
+  ]
+ },
+ {
+  "id": "thermopylae",
+  "title": "Οι Θερμοπύλες",
+  "year": "480 π.Χ.",
+  "text": "Ο Λεωνίδας της Σπάρτης και άλλοι Έλληνες κρατούν δύο μέρες το στενό των Θερμοπυλών. Ένας ντόπιος όμως δείχνει στους Πέρσες ένα μονοπάτι στο βουνό. Οι περισσότεροι Έλληνες φεύγουν, ενώ οι Σπαρτιάτες και οι Θεσπιείς μένουν και πεθαίνουν πολεμώντας.",
+  "word": "steno",
+  "trad": "Σύμφωνα με την παράδοση, ο Ξέρξης ζητά από τους Έλληνες να παραδώσουν τα όπλα. Ο Λεωνίδας απαντά «Μολών λαβέ», δηλαδή «έλα να τα πάρεις».",
+  "moves": [
+   {
+    "who": "P",
+    "kind": "army",
+    "via": [
+     [
+      22.4862,
+      38.775
+     ],
+     [
+      22.5437,
+      38.788
+     ],
+     [
+      22.545,
+      38.7997
+     ]
+    ],
+    "places": [
+     "Ανοπαία ατραπός (δυτικό τμήμα)",
+     "Ανοπαία ατραπός (ανατολικό τμήμα)",
+     "Θερμοπύλες, πίσω από τους Έλληνες"
+    ],
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 7.175–239 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7d*.html): 7.213, 7.215–217 (ο Εφιάλτης, ένας Μαλιεύς, οδηγεί τους Πέρσες από το μονοπάτι Ανοπαία πάνω στο βουνό, πίσω από τους Έλληνες)",
+     "Υπουργείο Πολιτισμού, ψηφιακή έκθεση «Ιστορίης απόδεξις» για τα 2.500 χρόνια, ενότητα «The Battle of Thermopylae», https://2500years.culture.gov.gr/en/chapters/i-machi-ton-thermopilon: «the Anopaia path, the secret trail»· Ιστορία Δ′ Δημοτικού «Στα αρχαία χρόνια» (ΙΤΥΕ Διόφαντος), κεφ. 17 «Η μάχη των Θερμοπυλών», http://ebooks.edu.gr/ebooks/v/html/8547/2174/Istoria_D-Dimotikou_html-empl/index3_17.html (η html έκδοση δεν δείχνει αριθμό σελίδας): μονοπάτι γύρω από το βουνό, πίσω από τους Έλληνες"
+    ]
+   }
+  ],
+  "places": [
+   {
+    "name": "Θερμοπύλες (το στενό, απέναντι από τον Κολωνό)",
+    "lon": 22.5366,
+    "lat": 38.7968,
+    "source": "OpenStreetMap Nominatim: Μνημείο Λεωνίδα, Λουτρά Θερμοπυλών· ο λόφος Κολωνός είναι απέναντι (node 10870855105)· συμφωνεί με το PLACES.thermopyles [22.537, 38.797]"
+   },
+   {
+    "name": "Ανοπαία ατραπός (δυτικό τμήμα)",
+    "lon": 22.4862,
+    "lat": 38.775,
+    "source": "OpenStreetMap Nominatim: Ανοπαία Ατραπός, Κοινότητα Δαμάστας (way 261061011)"
+   },
+   {
+    "name": "Ανοπαία ατραπός (ανατολικό τμήμα)",
+    "lon": 22.5437,
+    "lat": 38.788,
+    "source": "OpenStreetMap Nominatim: Ανοπαία Ατραπός, Κοινότητα Θερμοπυλών (way 1052194605)"
+   },
+   {
+    "name": "Θερμοπύλες (χωριό, κατάληξη του βέλους)",
+    "lon": 22.545,
+    "lat": 38.7997,
+    "source": "OpenStreetMap Nominatim: Θερμοπύλες, village (node 357575696)"
+   }
+  ],
+  "claims": [
+   {
+    "fact": "Η μάχη γίνεται το 480 π.Χ.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.40–96 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8b*.html): 8.51 (άρχων Καλλιάδης, 480/479 π.Χ.)",
+     "Ιστορία Δ′ Δημοτικού «Στα αρχαία χρόνια» (ΙΤΥΕ Διόφαντος), κεφ. 17 «Η μάχη των Θερμοπυλών», http://ebooks.edu.gr/ebooks/v/html/8547/2174/Istoria_D-Dimotikou_html-empl/index3_17.html (η html έκδοση δεν δείχνει αριθμό σελίδας): «στις Θερμοπύλες το 480 π.Χ.»· Υπουργείο Πολιτισμού, ψηφιακή έκθεση «Ιστορίης απόδεξις» για τα 2.500 χρόνια, ενότητα «The Battle of Thermopylae», https://2500years.culture.gov.gr/en/chapters/i-machi-ton-thermopilon: «summer of 480 BC»"
+    ]
+   },
+   {
+    "fact": "Ο Λεωνίδας, βασιλιάς της Σπάρτης, είναι αρχηγός των Ελλήνων στις Θερμοπύλες.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 7.175–239 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7d*.html): 7.204–205",
+     "Ιστορία Δ′ Δημοτικού «Στα αρχαία χρόνια» (ΙΤΥΕ Διόφαντος), κεφ. 17 «Η μάχη των Θερμοπυλών», http://ebooks.edu.gr/ebooks/v/html/8547/2174/Istoria_D-Dimotikou_html-empl/index3_17.html (η html έκδοση δεν δείχνει αριθμό σελίδας): «με αρχηγό το βασιλιά της Σπάρτης Λεωνίδα»· Υπουργείο Πολιτισμού, ψηφιακή έκθεση «Ιστορίης απόδεξις» για τα 2.500 χρόνια, ενότητα «The Battle of Thermopylae», https://2500years.culture.gov.gr/en/chapters/i-machi-ton-thermopilon: «Leonidas, king of Sparta»"
+    ]
+   },
+   {
+    "fact": "Οι Έλληνες κρατούν το στενό πέρασμα δύο μέρες.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 7.175–239 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7d*.html): 7.210–212 (επιθέσεις την πρώτη και τη δεύτερη μέρα)",
+     "Υπουργείο Πολιτισμού, ψηφιακή έκθεση «Ιστορίης απόδεξις» για τα 2.500 χρόνια, ενότητα «The Battle of Thermopylae», https://2500years.culture.gov.gr/en/chapters/i-machi-ton-thermopilon: «held the pass for two days»· J. Lendering, Livius.org, «Thermopylae (480 BCE)», https://www.livius.org/articles/battle/thermopylae-480-bce/"
+    ]
+   },
+   {
+    "fact": "Το πέρασμα είναι στενό, ανάμεσα σε βουνό και θάλασσα (τότε η θάλασσα έφτανε σχεδόν ως το βουνό).",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 7.175–239 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7d*.html): 7.175–176 («narrower than the pass into Thessaly»)",
+     "J. Lendering, Livius.org, «Thermopylae (480 BCE)», https://www.livius.org/articles/battle/thermopylae-480-bce/: η θάλασσα έφτανε πιο κοντά στον δρόμο στην αρχαιότητα· Ιστορία Δ′ Δημοτικού «Στα αρχαία χρόνια» (ΙΤΥΕ Διόφαντος), κεφ. 17 «Η μάχη των Θερμοπυλών», http://ebooks.edu.gr/ebooks/v/html/8547/2174/Istoria_D-Dimotikou_html-empl/index3_17.html (η html έκδοση δεν δείχνει αριθμό σελίδας): λεζάντα «η θάλασσα έφτανε σχεδόν ως τους πρόποδες του βουνού»"
+    ]
+   },
+   {
+    "fact": "Ένας ντόπιος δείχνει στους Πέρσες ένα μονοπάτι στο βουνό (Ανοπαία), που βγαίνει πίσω από τους Έλληνες.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 7.175–239 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7d*.html): 7.213–218 (ο Εφιάλτης από τη Μαλίδα)",
+     "Ιστορία Δ′ Δημοτικού «Στα αρχαία χρόνια» (ΙΤΥΕ Διόφαντος), κεφ. 17 «Η μάχη των Θερμοπυλών», http://ebooks.edu.gr/ebooks/v/html/8547/2174/Istoria_D-Dimotikou_html-empl/index3_17.html (η html έκδοση δεν δείχνει αριθμό σελίδας): «Ντόπιος, καθώς ήταν, ήξερε την περιοχή καλά»· Υπουργείο Πολιτισμού, ψηφιακή έκθεση «Ιστορίης απόδεξις» για τα 2.500 χρόνια, ενότητα «The Battle of Thermopylae», https://2500years.culture.gov.gr/en/chapters/i-machi-ton-thermopilon: «Ephialtes revealed the Anopaia path»"
+    ]
+   },
+   {
+    "fact": "Οι περισσότεροι Έλληνες φεύγουν πριν από το τέλος.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 7.175–239 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7d*.html): 7.219–222 (άλλοι φεύγουν μόνοι τους, άλλους τους στέλνει ο Λεωνίδας)",
+     "Ιστορία Δ′ Δημοτικού «Στα αρχαία χρόνια» (ΙΤΥΕ Διόφαντος), κεφ. 17 «Η μάχη των Θερμοπυλών», http://ebooks.edu.gr/ebooks/v/html/8547/2174/Istoria_D-Dimotikou_html-empl/index3_17.html (η html έκδοση δεν δείχνει αριθμό σελίδας): ο Λεωνίδας λέει σε όποιον θέλει να φύγει· Υπουργείο Πολιτισμού, ψηφιακή έκθεση «Ιστορίης απόδεξις» για τα 2.500 χρόνια, ενότητα «The Battle of Thermopylae», https://2500years.culture.gov.gr/en/chapters/i-machi-ton-thermopilon: «sent away most of his army»"
+    ]
+   },
+   {
+    "fact": "Μένουν οι Σπαρτιάτες και οι Θεσπιείς (και οι Θηβαίοι) και πεθαίνουν πολεμώντας οι Σπαρτιάτες και οι Θεσπιείς.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 7.175–239 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7d*.html): 7.222 (οι Θεσπιείς μένουν «very willingly»), 7.223–225 (ο Λεωνίδας σκοτώνεται· οι υπόλοιποι στον λόφο), 7.233 (οι Θηβαίοι παραδίδονται)",
+     "Ιστορία Δ′ Δημοτικού «Στα αρχαία χρόνια» (ΙΤΥΕ Διόφαντος), κεφ. 17 «Η μάχη των Θερμοπυλών», http://ebooks.edu.gr/ebooks/v/html/8547/2174/Istoria_D-Dimotikou_html-empl/index3_17.html (η html έκδοση δεν δείχνει αριθμό σελίδας): «700 Θεσπιείς και 300 Σπαρτιάτες έχασαν τη ζωή τους»· Υπουργείο Πολιτισμού, ψηφιακή έκθεση «Ιστορίης απόδεξις» για τα 2.500 χρόνια, ενότητα «The Battle of Thermopylae», https://2500years.culture.gov.gr/en/chapters/i-machi-ton-thermopilon: «with 300 Spartans, 700 Thespians and 400 Thebans»"
+    ]
+   },
+   {
+    "fact": "trad: Ο Λεωνίδας απαντά «Μολών λαβέ» όταν ο Ξέρξης ζητά τα όπλα.",
+    "sources": [
+     "Πλούταρχος, Ηθικά 225C (Αποφθέγματα Λακωνικά, Λεωνίδας 11) (γραμμένο περίπου 600 χρόνια μετά· ο Ηρόδοτος δεν το αναφέρει)",
+     "Υπουργείο Πολιτισμού, ψηφιακή έκθεση «Ιστορίης απόδεξις» για τα 2.500 χρόνια, ενότητα «The Battle of Thermopylae», https://2500years.culture.gov.gr/en/chapters/i-machi-ton-thermopilon: αποδίδεται στα Ηθικά του Πλουτάρχου, «Come and Take them!»· Ιστορία Δ′ Δημοτικού «Στα αρχαία χρόνια» (ΙΤΥΕ Διόφαντος), κεφ. 17 «Η μάχη των Θερμοπυλών», http://ebooks.edu.gr/ebooks/v/html/8547/2174/Istoria_D-Dimotikou_html-empl/index3_17.html (η html έκδοση δεν δείχνει αριθμό σελίδας): το παραθέτει ως απάντηση του Λεωνίδα"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "fact": "«Μόνο 300» Σπαρτιάτες απέναντι στους Πέρσες.",
+    "why": "Παράδοση: έμειναν και οι Θεσπιείς και οι Θηβαίοι, και πριν υπήρχαν περίπου 7.000 Έλληνες και οι είλωτες. Γι' αυτό το κείμενο λέει «οι Σπαρτιάτες και οι Θεσπιείς» χωρίς αριθμούς."
+   },
+   {
+    "fact": "Αριθμοί: 300 Σπαρτιάτες, 700 Θεσπιείς, 400 Θηβαίοι, περίπου 7.000 Έλληνες, 20.000 Πέρσες στο μονοπάτι (Διόδωρος).",
+    "why": "Οι αριθμοί Ελλήνων έχουν δύο πηγές, αλλά ο κανόνας για παιδιά: κανένας αριθμός στρατού· οι αριθμοί Περσών είναι αμφίβολοι."
+   },
+   {
+    "fact": "Ο Εφιάλτης ως προδότης για αμοιβή.",
+    "why": "Το Livius (Lendering) γράφει ότι η ιστορία του Εφιάλτη είναι «hardly credible», γιατί οι Πέρσες ανιχνευτές μπορούσαν να βρουν μόνοι τους το μονοπάτι. Κράτησα μόνο ότι ένας ντόπιος δείχνει το μονοπάτι (Ηρόδοτος, σχολικό βιβλίο, Υπουργείο Πολιτισμού), χωρίς όνομα και χωρίς «προδοσία»."
+   },
+   {
+    "fact": "«Τόσο το καλύτερο, θα πολεμάμε στη σκιά» (Διηνέκης, Ηρόδοτος 7.226· ο Πλούταρχος το δίνει στον Λεωνίδα).",
+    "why": "Ρητό με αμφίβολη απόδοση· οι δύο αρχαίες πηγές διαφωνούν για το ποιος το είπε."
+   },
+   {
+    "fact": "Το επίγραμμα «Ὦ ξεῖν᾽, ἀγγέλλειν…» του Σιμωνίδη.",
+    "why": "Ο Ηρόδοτος (7.228) λέει ότι ο Σιμωνίδης έγραψε το επίγραμμα του μάντη Μεγιστία, όχι ρητά το επίγραμμα των Σπαρτιατών· το σχολικό βιβλίο το αποδίδει στον Σιμωνίδη. Αν χρησιμοποιηθεί, ως παράδοση."
+   },
+   {
+    "fact": "Γιατί έμεινε ο Λεωνίδας (χρησμός ότι πρέπει να πεθάνει ένας βασιλιάς, Ηρόδοτος 7.220).",
+    "why": "Ο Lendering (Livius) το λέει «an unsolved riddle» και τον χρησμό πιθανή προπαγάνδα."
+   },
+   {
+    "fact": "Οι Θηβαίοι στο τέλος (Ηρόδοτος 7.222, 7.233: έμειναν παρά τη θέλησή τους και παραδόθηκαν).",
+    "why": "Ο Lendering αμφισβητεί την εκδοχή του Ηροδότου. Δεν χωρά και θα ήθελε εξήγηση για παιδιά· βλ. issues."
+   }
+  ],
+  "merge_or_drop": null,
+  "issues": [
+   "Ο τόπος PLACES.thermopyles [22.537, 38.797] είναι σωστός (μνημείο Λεωνίδα, απέναντι από τον λόφο Κολωνό, OSM 22.5366, 38.7968).",
+   "Θηβαίοι: η Θήβα στη συνέχεια πηγαίνει με τους Πέρσες, όμως 400 Θηβαίοι πολεμούν στις Θερμοπύλες (Ηρόδοτος 7.202, Υπουργείο Πολιτισμού). Το κείμενο δεν τους αναφέρει για να μην μπερδευτούν τα παιδιά· αν το βιβλίο θέλει τη Θήβα ως πόλη που πήγε με τους Πέρσες, να γίνει στην κάρτα των Πλαταιών.",
+   "Αν η κάρτα artemisium συγχωνευθεί εδώ, βλ. την πρόταση κειμένου στο merge_or_drop της artemisium."
+  ]
+ },
+ {
+  "id": "artemisium",
+  "title": "Η ναυμαχία στο Αρτεμίσιο",
+  "year": "480 π.Χ.",
+  "text": "Τις ίδιες μέρες, ο ελληνικός στόλος φυλά τη θάλασσα στο Αρτεμίσιο της Εύβοιας. Θύελλες βυθίζουν πολλά περσικά πλοία, και οι στόλοι πολεμούν τρεις μέρες. Όταν μαθαίνουν για τις Θερμοπύλες, οι Έλληνες φεύγουν νότια, προς τη Σαλαμίνα.",
+  "word": "triiris",
+  "trad": null,
+  "moves": [
+   {
+    "who": "G",
+    "kind": "retreat",
+    "via": [
+     [
+      23.22,
+      39.03
+     ],
+     [
+      23.0,
+      38.85,
+      "dir"
+     ]
+    ],
+    "places": [
+     "Αρτεμίσιο",
+     "νότια, προς τη Σαλαμίνα (*direction*)"
+    ],
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.1–39 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8a*.html): 8.21–22 (μαθαίνουν για τις Θερμοπύλες από τον Αβρώνιχο και φεύγουν)· Ηρόδοτος, Ιστορίαι 8.40–96 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8b*.html): 8.40 (ο στόλος πηγαίνει στη Σαλαμίνα)· Πλούταρχος, Θεμιστοκλής 9–10 (μτφρ. B. Perrin, Loeb· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Themistocles*.html): 9 («further down into Hellas»)",
+     "Ιστορία Δ′ Δημοτικού «Στα αρχαία χρόνια» (ΙΤΥΕ Διόφαντος), κεφ. 17 «Η μάχη των Θερμοπυλών», http://ebooks.edu.gr/ebooks/v/html/8547/2174/Istoria_D-Dimotikou_html-empl/index3_17.html (η html έκδοση δεν δείχνει αριθμό σελίδας): «ο στόλος κατευθύνθηκε προς τη Σαλαμίνα»· J. Lendering, Livius.org, «Salamis (480 BCE)», https://www.livius.org/articles/battle/salamis-480-bce/: «the Greek navy, which had managed to get away from Artemisium, stayed on the isle of Salamis»"
+    ]
+   }
+  ],
+  "places": [
+   {
+    "name": "Αρτεμίσιο",
+    "lon": 23.2264,
+    "lat": 39.0116,
+    "source": "OpenStreetMap Nominatim: Αρτεμίσιο, Δήμος Ιστιαίας-Αιδηψού (node 364236063)· η ναυμαχία έγινε στη θάλασσα βόρεια από εδώ· το ακρωτήριο Αρτεμίσιο είναι στο 23.3178, 39.0383 (OSM node 13528962973)"
+   },
+   {
+    "name": "Εύβοια",
+    "lon": 23.9111,
+    "lat": 38.4942,
+    "source": "OpenStreetMap Nominatim: Εύβοια, island (relation 3301815)"
+   },
+   {
+    "name": "Θερμοπύλες",
+    "lon": 22.5366,
+    "lat": 38.7968,
+    "source": "OpenStreetMap Nominatim: Μνημείο Λεωνίδα, Θερμοπύλες (node 10870855105)"
+   },
+   {
+    "name": "Σαλαμίνα",
+    "lon": 23.5084,
+    "lat": 37.9384,
+    "source": "OpenStreetMap Nominatim: Σαλαμίνα, island (relation 957707)"
+   }
+  ],
+  "claims": [
+   {
+    "fact": "Η ναυμαχία γίνεται το 480 π.Χ., τις ίδιες μέρες με τις Θερμοπύλες.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.1–39 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8a*.html): 8.15 (οι ναυμαχίες και οι μάχες στις Θερμοπύλες γίνονται τις ίδιες μέρες)",
+     "J. Lendering, Livius.org, «Artemisium (480 BCE)», https://www.livius.org/articles/battle/artemisium/: «at the same time», καλοκαίρι 480· Υπουργείο Πολιτισμού, ψηφιακή έκθεση «Ιστορίης απόδεξις» για τα 2.500 χρόνια, ενότητα «The Battle of Thermopylae», https://2500years.culture.gov.gr/en/chapters/i-machi-ton-thermopilon: «at about the same time»"
+    ]
+   },
+   {
+    "fact": "Ο ελληνικός στόλος φυλά τη θάλασσα στο Αρτεμίσιο της Εύβοιας, για να μην περάσουν οι Πέρσες νοτιότερα.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 7.175–239 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7d*.html): 7.175–177· Ηρόδοτος, Ιστορίαι 8.1–39 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8a*.html): 8.1–2",
+     "Ιστορία Δ′ Δημοτικού «Στα αρχαία χρόνια» (ΙΤΥΕ Διόφαντος), κεφ. 17 «Η μάχη των Θερμοπυλών», http://ebooks.edu.gr/ebooks/v/html/8547/2174/Istoria_D-Dimotikou_html-empl/index3_17.html (η html έκδοση δεν δείχνει αριθμό σελίδας): «Ο ελληνικός στόλος φύλαγε το Αρτεμίσιο, στην Εύβοια, για να μην περάσουν οι Πέρσες νοτιότερα»"
+    ]
+   },
+   {
+    "fact": "Θύελλες βυθίζουν πολλά περσικά πλοία (στη Μαγνησία και στα «Κοίλα» της Εύβοιας).",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 7.175–239 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7d*.html): 7.188–192· Ηρόδοτος, Ιστορίαι 8.1–39 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8a*.html): 8.12–14",
+     "J. Lendering, Livius.org, «Artemisium (480 BCE)», https://www.livius.org/articles/battle/artemisium/: «many Persian ships had sunk in a violent storm», «Hollows of Euboea»· Wikipedia, «Second Persian invasion of Greece», https://en.wikipedia.org/wiki/Second_Persian_invasion_of_Greece (παραπέμπει σε T. Holland, Persian Fire, 2005, σ. 213, 248, 276, 305–306, και Shahbazi 2012) (Holland σ. 276)"
+    ]
+   },
+   {
+    "fact": "Οι δύο στόλοι πολεμούν τρεις μέρες.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.1–39 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8a*.html): 8.9–11, 8.14, 8.15–18",
+     "J. Lendering, Livius.org, «Artemisium (480 BCE)», https://www.livius.org/articles/battle/artemisium/: «Three days»· J. Lendering, Livius.org, «Xerxes' Campaign Diary», https://www.livius.org/articles/concept/persian-wars/xerxes-campaign-diary/: πρώτη και δεύτερη μέρα μάχης, αποχώρηση"
+    ]
+   },
+   {
+    "fact": "Όταν μαθαίνουν ότι οι Πέρσες πέρασαν τις Θερμοπύλες, οι Έλληνες φεύγουν νότια, προς τη Σαλαμίνα.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.1–39 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8a*.html): 8.21–22· Ηρόδοτος, Ιστορίαι 8.40–96 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8b*.html): 8.40· Πλούταρχος, Θεμιστοκλής 9–10 (μτφρ. B. Perrin, Loeb· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Themistocles*.html): 9",
+     "Ιστορία Δ′ Δημοτικού «Στα αρχαία χρόνια» (ΙΤΥΕ Διόφαντος), κεφ. 17 «Η μάχη των Θερμοπυλών», http://ebooks.edu.gr/ebooks/v/html/8547/2174/Istoria_D-Dimotikou_html-empl/index3_17.html (η html έκδοση δεν δείχνει αριθμό σελίδας): «ο στόλος κατευθύνθηκε προς τη Σαλαμίνα»· J. Lendering, Livius.org, «Salamis (480 BCE)», https://www.livius.org/articles/battle/salamis-480-bce/"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "fact": "Ποιος νίκησε στο Αρτεμίσιο.",
+    "why": "Οι πηγές διαφωνούν: ο Ηρόδοτος το δείχνει ισόπαλο/ελληνική επιτυχία, το Livius γράφει ότι οι Πέρσες νίκησαν την τρίτη μέρα, το Υπουργείο «ambivalent outcome». Το κείμενο δεν λέει νικητή."
+   },
+   {
+    "fact": "Αριθμοί πλοίων (271 ελληνικές τριήρεις, 400 περσικά πλοία χαμένα στη θύελλα, 200 πλοία στα Κοίλα).",
+    "why": "Αρχαίοι αριθμοί που οι σύγχρονοι αμφισβητούν."
+   },
+   {
+    "fact": "Ο Θεμιστοκλής έχει την πραγματική διοίκηση (επίσημα ο Ευρυβιάδης).",
+    "why": "Επιβεβαιωμένο (Ηρόδοτος 8.2–5, Livius), αλλά δεν χωρά."
+   }
+  ],
+  "merge_or_drop": "Προτείνω συγχώνευση στο thermopylae. Το σχολικό βιβλίο της Δ′ (κεφ. 17) βάζει το Αρτεμίσιο σε μία παράγραφο μέσα στο κεφάλαιο των Θερμοπυλών· η ναυμαχία δεν έχει καθαρό νικητή και για 9χρονα μοιάζει με «μάχη χωρίς τέλος». Ο ρόλος της στην ιστορία (ο στόλος φεύγει νότια προς τη Σαλαμίνα) χωρά σε ένα βέλος στον χάρτη των Θερμοπυλών (το draft έχει ήδη places: ['artemisio']). Κείμενο συγχωνευμένης κάρτας (35 λέξεις, 3 προτάσεις ≤13 λέξεις): «Ο Λεωνίδας κρατά το στενό των Θερμοπυλών, και ο στόλος φυλά το Αρτεμίσιο. Ένας ντόπιος δείχνει στους Πέρσες ένα μονοπάτι στο βουνό. Οι Σπαρτιάτες και οι Θεσπιείς μένουν και πεθαίνουν, ενώ ο στόλος φεύγει νότια.» Αν η κάρτα μείνει χωριστή, το κείμενο εδώ είναι έτοιμο.",
+  "issues": [
+   "PLACES.artemisio [23.22, 39.0] είναι στο χωριό Αρτεμίσιο (OSM 23.2264, 39.0116), στη στεριά. Η μάχη έγινε στο στενό βόρεια· ένα σημείο λίγο στη θάλασσα, π.χ. [23.25, 39.05], δείχνει καλύτερα τη ναυμαχία.",
+   "Το βέλος της αποχώρησης είναι μόνο κατεύθυνση (*direction*): οι πηγές λένε «νότια, προς τη Σαλαμίνα» αλλά όχι τη διαδρομή (πιθανότατα από τον Ευβοϊκό και τον Εύριπο). Μην τραβήξεις ευθεία Αρτεμίσιο–Σαλαμίνα: περνά πάνω από στεριά.",
+   "Το «word: triiris» ταιριάζει, αλλά η λέξη τριήρης δεν υπάρχει στο κείμενο· αν η κάρτα των τριήρεων (fleet) την έχει ήδη, ίσως καμία λέξη εδώ."
+  ]
+ },
+ {
+  "id": "athens",
+  "title": "Οι Πέρσες στην Αθήνα",
+  "year": "480 π.Χ.",
+  "text": "Οι Αθηναίοι στέλνουν τις οικογένειές τους στην Τροιζήνα, στην Αίγινα και στη Σαλαμίνα. Οι άντρες μπαίνουν στα πλοία του στόλου. Οι Πέρσες μπαίνουν στη σχεδόν άδεια Αθήνα και καίνε την Ακρόπολη.",
+  "word": {
+   "new": [
+    "ακρόπολη",
+    "ο ψηλός, οχυρωμένος λόφος μιας πόλης, με τους ναούς της"
+   ]
+  },
+  "trad": null,
+  "moves": [
+   {
+    "who": "G",
+    "kind": "retreat",
+    "via": [
+     [
+      23.726,
+      37.972
+     ],
+     [
+      23.5084,
+      37.9384
+     ]
+    ],
+    "places": [
+     "Αθήνα",
+     "Σαλαμίνα"
+    ],
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.40–96 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8b*.html): 8.41",
+     "Wikipedia, «Second Persian invasion of Greece», https://en.wikipedia.org/wiki/Second_Persian_invasion_of_Greece (παραπέμπει σε T. Holland, Persian Fire, 2005, σ. 213, 248, 276, 305–306, και Shahbazi 2012): «evacuated, with the aid of the Allied fleet, to Salamis»· Wikipedia, «Achaemenid destruction of Athens», https://en.wikipedia.org/wiki/Achaemenid_destruction_of_Athens (παραπέμπει σε Holland, Persian Fire, σ. 305–306· Barringer & Hurwit 2010, σ. 295· Lynch 2011)"
+    ]
+   },
+   {
+    "who": "G",
+    "kind": "retreat",
+    "via": [
+     [
+      23.726,
+      37.972
+     ],
+     [
+      23.4306,
+      37.7467
+     ]
+    ],
+    "places": [
+     "Αθήνα",
+     "Αίγινα"
+    ],
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.40–96 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8b*.html): 8.41",
+     "Υπουργείο Πολιτισμού (με το Μουσείο Ακρόπολης και την Εφορεία Αρχαιοτήτων Πόλης Αθηνών), «Ιστορίης απόδεξις», ενότητα «The Destruction and Rebirth of the City», https://2500years.culture.gov.gr/en/chapters/katastrofi-kai-anagennisi-tis-polis: «taken refuge to Troizen and the islands of the Saronic Gulf» (η Αίγινα δεν ονομάζεται ρητά)"
+    ]
+   },
+   {
+    "who": "G",
+    "kind": "retreat",
+    "via": [
+     [
+      23.726,
+      37.972
+     ],
+     [
+      23.3626,
+      37.4972
+     ]
+    ],
+    "places": [
+     "Αθήνα",
+     "Τροιζήνα"
+    ],
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.40–96 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8b*.html): 8.41 (οι περισσότεροι στην Τροιζήνα)· Πλούταρχος, Θεμιστοκλής 9–10 (μτφρ. B. Perrin, Loeb· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Themistocles*.html): 10",
+     "Ιστορία Δ′ Δημοτικού «Στα αρχαία χρόνια», κεφ. 18 «Η ναυμαχία της Σαλαμίνας», http://ebooks.edu.gr/ebooks/v/html/8547/2174/Istoria_D-Dimotikou_html-empl/index3_18.html (χωρίς αριθμό σελίδας στην html): «στην Τροιζήνα»· Υπουργείο Πολιτισμού (με το Μουσείο Ακρόπολης και την Εφορεία Αρχαιοτήτων Πόλης Αθηνών), «Ιστορίης απόδεξις», ενότητα «The Destruction and Rebirth of the City», https://2500years.culture.gov.gr/en/chapters/katastrofi-kai-anagennisi-tis-polis"
+    ]
+   },
+   {
+    "who": "P",
+    "kind": "army",
+    "via": [
+     [
+      23.35,
+      38.3,
+      "dir"
+     ],
+     [
+      23.726,
+      37.972
+     ]
+    ],
+    "places": [
+     "από τη Βοιωτία, βορειοδυτικά (*direction*)",
+     "Αθήνα"
+    ],
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.40–96 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8b*.html): 8.50 (από τη Βοιωτία, όπου καίνε τις Θεσπιές και τις Πλαταιές, στην Αττική)",
+     "J. Lendering, Livius.org, «Xerxes' Campaign Diary», https://www.livius.org/articles/concept/persian-wars/xerxes-campaign-diary/: «Moves through Phocis and Boeotia», «Reaches Athens»"
+    ]
+   }
+  ],
+  "places": [
+   {
+    "name": "Αθήνα (Ακρόπολη)",
+    "lon": 23.7263,
+    "lat": 37.9717,
+    "source": "OpenStreetMap Nominatim: Ακρόπολη, Αθήνα (relation 4423249)· συμφωνεί με PLACES.athina [23.726, 37.972]"
+   },
+   {
+    "name": "Σαλαμίνα",
+    "lon": 23.5084,
+    "lat": 37.9384,
+    "source": "OpenStreetMap Nominatim: Σαλαμίνα, island (relation 957707)"
+   },
+   {
+    "name": "Αίγινα",
+    "lon": 23.4306,
+    "lat": 37.7467,
+    "source": "OpenStreetMap Nominatim: Αίγινα, town (node 229848335)"
+   },
+   {
+    "name": "Τροιζήνα",
+    "lon": 23.3626,
+    "lat": 37.4972,
+    "source": "OpenStreetMap Nominatim: Τροιζήνα, village (η αρχαία Τροιζήνα είναι δίπλα) (node 1232655001)"
+   }
+  ],
+  "claims": [
+   {
+    "fact": "Τα γεγονότα γίνονται το 480 π.Χ.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.40–96 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8b*.html): 8.51 (άρχων Καλλιάδης, 480/479 π.Χ.)",
+     "Wikipedia, «Achaemenid destruction of Athens», https://en.wikipedia.org/wiki/Achaemenid_destruction_of_Athens (παραπέμπει σε Holland, Persian Fire, σ. 305–306· Barringer & Hurwit 2010, σ. 295· Lynch 2011): η Αθήνα πέφτει τον Σεπτέμβριο του 480 π.Χ. (Lynch 2011)· J. Lendering, Livius.org, «Salamis (480 BCE)», https://www.livius.org/articles/battle/salamis-480-bce/: «captured in the last days of September 480»"
+    ]
+   },
+   {
+    "fact": "Οι Αθηναίοι στέλνουν τις οικογένειές τους στην Τροιζήνα.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.40–96 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8b*.html): 8.41· Πλούταρχος, Θεμιστοκλής 9–10 (μτφρ. B. Perrin, Loeb· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Themistocles*.html): 10.3",
+     "Ιστορία Δ′ Δημοτικού «Στα αρχαία χρόνια», κεφ. 18 «Η ναυμαχία της Σαλαμίνας», http://ebooks.edu.gr/ebooks/v/html/8547/2174/Istoria_D-Dimotikou_html-empl/index3_18.html (χωρίς αριθμό σελίδας στην html): «μετέφεραν τους γονείς τους, τις γυναίκες και τα παιδιά τους στην Τροιζήνα»· Υπουργείο Πολιτισμού (με το Μουσείο Ακρόπολης και την Εφορεία Αρχαιοτήτων Πόλης Αθηνών), «Ιστορίης απόδεξις», ενότητα «The Destruction and Rebirth of the City», https://2500years.culture.gov.gr/en/chapters/katastrofi-kai-anagennisi-tis-polis: «taken refuge to Troizen»"
+    ]
+   },
+   {
+    "fact": "Άλλοι πηγαίνουν στην Αίγινα και στη Σαλαμίνα.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.40–96 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8b*.html): 8.41 (άλλοι στην Αίγινα, άλλοι στη Σαλαμίνα)",
+     "Υπουργείο Πολιτισμού (με το Μουσείο Ακρόπολης και την Εφορεία Αρχαιοτήτων Πόλης Αθηνών), «Ιστορίης απόδεξις», ενότητα «The Destruction and Rebirth of the City», https://2500years.culture.gov.gr/en/chapters/katastrofi-kai-anagennisi-tis-polis: «the islands of the Saronic Gulf»· Wikipedia, «Second Persian invasion of Greece», https://en.wikipedia.org/wiki/Second_Persian_invasion_of_Greece (παραπέμπει σε T. Holland, Persian Fire, 2005, σ. 213, 248, 276, 305–306, και Shahbazi 2012): εκκένωση στη Σαλαμίνα· Ιστορία Δ′ Δημοτικού «Στα αρχαία χρόνια», κεφ. 18 «Η ναυμαχία της Σαλαμίνας», http://ebooks.edu.gr/ebooks/v/html/8547/2174/Istoria_D-Dimotikou_html-empl/index3_18.html (χωρίς αριθμό σελίδας στην html): «στα γύρω νησιά»"
+    ]
+   },
+   {
+    "fact": "Οι άντρες μπαίνουν στα πλοία του στόλου.",
+    "sources": [
+     "Πλούταρχος, Θεμιστοκλής 9–10 (μτφρ. B. Perrin, Loeb· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Themistocles*.html): 10.2 (οι άντρες σε ηλικία να πολεμούν μπαίνουν στις τριήρεις)· Ηρόδοτος, Ιστορίαι 8.40–96 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8b*.html): 8.41–42",
+     "Ιστορία Δ′ Δημοτικού «Στα αρχαία χρόνια», κεφ. 18 «Η ναυμαχία της Σαλαμίνας», http://ebooks.edu.gr/ebooks/v/html/8547/2174/Istoria_D-Dimotikou_html-empl/index3_18.html (χωρίς αριθμό σελίδας στην html): οι άντρες μπήκαν στα πλοία"
+    ]
+   },
+   {
+    "fact": "Οι Πέρσες μπαίνουν στην Αθήνα, που είναι σχεδόν άδεια (λίγοι μένουν στην Ακρόπολη).",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.40–96 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8b*.html): 8.50–51",
+     "Ιστορία Δ′ Δημοτικού «Στα αρχαία χρόνια», κεφ. 18 «Η ναυμαχία της Σαλαμίνας», http://ebooks.edu.gr/ebooks/v/html/8547/2174/Istoria_D-Dimotikou_html-empl/index3_18.html (χωρίς αριθμό σελίδας στην html): «την οποία όμως είχαν εγκαταλείψει οι κάτοικοί της»· Υπουργείο Πολιτισμού (με το Μουσείο Ακρόπολης και την Εφορεία Αρχαιοτήτων Πόλης Αθηνών), «Ιστορίης απόδεξις», ενότητα «The Destruction and Rebirth of the City», https://2500years.culture.gov.gr/en/chapters/katastrofi-kai-anagennisi-tis-polis: «the Athenians had abandoned it»· Wikipedia, «Achaemenid destruction of Athens», https://en.wikipedia.org/wiki/Achaemenid_destruction_of_Athens (παραπέμπει σε Holland, Persian Fire, σ. 305–306· Barringer & Hurwit 2010, σ. 295· Lynch 2011) (Holland σ. 305–306)"
+    ]
+   },
+   {
+    "fact": "Οι Πέρσες καίνε την Ακρόπολη.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.40–96 (Godley· https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/8b*.html): 8.53 (καίνε όλη την Ακρόπολη)",
+     "Wikipedia, «Achaemenid destruction of Athens», https://en.wikipedia.org/wiki/Achaemenid_destruction_of_Athens (παραπέμπει σε Holland, Persian Fire, σ. 305–306· Barringer & Hurwit 2010, σ. 295· Lynch 2011): «The Acropolis was razed» (Barringer & Hurwit 2010, σ. 295)· Υπουργείο Πολιτισμού (με το Μουσείο Ακρόπολης και την Εφορεία Αρχαιοτήτων Πόλης Αθηνών), «Ιστορίης απόδεξις», ενότητα «The Destruction and Rebirth of the City», https://2500years.culture.gov.gr/en/chapters/katastrofi-kai-anagennisi-tis-polis: «marks of fire and violent blows which are visible to this day»"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "fact": "Ο χρησμός για το «ξύλινο τείχος» και η ερμηνεία του Θεμιστοκλή.",
+    "why": "Επιβεβαιωμένο ως αφήγηση (Ηρόδοτος 7.141–143, Δ′ κεφ. 18), αλλά ανήκει μάλλον στην κάρτα της Σαλαμίνας ή του στόλου."
+   },
+   {
+    "fact": "Το ψήφισμα του Θεμιστοκλή (επιγραφή της Τροιζήνας) για την εκκένωση.",
+    "why": "Ο Lendering (Livius) γράφει ότι στη σημερινή μορφή του δεν μπορεί να είναι αυθεντικό (μετά το 300 π.Χ.)."
+   },
+   {
+    "fact": "Η ιερή ελιά που βγάζει νέο βλαστό την επόμενη μέρα (Ηρόδοτος 8.55).",
+    "why": "Θρύλος· μόνο αρχαία πηγή. Μπορεί να γίνει «Κατά την παράδοση» αν χρειαστεί."
+   },
+   {
+    "fact": "Ο αριθμός των Αθηναίων που έφυγαν (περίπου 100.000).",
+    "why": "Σύγχρονη εκτίμηση από μία μόνο πηγή (PBS)· όχι δύο έργα που συμφωνούν."
+   },
+   {
+    "fact": "Οι Πέρσες σκοτώνουν τους λίγους που μένουν στην Ακρόπολη (Ηρόδοτος 8.52–53).",
+    "why": "Επιβεβαιωμένο (Ηρόδοτος, Holland), αλλά για 9χρονα το «σχεδόν άδεια» αρκεί· δεν χωρά."
+   }
+  ],
+  "merge_or_drop": null,
+  "issues": [
+   "View [23.6, 38.0, 1.2]: πρέπει να χωρά και την Τροιζήνα (37.50) και την Αίγινα. Προτείνω κέντρο περίπου [23.5, 37.75] ή μεγαλύτερη κλίμακα.",
+   "Λείπουν από το PLACES: aigina [23.4306, 37.7467, 'Αίγινα'] και troizina [23.3626, 37.4972, 'Τροιζήνα'].",
+   "Short «Η Αθήνα καίγεται»: ο Ηρόδοτος (8.53) λέει ότι καίνε την Ακρόπολη· η Wikipedia (Holland) ότι ο Ξέρξης διατάζει να καεί η πόλη. Και τα δύο στέκουν· «Η Ακρόπολη καίγεται» συμφωνεί ακριβέστερα με το κείμενο.",
+   "Αίγινα: ονομάζεται ρητά μόνο στον Ηρόδοτο (8.41)· οι σύγχρονες πηγές που διάβασα λένε «νησιά του Σαρωνικού» (Υπουργείο Πολιτισμού) ή «γύρω νησιά» (σχολικό βιβλίο). Αν ο έλεγχος θέλει ρητή σύγχρονη αναφορά, αφαίρεσε την Αίγινα: «…στην Τροιζήνα και στη Σαλαμίνα.» (11 λέξεις).",
+   "Η χρονολόγηση της εκκένωσης διαφέρει (πριν ή μετά τις Θερμοπύλες· ο Ηρόδοτος μετά, το ψήφισμα της Τροιζήνας πριν). Το έτος 480 π.Χ. δεν αλλάζει."
+  ]
+ }
+]

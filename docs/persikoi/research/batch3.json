@@ -1,0 +1,555 @@
+[
+ {
+  "id": "salamis",
+  "title": "Η ναυμαχία της Σαλαμίνας",
+  "year": "480 π.Χ.",
+  "text": "Ο Θεμιστοκλής πείθει τους συμμάχους να πολεμήσουν στο στενό της Σαλαμίνας. Εκεί τα πολλά περσικά πλοία δυσκολεύονται, και οι ελληνικές τριήρεις νικούν. Ο Ξέρξης γυρίζει στην Ασία και αφήνει τον Μαρδόνιο με στρατό στην Ελλάδα.",
+  "word": "triiris",
+  "trad": "Σύμφωνα με την παράδοση, ο Θεμιστοκλής στέλνει κρυφό μήνυμα στον Ξέρξη. Έτσι ξεγελά τους Πέρσες και ο στόλος τους μπαίνει στο στενό.",
+  "moves": [
+   {
+    "who": "P",
+    "kind": "fleet",
+    "via": [
+     [
+      23.695,
+      37.928
+     ],
+     [
+      23.625,
+      37.917
+     ],
+     [
+      23.588,
+      37.941
+     ],
+     [
+      23.567,
+      37.951
+     ]
+    ],
+    "places": [
+     "Φάληρο",
+     "(σημείο μόνο για κατεύθυνση: στη θάλασσα νότια της χερσονήσου του Πειραιά, για να μη περνά η γραμμή πάνω από στεριά)",
+     "Ψυττάλεια",
+     "στενό της Σαλαμίνας"
+    ],
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.66–67 (ο περσικός στόλος στο Φάληρο), 8.76 (τη νύχτα ο στόλος κλείνει τα στενά, στρατιώτες στην Ψυττάλεια); Herodotus, Histories VIII (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_8",
+     "Wikipedia, «Battle of Salamis» (cites Holland, Persian Fire, pp. 302–303, 318; Lazenby, The Defence of Greece, p. 174), https://en.wikipedia.org/wiki/Battle_of_Salamis (ο στόλος στο Φάληρο· μπαίνει στο στενό από τα ανατολικά· μετά τη μάχη γυρίζει στο Φάληρο)"
+    ]
+   }
+  ],
+  "places": [
+   {
+    "name": "Σαλαμίνα (το στενό, τόπος της ναυμαχίας)",
+    "lon": 23.567,
+    "lat": 37.951,
+    "source": "Wikipedia «Battle of Salamis» infobox 37°57′05″N 23°34′00″E· έλεγχος OpenStreetMap: ανάμεσα στα Αμπελάκια Σαλαμίνας (23.529, 37.951, OSM node 1854259893) και την Ψυττάλεια (23.588, 37.941, OSM relation 959843)"
+   },
+   {
+    "name": "Φάληρο",
+    "lon": 23.695,
+    "lat": 37.928,
+    "source": "OpenStreetMap Nominatim, Παλαιό Φάληρο, node 251028149 (37.9283, 23.6952)"
+   },
+   {
+    "name": "Ψυττάλεια",
+    "lon": 23.588,
+    "lat": 37.941,
+    "source": "OpenStreetMap Nominatim, Ψυττάλεια, relation 959843 (37.9406, 23.5876)"
+   }
+  ],
+  "claims": [
+   {
+    "fact": "Η ναυμαχία γίνεται το 480 π.Χ.",
+    "sources": [
+     "J. Lendering, «Salamis (480 BCE)», Livius.org, https://www.livius.org/articles/battle/salamis-480-bce/ (29 September 480)",
+     "Wikipedia, «Battle of Salamis» (cites Holland, Persian Fire, pp. 302–303, 318; Lazenby, The Defence of Greece, p. 174), https://en.wikipedia.org/wiki/Battle_of_Salamis (26 or 27 September 480 BC)",
+     "atheo.gr, σημειώσεις για την Ιστορία Δ′ Δημοτικού, Κεφ. 18 «Η ναυμαχία της Σαλαμίνας», https://atheo.gr/yliko/isd/isds/18.pdf (480 π.Χ.)"
+    ]
+   },
+   {
+    "fact": "Ο Θεμιστοκλής πείθει τους συμμάχους (τον Σπαρτιάτη Ευρυβιάδη και τους άλλους αρχηγούς) να πολεμήσουν στο στενό της Σαλαμίνας και όχι στον Ισθμό.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.57–64, ιδίως 8.60 («to fight in a narrow space is favourable to us»); Herodotus, Histories VIII (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_8",
+     "Wikipedia, «Battle of Salamis» (cites Holland, Persian Fire, pp. 302–303, 318; Lazenby, The Defence of Greece, p. 174), https://en.wikipedia.org/wiki/Battle_of_Salamis (Holland, Persian Fire, pp. 302–303)",
+     "atheo.gr, σημειώσεις για την Ιστορία Δ′ Δημοτικού, Κεφ. 18 «Η ναυμαχία της Σαλαμίνας», https://atheo.gr/yliko/isd/isds/18.pdf («Οι Σπαρτιάτες δέχτηκαν τη γνώμη του Θεμιστοκλή»)"
+    ]
+   },
+   {
+    "fact": "Οι Πέρσες έχουν περισσότερα πλοία, που στο στενό δυσκολεύονται να κινηθούν.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.60 (τα ελληνικά πλοία «fewer in number»), 8.86 (σύγχυση των Περσών στη μάχη); Herodotus, Histories VIII (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_8",
+     "Wikipedia, «Battle of Salamis» (cites Holland, Persian Fire, pp. 302–303, 318; Lazenby, The Defence of Greece, p. 174), https://en.wikipedia.org/wiki/Battle_of_Salamis («victory for the outnumbered Greeks»; modern estimates of the Persian fleet, Lazenby p. 174)",
+     "atheo.gr, σημειώσεις για την Ιστορία Δ′ Δημοτικού, Κεφ. 18 «Η ναυμαχία της Σαλαμίνας», https://atheo.gr/yliko/isd/isds/18.pdf («Οι Πέρσες θα δυσκολευτούν να παρατάξουν το στόλο τους»)"
+    ]
+   },
+   {
+    "fact": "Τα ελληνικά πολεμικά πλοία είναι τριήρεις.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.43–48 (οι τριήρεις κάθε πόλης); Herodotus, Histories VIII (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_8",
+     "Wikipedia, «Battle of Salamis» (cites Holland, Persian Fire, pp. 302–303, 318; Lazenby, The Defence of Greece, p. 174), https://en.wikipedia.org/wiki/Battle_of_Salamis (Allied fleet of triremes)",
+     "atheo.gr, σημειώσεις για την Ιστορία Δ′ Δημοτικού, Κεφ. 18 «Η ναυμαχία της Σαλαμίνας», https://atheo.gr/yliko/isd/isds/18.pdf («Τα ελληνικά πλοία, οι τριήρεις»)"
+    ]
+   },
+   {
+    "fact": "Οι Έλληνες νικούν τον περσικό στόλο.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.86–96; Herodotus, Histories VIII (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_8",
+     "J. Lendering, «Salamis (480 BCE)», Livius.org, https://www.livius.org/articles/battle/salamis-480-bce/ («at least a third of the Persian ships was defeated»)",
+     "Wikipedia, «Battle of Salamis» (cites Holland, Persian Fire, pp. 302–303, 318; Lazenby, The Defence of Greece, p. 174), https://en.wikipedia.org/wiki/Battle_of_Salamis"
+    ]
+   },
+   {
+    "fact": "Μετά τη Σαλαμίνα ο Ξέρξης γυρίζει στην Ασία (στις Σάρδεις) και αφήνει τον Μαρδόνιο με στρατό στην Ελλάδα.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.97, 8.100–102, 8.113 (ο Μαρδόνιος διαλέγει στρατό και ξεχειμωνιάζει στη Θεσσαλία), 8.115–117 (ο Ξέρξης περνά στην Άβυδο και φτάνει στις Σάρδεις); Herodotus, Histories VIII (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_8",
+     "J. Lendering, «Mardonius», Livius.org, https://www.livius.org/articles/person/mardonius/ (Xerxes «decided to return to Sardes», leaving Mardonius in charge)",
+     "atheo.gr, σημειώσεις για την Ιστορία Δ′ Δημοτικού, Κεφ. 19 «Η μάχη των Πλαταιών και η ναυμαχία της Μυκάλης», https://atheo.gr/yliko/isd/isds/19.pdf («άφησε το γαμπρό του, το Μαρδόνιο»)"
+    ]
+   },
+   {
+    "fact": "(trad) Κατά την παράδοση, ο Θεμιστοκλής στέλνει κρυφό μήνυμα στον Ξέρξη και ο περσικός στόλος μπαίνει στο στενό. Οι σύγχρονοι ιστορικοί δεν είναι βέβαιοι.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.75 (ο Σίκιννος)· Αισχύλος, Πέρσες 355–363 («ένας Έλληνας από τον στρατό των Αθηναίων»)",
+     "J. Lendering, «Salamis (480 BCE)», Livius.org, https://www.livius.org/articles/battle/salamis-480-bce/ (η ιστορία «may or may not be true»· τη γνώριζε ήδη ο Αισχύλος)",
+     "J. Lendering, «Themistocles», Livius.org, https://www.livius.org/articles/person/themistocles/"
+    ]
+   },
+   {
+    "fact": "(moves) Ο περσικός στόλος ξεκινά από το Φάληρο και μπαίνει στο στενό από τα ανατολικά, κοντά στην Ψυττάλεια.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 8.66–67, 8.76; Herodotus, Histories VIII (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_8",
+     "Wikipedia, «Battle of Salamis» (cites Holland, Persian Fire, pp. 302–303, 318; Lazenby, The Defence of Greece, p. 174), https://en.wikipedia.org/wiki/Battle_of_Salamis"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "fact": "Αριθμοί πλοίων (Ηρόδοτος: 1.207 περσικά, 378 ελληνικά· Αισχύλος: 310 ελληνικά).",
+    "why": "οι σύγχρονοι ιστορικοί διαφωνούν (για τα περσικά προτείνουν 600–800)· ο κανόνας δεν επιτρέπει αριθμούς χωρίς συμφωνία δύο σύγχρονων έργων"
+   },
+   {
+    "fact": "Ο Ξέρξης παρακολουθεί τη μάχη από θρόνο στο Αιγάλεω.",
+    "why": "έχει δύο πηγές (Ηρόδοτος 8.90, Holland p. 318, και το βιβλίο κατά τις σημειώσεις atheo), αλλά δεν χωρά στις 45 λέξεις· μπορεί να μπει στη λεζάντα της εικόνας"
+   },
+   {
+    "fact": "Ο Θεμιστοκλής απειλεί ότι οι Αθηναίοι θα πάνε στην Ιταλία αν δεν μείνουν οι σύμμαχοι.",
+    "why": "το Livius θεωρεί την αφήγηση απίθανη"
+   },
+   {
+    "fact": "Η ακριβής μέρα (20–29 Σεπτεμβρίου).",
+    "why": "οι πηγές διαφωνούν· τα σχολικά βιβλία δίνουν μόνο το έτος"
+   },
+   {
+    "fact": "Αριθμοί νεκρών και χαμένων πλοίων.",
+    "why": "δεν υπάρχουν αριθμοί που να δέχονται δύο σύγχρονα έργα"
+   }
+  ],
+  "merge_or_drop": null,
+  "issues": [
+   "Η λέξη του γλωσσαρίου «στενό» ορίζεται «στενό πέρασμα ανάμεσα σε βουνό και θάλασσα» (Θερμοπύλες), όχι θαλάσσιο στενό. Το κείμενο λέει «στο στενό της Σαλαμίνας»· γι' αυτό διάλεξα «τριήρης». Αν θέλετε το «στενό» και εδώ, ο ορισμός πρέπει να γίνει πιο γενικός (π.χ. «στενό πέρασμα στη στεριά ή στη θάλασσα»).",
+   "Η «Ασία» και η «Ελλάδα» στο κείμενο είναι περιοχές, όχι σημεία· δεν τις έβαλα στο places. Αν χρειάζεται σημείο για την επιστροφή του Ξέρξη, οι Σάρδεις (ήδη στο PLACES) έχουν πηγές (Ηρόδοτος 8.117, Livius «Mardonius»).",
+   "Το draft σημείο salamina [23.55, 37.95] είναι μέσα στο στενό, λίγο δυτικότερα από το σημείο της Wikipedia (23.567)· και τα δύο είναι εντάξει.",
+   "Δεν μπόρεσα να ανοίξω το ίδιο το σχολικό βιβλίο Δ′ Δημοτικού (το PDF στο ebooksdl.cti.gr και στο e-me ξεπερνά τα 10 MB του web fetch). Χρησιμοποίησα τις σημειώσεις του atheo.gr που ακολουθούν τα κεφάλαια 18–20 του βιβλίου· καλό είναι να ελεγχθούν οι σελίδες του βιβλίου."
+  ]
+ },
+ {
+  "id": "plataea",
+  "title": "Η μάχη των Πλαταιών",
+  "year": "479 π.Χ.",
+  "text": "Ο Σπαρτιάτης Παυσανίας οδηγεί τους οπλίτες της Σπάρτης, της Αθήνας και πολλών άλλων πόλεων. Απέναντί τους είναι ο στρατός του Μαρδόνιου και οι Θηβαίοι, σύμμαχοι των Περσών. Οι Έλληνες νικούν κοντά στις Πλαταιές και ο Μαρδόνιος σκοτώνεται.",
+  "word": "oplitis",
+  "trad": null,
+  "moves": [
+   {
+    "who": "G",
+    "kind": "army",
+    "via": [
+     [
+      23.535,
+      38.048
+     ],
+     [
+      23.274,
+      38.221
+     ]
+    ],
+    "places": [
+     "Ελευσίνα",
+     "Πλαταιές (πάνω από τα περάσματα του Κιθαιρώνα)"
+    ],
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 9.19 (ο στρατός φτάνει στην Ελευσίνα και μετά στις Ερυθρές, στους πρόποδες του Κιθαιρώνα), 9.25 (προχωρά προς τις Πλαταιές); Herodotus, Histories IX (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_9",
+     "Wikipedia, «Battle of Plataea» (cites Herodotus IX; Lazenby; Konijnendijk), https://en.wikipedia.org/wiki/Battle_of_Plataea (οι Αθηναίοι ενώνονται με τον στρατό στην Ελευσίνα· περνούν τον Κιθαιρώνα και φτάνουν κοντά στις Πλαταιές)"
+    ]
+   }
+  ],
+  "places": [
+   {
+    "name": "Πλαταιές (η αρχαία πόλη· η μάχη γίνεται στον κάμπο βόρεια, προς τον Ασωπό)",
+    "lon": 23.274,
+    "lat": 38.221,
+    "source": "OpenStreetMap Nominatim, «Αρχαίες Πλαταιές», way 377151914 (38.2211, 23.2745)"
+   },
+   {
+    "name": "Ελευσίνα",
+    "lon": 23.535,
+    "lat": 38.048,
+    "source": "OpenStreetMap Nominatim, Ελευσίνα, node 26490651 (38.0476, 23.5349)"
+   },
+   {
+    "name": "Θήβα",
+    "lon": 23.318,
+    "lat": 38.32,
+    "source": "OpenStreetMap Nominatim, Θήβα, node 154086178 (38.3201, 23.3176)"
+   },
+   {
+    "name": "Σπάρτη",
+    "lon": 22.43,
+    "lat": 37.075,
+    "source": "OpenStreetMap Nominatim, Σπάρτη, way 1104511687 (37.0744, 22.4302)· αναφέρεται ως πόλη, όχι ως σημείο της μάχης"
+   },
+   {
+    "name": "Αθήνα",
+    "lon": 23.726,
+    "lat": 37.972,
+    "source": "OpenStreetMap Nominatim, Ακρόπολη Αθηνών, relation 4423249 (37.9717, 23.7263)"
+   }
+  ],
+  "claims": [
+   {
+    "fact": "Η μάχη γίνεται το 479 π.Χ.",
+    "sources": [
+     "J. Lendering, «Plataea (479 BCE)», Livius.org, https://www.livius.org/articles/battle/plataea-479-bce/",
+     "Wikipedia, «Battle of Plataea» (cites Herodotus IX; Lazenby; Konijnendijk), https://en.wikipedia.org/wiki/Battle_of_Plataea (August 479 BC)",
+     "atheo.gr, σημειώσεις για την Ιστορία Δ′ Δημοτικού, Κεφ. 19 «Η μάχη των Πλαταιών και η ναυμαχία της Μυκάλης», https://atheo.gr/yliko/isd/isds/19.pdf (το καλοκαίρι του 479 π.Χ.)"
+    ]
+   },
+   {
+    "fact": "Αρχηγός των Ελλήνων είναι ο Σπαρτιάτης Παυσανίας.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 9.10 («giving the command of the expedition to Pausanias»); Herodotus, Histories IX (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_9",
+     "J. Lendering, «Plataea (479 BCE)», Livius.org, https://www.livius.org/articles/battle/plataea-479-bce/ («commanded by Pausanias»)",
+     "Wikipedia, «Battle of Plataea» (cites Herodotus IX; Lazenby; Konijnendijk), https://en.wikipedia.org/wiki/Battle_of_Plataea"
+    ]
+   },
+   {
+    "fact": "Πολεμούν οπλίτες από τη Σπάρτη, την Αθήνα και πολλές άλλες πόλεις.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 9.28–30 (η παράταξη: Σπαρτιάτες, Τεγεάτες, Αθηναίοι και πολλές ακόμη πόλεις, με τους οπλίτες κάθε πόλης); Herodotus, Histories IX (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_9",
+     "Wikipedia, «Battle of Plataea» (cites Herodotus IX; Lazenby; Konijnendijk), https://en.wikipedia.org/wiki/Battle_of_Plataea (Spartans, Tegeans, Athenians, Corinthians, Megarians, Plataeans and others)",
+     "J. Lendering, «Plataea (479 BCE)», Livius.org, https://www.livius.org/articles/battle/plataea-479-bce/ (η φάλαγγα των Σπαρτιατών· οι Αθηναίοι)"
+    ]
+   },
+   {
+    "fact": "Ο Μαρδόνιος οδηγεί τον περσικό στρατό.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 9.1–15, 9.31; Herodotus, Histories IX (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_9",
+     "J. Lendering, «Mardonius», Livius.org, https://www.livius.org/articles/person/mardonius/",
+     "J. Lendering, «Plataea (479 BCE)», Livius.org, https://www.livius.org/articles/battle/plataea-479-bce/"
+    ]
+   },
+   {
+    "fact": "Οι Θηβαίοι (Βοιωτοί) πολεμούν στο πλευρό των Περσών, απέναντι στους Αθηναίους.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 9.31 (οι Βοιωτοί στην περσική παράταξη), 9.67 («the Boeotians … had a long struggle with the Athenians»); Herodotus, Histories IX (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_9",
+     "Wikipedia, «Battle of Plataea» (cites Herodotus IX; Lazenby; Konijnendijk), https://en.wikipedia.org/wiki/Battle_of_Plataea (Boeotia, including Thebes, allied with the Persians; the Athenians fought the Thebans)"
+    ]
+   },
+   {
+    "fact": "Οι Έλληνες νικούν κοντά στις Πλαταιές.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 9.59–70; Herodotus, Histories IX (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_9",
+     "J. Lendering, «Plataea (479 BCE)», Livius.org, https://www.livius.org/articles/battle/plataea-479-bce/ («the Persians were defeated»· στον κάμπο βόρεια των Πλαταιών)",
+     "Wikipedia, «Battle of Plataea» (cites Herodotus IX; Lazenby; Konijnendijk), https://en.wikipedia.org/wiki/Battle_of_Plataea"
+    ]
+   },
+   {
+    "fact": "Ο Μαρδόνιος σκοτώνεται στη μάχη.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 9.63–64; Herodotus, Histories IX (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_9",
+     "J. Lendering, «Mardonius», Livius.org, https://www.livius.org/articles/person/mardonius/ (killed in the battle in summer 479)",
+     "Wikipedia, «Battle of Plataea» (cites Herodotus IX; Lazenby; Konijnendijk), https://en.wikipedia.org/wiki/Battle_of_Plataea",
+     "atheo.gr, σημειώσεις για την Ιστορία Δ′ Δημοτικού, Κεφ. 19 «Η μάχη των Πλαταιών και η ναυμαχία της Μυκάλης», https://atheo.gr/yliko/isd/isds/19.pdf"
+    ]
+   },
+   {
+    "fact": "(moves) Ο ελληνικός στρατός περνά από την Ελευσίνα και τον Κιθαιρώνα και φτάνει κοντά στις Πλαταιές.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 9.19, 9.25; Herodotus, Histories IX (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_9",
+     "Wikipedia, «Battle of Plataea» (cites Herodotus IX; Lazenby; Konijnendijk), https://en.wikipedia.org/wiki/Battle_of_Plataea"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "fact": "Μεγέθη στρατών (Ηρόδοτος: 300.000 Πέρσες και 50.000 Έλληνες σύμμαχοι τους· 110.000 Έλληνες).",
+    "why": "οι σύγχρονοι ιστορικοί τα θεωρούν υπερβολικά και δεν συμφωνούν σε έναν αριθμό"
+   },
+   {
+    "fact": "Ποιος σκότωσε τον Μαρδόνιο (ο Σπαρτιάτης Αείμνηστος).",
+    "why": "Ηρόδοτος 9.64 και Wikipedia (Konijnendijk) το λένε, αλλά το Livius γράφει ότι δεν ξέρουμε πώς πέθανε· και είναι λεπτομέρεια θανάτου που δεν χρειάζεται"
+   },
+   {
+    "fact": "Ποιος μπαίνει πρώτος στο περσικό στρατόπεδο (Αθηναίοι κατά το Livius, Τεγεάτες κατά Ηρόδοτο 9.70 και Wikipedia).",
+    "why": "οι πηγές διαφωνούν"
+   },
+   {
+    "fact": "Η πορεία του Μαρδόνιου από την Αττική στη Βοιωτία (Δεκέλεια, Τανάγρα) ως βέλος.",
+    "why": "Δεκέλεια σε δύο πηγές, Τανάγρα μόνο στον Ηρόδοτο (9.15)· δεν βρήκα επίσης ελέγξιμες συντεταγμένες για την Δεκέλεια και το στρατόπεδο στον Ασωπό"
+   },
+   {
+    "fact": "Αριθμοί νεκρών (Ηρόδοτος: μόνο 3.000 Πέρσες σώζονται).",
+    "why": "οι σύγχρονοι ιστορικοί αμφιβάλλουν για τους αριθμούς"
+   }
+  ],
+  "merge_or_drop": null,
+  "issues": [
+   "Η ημερομηνία: τα σχολικά βιβλία δίνουν 479 π.Χ.· η Wikipedia (Rahe) δίνει 27 ή 28 Αυγούστου, το Livius μόνο καλοκαίρι. Κράτησα μόνο το έτος.",
+   "Η Σπάρτη και η Αθήνα αναφέρονται στο κείμενο ως πόλεις· η Αθήνα είναι ήδη στα draft places, η Σπάρτη όχι (είναι έξω από το view [23.4, 38.1, 1.4]). Δεν χρειάζεται να προστεθεί.",
+   "Δεν μπόρεσα να ανοίξω το ίδιο το σχολικό βιβλίο Δ′ Δημοτικού (το PDF στο ebooksdl.cti.gr και στο e-me ξεπερνά τα 10 MB του web fetch). Χρησιμοποίησα τις σημειώσεις του atheo.gr που ακολουθούν τα κεφάλαια 18–20 του βιβλίου· καλό είναι να ελεγχθούν οι σελίδες του βιβλίου."
+  ]
+ },
+ {
+  "id": "mycale",
+  "title": "Η μάχη της Μυκάλης",
+  "year": "479 π.Χ.",
+  "text": "Ο ελληνικός στόλος περνά το Αιγαίο και φτάνει στη Σάμο. Οι Πέρσες τραβούν τα πλοία τους στην απέναντι στεριά, στη Μυκάλη. Οι Έλληνες βγαίνουν στη στεριά και νικούν, ενώ πολλοί Ίωνες στρέφονται κατά των Περσών.",
+  "word": null,
+  "trad": "Δεν ξέρουμε σίγουρα αν η μάχη γίνεται την ίδια μέρα με τη μάχη των Πλαταιών. Έτσι λέει η παράδοση.",
+  "moves": [
+   {
+    "who": "G",
+    "kind": "fleet",
+    "via": [
+     [
+      26.45,
+      37.62
+     ],
+     [
+      26.942,
+      37.69
+     ],
+     [
+      27.157,
+      37.691
+     ]
+    ],
+    "places": [
+     "(σημείο μόνο για κατεύθυνση: από τα δυτικά, μέσα από το Αιγαίο)",
+     "Σάμος (η αρχαία πόλη, σημερινό Πυθαγόρειο)",
+     "Μυκάλη"
+    ],
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 9.96 (ο στόλος πλέει στη Σάμο), 9.98 (από τη Σάμο προς τη Μυκάλη, κατά μήκος της ακτής); Herodotus, Histories IX (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_9",
+     "J. Lendering, «Mycale (479 BCE)», Livius.org, https://www.livius.org/articles/battle/mycale-479-bce/ (ο στόλος «was able to cross the Aegean Sea»)· Wikipedia, «Battle of Mycale» (cites Burn, Persia and the Greeks, pp. 547–550; Flower & Marincola 2002, pp. 27–28), https://en.wikipedia.org/wiki/Battle_of_Mycale (sailed for Samos, then to Mycale)"
+    ]
+   }
+  ],
+  "places": [
+   {
+    "name": "Μυκάλη (τόπος της μάχης)",
+    "lon": 27.157,
+    "lat": 37.691,
+    "source": "Wikipedia «Battle of Mycale» infobox 37.6909, 27.1574· έλεγχος OpenStreetMap: όρος Μυκάλη = Dilek Dağı, node 928003192 (37.6734, 27.2347)"
+   },
+   {
+    "name": "Σάμος (η αρχαία πόλη, Πυθαγόρειο)",
+    "lon": 26.942,
+    "lat": 37.69,
+    "source": "OpenStreetMap Nominatim, Πυθαγόρειο, node 275563675 (37.6903, 26.9424)"
+   }
+  ],
+  "claims": [
+   {
+    "fact": "Η μάχη γίνεται το 479 π.Χ.",
+    "sources": [
+     "J. Lendering, «Mycale (479 BCE)», Livius.org, https://www.livius.org/articles/battle/mycale-479-bce/ («In August 479»)",
+     "Wikipedia, «Battle of Mycale» (cites Burn, Persia and the Greeks, pp. 547–550; Flower & Marincola 2002, pp. 27–28), https://en.wikipedia.org/wiki/Battle_of_Mycale (27 or 28 August 479 BC; Rahe 2015)",
+     "atheo.gr, σημειώσεις για την Ιστορία Δ′ Δημοτικού, Κεφ. 19 «Η μάχη των Πλαταιών και η ναυμαχία της Μυκάλης», https://atheo.gr/yliko/isd/isds/19.pdf (479 π.Χ.)"
+    ]
+   },
+   {
+    "fact": "Ο ελληνικός στόλος περνά το Αιγαίο και φτάνει στη Σάμο.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 9.90–96 (από τη Δήλο στη Σάμο); Herodotus, Histories IX (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_9",
+     "J. Lendering, «Mycale (479 BCE)», Livius.org, https://www.livius.org/articles/battle/mycale-479-bce/ («able to cross the Aegean Sea»)",
+     "Wikipedia, «Battle of Mycale» (cites Burn, Persia and the Greeks, pp. 547–550; Flower & Marincola 2002, pp. 27–28), https://en.wikipedia.org/wiki/Battle_of_Mycale (Leotychides «sailed for Samos»; Burn pp. 547–548)"
+    ]
+   },
+   {
+    "fact": "Οι Πέρσες φεύγουν από τη Σάμο, τραβούν τα πλοία τους στη στεριά στη Μυκάλη και τα προστατεύουν με τείχος.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 9.96–97 (τράβηξαν τα πλοία στη στεριά και έκαναν τείχος από πέτρες και κορμούς); Herodotus, Histories IX (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_9",
+     "Wikipedia, «Battle of Mycale» (cites Burn, Persia and the Greeks, pp. 547–550; Flower & Marincola 2002, pp. 27–28), https://en.wikipedia.org/wiki/Battle_of_Mycale (the Persians beached their fleet and built a stockade; Burn p. 548)",
+     "J. Lendering, «Mycale (479 BCE)», Livius.org, https://www.livius.org/articles/battle/mycale-479-bce/ (ο περσικός στόλος σε αμυντική θέση)"
+    ]
+   },
+   {
+    "fact": "Οι Έλληνες βγαίνουν στη στεριά και νικούν.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 9.98–106; Herodotus, Histories IX (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_9",
+     "J. Lendering, «Mycale (479 BCE)», Livius.org, https://www.livius.org/articles/battle/mycale-479-bce/ («the first Greek victory in Asia»)",
+     "Wikipedia, «Battle of Mycale» (cites Burn, Persia and the Greeks, pp. 547–550; Flower & Marincola 2002, pp. 27–28), https://en.wikipedia.org/wiki/Battle_of_Mycale"
+    ]
+   },
+   {
+    "fact": "Πολλοί Ίωνες (Σάμιοι, Μιλήσιοι και άλλοι) στρέφονται κατά των Περσών στη μάχη.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 9.103–104 («the other Ionians likewise … revolted and attacked the Persians»); Herodotus, Histories IX (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_9",
+     "Wikipedia, «Battle of Mycale» (cites Burn, Persia and the Greeks, pp. 547–550; Flower & Marincola 2002, pp. 27–28), https://en.wikipedia.org/wiki/Battle_of_Mycale (Samians and Milesians turn on the Persians; Burn p. 550)"
+    ]
+   },
+   {
+    "fact": "(trad) Η παράδοση λέει ότι η μάχη έγινε την ίδια μέρα με τη μάχη των Πλαταιών· οι σύγχρονοι ιστορικοί δεν είναι βέβαιοι.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 9.100–101 («the two battles were really fought on the same day»); Herodotus, Histories IX (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_9",
+     "J. Lendering, «Mycale (479 BCE)», Livius.org, https://www.livius.org/articles/battle/mycale-479-bce/ («According to legend, the battle was fought on the same day»)",
+     "Wikipedia, «Battle of Mycale» (cites Burn, Persia and the Greeks, pp. 547–550; Flower & Marincola 2002, pp. 27–28), https://en.wikipedia.org/wiki/Battle_of_Mycale (Flower & Marincola 2002, pp. 27–28, find it suspicious; Hignett 1963 accepts it)"
+    ]
+   },
+   {
+    "fact": "(moves) Ο ελληνικός στόλος έρχεται από τα δυτικά, πλέει στη Σάμο και από εκεί στη Μυκάλη.",
+    "sources": [
+     "Ηρόδοτος, Ιστορίαι 9.96, 9.98; Herodotus, Histories IX (Macaulay tr.), https://en.wikisource.org/wiki/History_of_Herodotus/Book_9",
+     "Wikipedia, «Battle of Mycale» (cites Burn, Persia and the Greeks, pp. 547–550; Flower & Marincola 2002, pp. 27–28), https://en.wikipedia.org/wiki/Battle_of_Mycale; J. Lendering, «Mycale (479 BCE)», Livius.org, https://www.livius.org/articles/battle/mycale-479-bce/"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "fact": "Οι Έλληνες καίνε τα περσικά πλοία και το τείχος.",
+    "why": "Ηρόδοτος 9.106 το λέει, αλλά ο McDougall (1990, κατά τη Wikipedia) αμφιβάλλει"
+   },
+   {
+    "fact": "Ο στόλος σταματά πρώτα στη Δήλο (και το βέλος να ξεκινά από εκεί).",
+    "why": "ο Evans (κατά τη Wikipedia) αμφιβάλλει ότι ο στόλος πήγε στη Δήλο· γι' αυτό το βέλος ξεκινά με σημείο κατεύθυνσης"
+   },
+   {
+    "fact": "Οι αρχηγοί Λεωτυχίδης (Σπαρτιάτης βασιλιάς) και Ξάνθιππος (Αθηναίος).",
+    "why": "ο Λεωτυχίδης έχει δύο πηγές (Ηρόδοτος 9.90, Livius), αλλά δεν χωρά στις 45 λέξεις· ο Ξάνθιππος δεν αναφέρεται στο Livius και δεν χρειάζεται"
+   },
+   {
+    "fact": "Η φήμη για τη νίκη στις Πλαταιές φτάνει στη Μυκάλη πριν από τη μάχη.",
+    "why": "μόνο Ηρόδοτος 9.100, τον οποίο οι σύγχρονοι εξηγούν διαφορετικά"
+   },
+   {
+    "fact": "Σάμος, Χίος και Λέσβος μπαίνουν στη συμμαχία.",
+    "why": "έχει δύο πηγές (Ηρόδοτος 9.106, Wikipedia/Dandamaev), αλλά δεν χωρά· ανήκει περισσότερο στην κάρτα end"
+   }
+  ],
+  "merge_or_drop": null,
+  "issues": [
+   "Οι σημειώσεις atheo για το βιβλίο Δ′ (Κεφ. 19) λένε «Την ίδια μέρα νικήθηκε ο περσικός στόλος στη Μυκάλη» ως γεγονός και τη λένε «ναυμαχία». Στην πραγματικότητα η μάχη έγινε στη στεριά (τα περσικά πλοία ήταν τραβηγμένα έξω)· ο τίτλος του draft «Η μάχη της Μυκάλης» είναι σωστός. Το «ίδια μέρα» μπήκε στο trad.",
+   "Το draft σημείο mykali [27.13, 37.66] είναι στη χερσόνησο της Μυκάλης, λίγο νοτιοδυτικότερα από το σημείο της Wikipedia (27.157, 37.691). Ο ακριβής τόπος της μάχης δεν είναι βέβαιος· και τα δύο είναι λογικά.",
+   "Το draft PLACES.samos [26.85, 37.73] είναι στη μέση του νησιού· για το βέλος χρησιμοποίησα την αρχαία πόλη (Πυθαγόρειο, 26.942, 37.69).",
+   "Η Μίλητος στα draft places δεν αναφέρεται στο κείμενο· μπορεί να μείνει (οι Μιλήσιοι στρέφονται κατά των Περσών, Ηρόδοτος 9.104) ή να φύγει.",
+   "Δεν μπόρεσα να ανοίξω το ίδιο το σχολικό βιβλίο Δ′ Δημοτικού (το PDF στο ebooksdl.cti.gr και στο e-me ξεπερνά τα 10 MB του web fetch). Χρησιμοποίησα τις σημειώσεις του atheo.gr που ακολουθούν τα κεφάλαια 18–20 του βιβλίου· καλό είναι να ελεγχθούν οι σελίδες του βιβλίου."
+  ]
+ },
+ {
+  "id": "end",
+  "title": "Μετά τον πόλεμο",
+  "year": "μετά το 479 π.Χ.",
+  "text": "Πολλές πόλεις ενώνονται στη Δηλιακή Συμμαχία, για να συνεχίσουν τον πόλεμο με τους Πέρσες. Η Αθήνα την οδηγεί, και το κοινό ταμείο της φυλάγεται στη Δήλο. Οι Αθηναίοι ξαναχτίζουν την πόλη τους και αργότερα χτίζουν τον Παρθενώνα στην Ακρόπολη.",
+  "word": null,
+  "trad": null,
+  "moves": [],
+  "places": [
+   {
+    "name": "Δήλος",
+    "lon": 25.272,
+    "lat": 37.391,
+    "source": "OpenStreetMap Nominatim, Δήλος, relation 531131 (37.3909, 25.2717)"
+   },
+   {
+    "name": "Αθήνα (Ακρόπολη, Παρθενώνας)",
+    "lon": 23.726,
+    "lat": 37.972,
+    "source": "OpenStreetMap Nominatim, Ακρόπολη Αθηνών, relation 4423249 (37.9717, 23.7263)"
+   }
+  ],
+  "claims": [
+   {
+    "fact": "Πολλές πόλεις (κυρίως των νησιών και των ακτών) ενώνονται στη Δηλιακή Συμμαχία (478/477 π.Χ.).",
+    "sources": [
+     "Thucydides, History I (Crawley tr.), https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_1 1.95–96",
+     "J. Lendering, «Delian League», Livius.org, https://www.livius.org/articles/concept/delian-league/",
+     "atheo.gr, σημειώσεις για την Ιστορία Δ′ Δημοτικού, Κεφ. 20 «Η Αθήνα γίνεται η πιο ισχυρή πόλη» (Δηλιακή συμμαχία 478 π.Χ.), https://atheo.gr/yliko/isd/isds/20.pdf («Α’ Αθηναϊκή συμμαχία (478 π.Χ.) – Δηλιακή συμμαχία»· «Πολλές πόλεις παραθαλάσσιες και νησιωτικές»)"
+    ]
+   },
+   {
+    "fact": "Σκοπός της είναι να συνεχίσει τον πόλεμο με τους Πέρσες.",
+    "sources": [
+     "Thucydides, History I (Crawley tr.), https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_1 1.96 (σκοπός «to retaliate … by ravaging the King's country»)",
+     "J. Lendering, «Delian League», Livius.org, https://www.livius.org/articles/concept/delian-league/ («military organization directed against the Achaemenid Empire»)",
+     "atheo.gr, σημειώσεις για την Ιστορία Δ′ Δημοτικού, Κεφ. 20 «Η Αθήνα γίνεται η πιο ισχυρή πόλη» (Δηλιακή συμμαχία 478 π.Χ.), https://atheo.gr/yliko/isd/isds/20.pdf"
+    ]
+   },
+   {
+    "fact": "Η Αθήνα οδηγεί τη συμμαχία.",
+    "sources": [
+     "Thucydides, History I (Crawley tr.), https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_1 1.95–96 (οι σύμμαχοι ζητούν από τους Αθηναίους να γίνουν αρχηγοί)",
+     "J. Lendering, «Delian League», Livius.org, https://www.livius.org/articles/concept/delian-league/"
+    ]
+   },
+   {
+    "fact": "Οι πόλεις δίνουν πλοία ή χρήματα, και το κοινό ταμείο φυλάγεται στη Δήλο.",
+    "sources": [
+     "Thucydides, History I (Crawley tr.), https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_1 1.96 («The common treasury was at Delos»)",
+     "J. Lendering, «Delian League», Livius.org, https://www.livius.org/articles/concept/delian-league/ («Delos also was to be the treasury»)",
+     "atheo.gr, σημειώσεις για την Ιστορία Δ′ Δημοτικού, Κεφ. 20 «Η Αθήνα γίνεται η πιο ισχυρή πόλη» (Δηλιακή συμμαχία 478 π.Χ.), https://atheo.gr/yliko/isd/isds/20.pdf («Κάθε πόλη έπρεπε να δίνει χρήματα ή πλοία»)"
+    ]
+   },
+   {
+    "fact": "Οι Αθηναίοι ξαναχτίζουν την πόλη και τα τείχη της, αμέσως μετά την αποχώρηση των Περσών.",
+    "sources": [
+     "Thucydides, History I (Crawley tr.), https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_1 1.89–93",
+     "J. Lendering, «Themistocles», Livius.org, https://www.livius.org/articles/person/themistocles/ (χειμώνας 479/478: «the Athenians had indeed fortified their city»)"
+    ]
+   },
+   {
+    "fact": "Αργότερα (447–432 π.Χ., με πρωτοβουλία του Περικλή) χτίζουν τον Παρθενώνα στην Ακρόπολη, που την είχαν καταστρέψει οι Πέρσες το 480 π.Χ.",
+    "sources": [
+     "Πλούταρχος, Περικλής 12–13 (ο Περικλής, ο Φειδίας, οι αρχιτέκτονες Ικτίνος και Καλλικράτης), https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Pericles*.html",
+     "E. Millender & A. Nice, «The Parthenon», Reed College study guide (447 begun, 438 dedicated, 432 completed; Acropolis destroyed by the Persians in 480), https://www.reed.edu/glam/studyguides/temples/parthenon-intro.html",
+     "Wikipedia, «Parthenon», https://en.wikipedia.org/wiki/Parthenon"
+    ]
+   },
+   {
+    "fact": "(year) «μετά το 479 π.Χ.»: η συμμαχία 478/477, ο Παρθενώνας από το 447.",
+    "sources": [
+     "atheo.gr, σημειώσεις για την Ιστορία Δ′ Δημοτικού, Κεφ. 20 «Η Αθήνα γίνεται η πιο ισχυρή πόλη» (Δηλιακή συμμαχία 478 π.Χ.), https://atheo.gr/yliko/isd/isds/20.pdf",
+     "E. Millender & A. Nice, «The Parthenon», Reed College study guide (447 begun, 438 dedicated, 432 completed; Acropolis destroyed by the Persians in 480), https://www.reed.edu/glam/studyguides/temples/parthenon-intro.html",
+     "J. Lendering, «Themistocles», Livius.org, https://www.livius.org/articles/person/themistocles/"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "fact": "Το ταμείο μεταφέρεται από τη Δήλο στην Αθήνα.",
+    "why": "οι πηγές διαφωνούν για το έτος (454 π.Χ. κατά Britannica και Wikipedia, 461 κατά Livius)"
+   },
+   {
+    "fact": "Ο Παρθενώνας χτίζεται με χρήματα της συμμαχίας.",
+    "why": "ο Πλούταρχος (Περικλής 12) το λέει ως κατηγορία των αντιπάλων του Περικλή· το Livius το λέει γενικά· δεν το βρήκα σε δεύτερη ξεκάθαρη σύγχρονη πηγή"
+   },
+   {
+    "fact": "Ο Αριστείδης ορίζει τον πρώτο φόρο (460 τάλαντα).",
+    "why": "ο Αριστείδης έχει πηγές (Αριστοτέλης/Livius, σημειώσεις atheo), αλλά δεν χωρά· το ποσό είναι αριθμός που δεν χρειάζεται"
+   },
+   {
+    "fact": "Ο Κίμων και η νίκη στον Ευρυμέδοντα· η ειρήνη του 448 π.Χ.",
+    "why": "εκτός του θέματος της κάρτας· η «Καλλίειος ειρήνη» αμφισβητείται από σύγχρονους ιστορικούς"
+   }
+  ],
+  "merge_or_drop": null,
+  "issues": [
+   "Τα draft places του end περιέχουν τη Σπάρτη, που δεν αναφέρεται στο κείμενο. Μπορεί να μείνει ως σημείο προσανατολισμού (η Σπάρτη μένει έξω από τη συμμαχία, Livius «Delian League»), αλλά το κείμενο δεν το λέει.",
+   "Η χρονιά ίδρυσης της Δηλιακής Συμμαχίας δίνεται 478 π.Χ. (σημειώσεις για το βιβλίο Δ′) ή 478/477 π.Χ. (σύγχρονα έργα)· δεν μπαίνει στο κείμενο, οπότε δεν χρειάζεται επιλογή.",
+   "Δεν μπόρεσα να ανοίξω το ίδιο το σχολικό βιβλίο Δ′ Δημοτικού (το PDF στο ebooksdl.cti.gr και στο e-me ξεπερνά τα 10 MB του web fetch). Χρησιμοποίησα τις σημειώσεις του atheo.gr που ακολουθούν τα κεφάλαια 18–20 του βιβλίου· καλό είναι να ελεγχθούν οι σελίδες του βιβλίου."
+  ]
+ }
+]

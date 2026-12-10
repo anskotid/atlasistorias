@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+  // Arriving from the home page's dive (as in 1912/index.html). Where the browser has cross-page view
+  // transitions, the last frame of the dive blends into this page ('vt'); elsewhere a sea-blue veil
+  // covers the load and fades to the paper ('arrive', then 'go').
+  try {
+    if (sessionStorage.getItem('atlas-dive')) {
+      sessionStorage.removeItem('atlas-dive');
+      const root = document.documentElement;
+      root.classList.add('arrive');
+      setTimeout(() => root.classList.add('go'), 4000);
+      addEventListener('pagereveal', e => { if (e.viewTransition) root.classList.add('vt', 'go'); }, {once: true});
+    }
+  } catch (e) {}
+</script>
+<title>Οι Περσικοί Πόλεμοι · Άτλας Ιστορίας</title>
+<meta name="description" content="Οι Περσικοί Πόλεμοι για τη Δ′ Δημοτικού: οθόνη προς οθόνη πάνω στον χάρτη, με εικόνες, βίντεο και κουίζ για την τάξη.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<!-- fonts served from this site, not Google: no visitor data leaves it -->
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../kids/kids.css">
+<style>
+  #veil{position:fixed;inset:0;background:#0c1d30;z-index:20;pointer-events:none;opacity:0;transition:opacity .45s ease}
+  html.arrive #veil{opacity:1;transition:none}
+  html.arrive.go #veil{opacity:0;transition:opacity .8s ease}
+  html.arrive.go #stage{animation:stagein 1.2s cubic-bezier(.2,.7,.2,1) both}
+  html.leave #veil{opacity:1}
+  /* cross-page view transition: the dive's last frame flies on and dissolves into the lesson */
+  @view-transition{navigation:auto}
+  html.vt #veil{display:none}
+  html.vt::view-transition-old(root){animation:vtout .8s cubic-bezier(.4,0,.2,1) both}
+  html.vt::view-transition-new(root){animation:vtin .8s ease both}
+  @keyframes vtout{to{opacity:0;transform:scale(1.4);filter:blur(8px)}}
+  @keyframes vtin{from{opacity:0}}
+  @keyframes vtfade{to{opacity:0}}
+  @keyframes stagein{from{opacity:0}}  /* opacity only: #stage keeps its scale transform */
+  @media(prefers-reduced-motion:reduce){html.arrive.go #stage{animation:none}html.arrive.go #veil,#veil{transition-duration:.3s}html.vt::view-transition-old(root){animation:vtfade .3s ease both}html.vt::view-transition-new(root){animation:vtin .3s ease both}}
+</style>
+</head>
+<body>
+<noscript><p style="font:24px sans-serif;padding:40px">Η σελίδα χρειάζεται JavaScript.</p></noscript>
+<script src="../kids/map.js"></script>
+<script src="../kids/geo.js"></script>
+<script src="../kids/nav.js"></script>
+<script src="data/screens.js"></script>
+<script src="../kids/kids.js"></script>
+<div id="veil" aria-hidden="true"></div>
+<script>
+// The lesson is drawn: lift the veil. «← Άτλας Ιστορίας» rises back out of the home map at this story.
+requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.add('go')));
+document.querySelector('.home').addEventListener('click', e => {
+  if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  e.preventDefault();
+  const href = e.currentTarget.href, root = document.documentElement;
+  try { sessionStorage.setItem('atlas-return', 'persikoi'); } catch (_) {}
+  root.classList.remove('arrive', 'go');
+  // With view transitions the browser blends the two pages; without, fade to the sea blue first.
+  if ('PageSwapEvent' in window) location.href = href;
+  else { root.classList.add('leave'); setTimeout(() => { location.href = href; }, matchMedia('(prefers-reduced-motion: reduce)').matches ? 300 : 450); }
+});
+addEventListener('pageshow', e => { if (e.persisted) document.documentElement.classList.remove('leave'); });
+</script>
+</body>
+</html>

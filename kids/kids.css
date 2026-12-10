@@ -1,0 +1,122 @@
+/* The kids' stories: one 1600x900 stage, scaled to fit the window (kids.js), bright for a classroom screen. */
+:root{
+  --paper:#fbf7ee; --ink:#1f2a37; --muted:#5b6675; --line:#e4dccb; --sea:#cfe8f5; --land:#f6ecd2;
+  --accent:#b8412e; --gold:#d9b452;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer}
+#stage{position:absolute;left:0;top:0;width:1600px;height:900px;transform-origin:0 0;background:var(--paper);overflow:hidden}
+
+/* top bar */
+.bar{position:absolute;left:0;right:0;top:0;height:74px;display:flex;align-items:center;gap:26px;padding:0 40px;background:#fff;border-bottom:2px solid var(--line);z-index:5}
+.bar .home{font:600 22px Inter;color:var(--muted);text-decoration:none;white-space:nowrap}
+.bar .home:hover{color:var(--accent)}
+.bar .brand{font:600 26px 'Noto Serif Display',serif;white-space:nowrap}
+.dots{display:flex;gap:7px;align-items:center;margin-left:auto}
+.dots button{width:22px;height:22px;padding:0;border:0;background:none;display:flex;align-items:center;justify-content:center}
+.dots button i{display:block;width:14px;height:14px;border-radius:50%;background:#d8cfbd}
+.dots button.seen i{background:#8d7f63}
+.dots button.now i{background:var(--accent);width:22px;height:22px}
+.dots button.k-video i{border-radius:3px}
+.dots button.k-quiz i{transform:rotate(45deg);border-radius:2px}
+.count{font:600 22px Inter;color:var(--muted);min-width:78px;text-align:right}
+.full{border:2px solid var(--line);background:#fff;border-radius:10px;width:48px;height:44px;display:flex;align-items:center;justify-content:center}
+.full svg{width:22px;height:22px}
+
+/* buttons */
+.nav{position:absolute;right:40px;bottom:30px;display:flex;gap:14px;z-index:4}
+.btn{font:700 28px Inter;border-radius:14px;padding:16px 30px;border:0;line-height:1.1}
+.btn.prev{background:#e9e1cf;color:var(--ink)}
+.btn.next{background:var(--accent);color:#fff}
+.btn:disabled{opacity:.35;cursor:default}
+.btn:focus-visible,.dots button:focus-visible,.full:focus-visible{outline:4px solid #2563c9;outline-offset:3px}
+
+/* the screen's own content */
+.pane{position:absolute;inset:74px 0 0 0;opacity:1;transition:opacity .25s}
+.pane.out{opacity:0}
+.date{font:700 26px Inter;color:var(--accent);letter-spacing:.02em}
+.title{font:600 50px/1.06 'Noto Serif Display',serif;margin:4px 0 12px}
+.text{font:400 27px/1.45 Inter;margin:0}
+.word{margin-top:16px;background:#fff;border:2px solid var(--line);border-left:10px solid #2563c9;border-radius:12px;padding:12px 20px;font:400 23px/1.4 Inter}
+.word b{font-weight:700}
+
+.pic{position:absolute;border-radius:14px;overflow:hidden;background:#e7d3b0}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.pic.todo{background:repeating-linear-gradient(45deg,#e7d3b0 0 18px,#e1cba5 18px 36px);display:flex;align-items:center;justify-content:center}
+.pic.todo span{background:rgba(255,255,255,.9);border-radius:10px;padding:14px 22px;font:500 22px/1.35 Inter;text-align:center;max-width:80%}
+/* caption and credit on one line, so a shortened picture still shows */
+.pic .cap{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:6px 14px;background:rgba(255,255,255,.86);font:500 20px/1.3 Inter}
+.pic .cap small{flex:none;font:400 13px/1.3 Inter;color:var(--muted)}
+
+/* event and end screens: year and title on top, map (left) and picture (right) the same size, one line under them */
+.ev .head{position:absolute;left:40px;top:14px;right:40px;display:flex;align-items:baseline;gap:22px}
+.ev .head .title{margin:0;white-space:nowrap}
+.ev .pic{left:808px;top:92px;width:752px;height:590px}
+.ev .line{position:absolute;left:40px;top:700px;width:1080px;margin:0;font:500 30px/1.3 Inter}
+
+/* the map: one element, moved by the screen's layout */
+.map{position:absolute;border-radius:14px;overflow:hidden;background:var(--sea);z-index:2;display:none}
+.map.on{display:block}
+.map.L-event{left:40px;top:166px;width:752px;height:590px}
+.map.L-intro{left:880px;top:104px;width:680px;height:520px}
+.map svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.map .land{fill:var(--land);stroke:#b9a37a;stroke-linejoin:round}
+.map .halo{fill:none;stroke:#a9d3ea;stroke-linejoin:round}
+.lab{font:700 21px Inter;fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:5px;stroke-linejoin:round}
+.lab.here{font-size:26px}
+.lab.region{font-size:22px;letter-spacing:.06em;fill:#9a5a1a}
+.mk{fill:#fff;stroke:var(--ink);stroke-width:3}
+.mk.here{fill:var(--accent);stroke:#fff;stroke-width:4}
+.mv path.line{fill:none;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.mv path.line.fleet{stroke-dasharray:2 13}
+.mv path.line.retreat{stroke-dasharray:14 10;stroke-width:5}
+.mv .icon,.mv .head{transition:opacity .3s}
+.key{position:absolute;left:14px;bottom:12px;background:rgba(255,255,255,.93);border-radius:10px;padding:8px 14px;font:600 20px Inter;display:flex;gap:18px;z-index:3}
+.key i{display:inline-block;width:18px;height:18px;border-radius:4px;vertical-align:-3px;margin-right:7px}
+
+/* intro */
+.intro .hero{position:absolute;left:80px;top:40px;width:760px}
+.intro .kick{font:700 24px Inter;color:var(--accent);letter-spacing:.08em;text-transform:uppercase}
+.intro h1{font:600 92px/1 'Noto Serif Display',serif;margin:14px 0 22px}
+.intro .lead{font:400 30px/1.45 Inter;margin:0}
+.intro .start{position:absolute;left:80px;top:500px}
+.tl{position:absolute;left:80px;right:60px;top:600px;height:190px}
+.tl .barline{position:absolute;left:0;right:0;top:56px;height:6px;background:#d8cfbd;border-radius:3px}
+.tl button{position:absolute;top:0;width:150px;margin-left:-75px;text-align:center;background:none;border:0;padding:0}
+.tl button b{display:block;font:700 20px Inter;color:var(--accent);margin-bottom:10px}
+.tl button i{display:block;width:28px;height:28px;border-radius:50%;background:#fff;border:5px solid var(--accent);margin:0 auto 10px}
+.tl button span{display:block;font:500 19px/1.25 Inter}
+.tl button:hover i{background:var(--accent)}
+
+/* video */
+.vid .box{position:absolute;left:40px;top:30px;width:1080px;height:608px;border-radius:14px;background:#22303f;color:#fff;display:flex;align-items:center;justify-content:center;flex-direction:column;overflow:hidden}
+.vid .box iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vid .play{width:150px;height:150px;border-radius:50%;background:var(--accent);border:0;display:flex;align-items:center;justify-content:center}
+.vid .play::after{content:"";border-left:52px solid #fff;border-top:32px solid transparent;border-bottom:32px solid transparent;margin-left:12px}
+.vid .play:disabled{opacity:.4}
+.vid .vt{font:600 36px 'Noto Serif Display',serif;margin-top:28px;text-align:center;padding:0 40px}
+.vid .vm{font:400 22px Inter;opacity:.8;margin-top:8px}
+.vid .msg{font:500 24px Inter;margin-top:20px;background:rgba(255,255,255,.12);padding:10px 18px;border-radius:10px}
+.vid .note{position:absolute;left:40px;top:652px;width:1080px;font:400 22px/1.4 Inter;color:var(--muted)}
+.vid .side{position:absolute;left:1160px;top:30px;width:400px}
+.vid .side .title{font-size:42px}
+.vid .side .text{font-size:26px}
+
+/* quiz */
+.quiz .qq{position:absolute;left:80px;top:50px;right:80px}
+.quiz .qn{font:700 24px Inter;color:var(--accent)}
+.quiz .qt{font:600 54px/1.15 'Noto Serif Display',serif;margin:10px 0 40px}
+.quiz .ans{display:grid;grid-template-columns:1fr 1fr 1fr;gap:26px}
+.quiz .an{background:#fff;border:3px solid var(--line);border-radius:18px;padding:28px;font:600 34px/1.2 Inter;display:flex;gap:18px;align-items:center}
+.quiz .an span{width:58px;height:58px;border-radius:50%;background:#ece4d2;display:flex;align-items:center;justify-content:center;font-size:30px;flex:none}
+.quiz.reveal .an.ok{border-color:#2f8f4e;background:#eaf7ee}
+.quiz.reveal .an.ok span{background:#2f8f4e;color:#fff}
+.quiz.reveal .an:not(.ok){opacity:.45}
+.quiz .why{margin-top:34px;font:400 30px/1.4 Inter;visibility:hidden}
+.quiz.reveal .why{visibility:visible}
+.quiz .show{position:absolute;left:80px;bottom:30px}
+
+@media (prefers-reduced-motion:reduce){
+  .pane,.mv .icon,.mv .head{transition:none}
+}

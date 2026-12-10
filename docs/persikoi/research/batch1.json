@@ -1,0 +1,525 @@
+[
+ {
+  "id": "intro",
+  "title": "Οι Περσικοί Πόλεμοι",
+  "year": null,
+  "lead": "Η Περσική αυτοκρατορία είναι πολύ μεγάλη και φτάνει από την Ιωνία ως την Ινδία. Πολλές ελληνικές πόλεις την πολεμούν, ενώ άλλες τη βοηθούν ή μένουν έξω.",
+  "claims": [
+   {
+    "fact": "Η Περσική (Αχαιμενιδική) αυτοκρατορία είναι πολύ μεγάλη και οργανωμένη σε σατραπείες (επαρχίες) με φόρους.",
+    "sources": [
+     "Ηρόδοτος 3.89–97 (κατάλογος των 20 φορολογικών περιφερειών του Δαρείου)",
+     "J. Lendering, «Satraps and satrapies», Livius.org https://www.livius.org/articles/concept/satraps-and-satrapies/"
+    ]
+   },
+   {
+    "fact": "Η Ιωνία (οι Ίωνες) ανήκει στην αυτοκρατορία.",
+    "sources": [
+     "Ηρόδοτος 3.90 (1η περιφέρεια: Ίωνες, Μάγνητες, Αιολείς, Κάρες, Λύκιοι…)",
+     "J. Lendering, «Satraps and satrapies», Livius.org https://www.livius.org/articles/concept/satraps-and-satrapies/ (Yaunâ στις επιγραφές Naqš-e Rustam και Daiva)"
+    ]
+   },
+   {
+    "fact": "Η Ινδία (κοιλάδα του Ινδού) ανήκει στην αυτοκρατορία.",
+    "sources": [
+     "Ηρόδοτος 3.94 (20ή περιφέρεια: Ινδοί)",
+     "J. Lendering, «Satraps and satrapies», Livius.org https://www.livius.org/articles/concept/satraps-and-satrapies/ (India στις επιγραφές Naqš-e Rustam και Daiva)"
+    ]
+   },
+   {
+    "fact": "Πολλές ελληνικές πόλεις πολεμούν τους Πέρσες (Ίωνες 499, Αθήνα και Πλαταιές 490, η συμμαχία του 480–479).",
+    "sources": [
+     "Ηρόδοτος 5.97–103· 6.108–113· 7.145 (σύνοδος των συμμάχων)",
+     "ΥΠΠΟ, έκθεση «Αποδεικνύοντας την Ιστορία: Θερμοπύλες–Σαλαμίνα», κεφ. «Περσικοί πόλεμοι» https://2500years.culture.gov.gr/en/chapters/persiki-polemi"
+    ]
+   },
+   {
+    "fact": "Άλλες ελληνικές πόλεις βοηθούν τους Πέρσες (π.χ. Θεσσαλοί, Θήβα και άλλες βοιωτικές πόλεις) ή μένουν ουδέτερες.",
+    "sources": [
+     "Ηρόδοτος 7.132 (κατάλογος των πόλεων που έδωσαν «γη και ύδωρ»)",
+     "Wikipedia, «Second Persian invasion of Greece» (παραπέμπει σε T. Holland, Persian Fire, σ. 225) https://en.wikipedia.org/wiki/Second_Persian_invasion_of_Greece («the majority of other city-states remained more-or-less neutral», Holland σ. 225· η Θεσσαλία υποτάσσεται)"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "fact": "Μόνο 70 από τις περίπου 700 ελληνικές πόλεις στέλνουν αντιπροσώπους στη σύνοδο της Κορίνθου.",
+    "why": "μία πηγή μόνο (Wikipedia, η πρόταση χωρίς σελίδα)· και αριθμός που δεν χρειάζεται"
+   }
+  ],
+  "issues": [
+   "Το τωρινό lead λέει ότι οι πόλεις «ενώνονται για να αμυνθούν»· πολλές όμως πηγαίνουν με τους Πέρσες ή μένουν ουδέτερες (Ηρόδοτος 7.132), γι' αυτό η πρόταση το λέει.",
+   "Η «Ινδία» εδώ σημαίνει την κοιλάδα του Ινδού (σημερινό Πακιστάν) και βρίσκεται έξω από τη θέα του χάρτη [25.3, 38.4, 7.6]. Αν προτιμάτε κάτι που φαίνεται στον χάρτη: «Η Περσική αυτοκρατορία είναι πολύ μεγάλη, και οι ελληνικές πόλεις της Ιωνίας ανήκουν σε αυτήν.» (15 λέξεις, ίδιες πηγές με τον ισχυρισμό για την Ιωνία)."
+  ]
+ },
+ {
+  "id": "ionia",
+  "title": "Οι Ίωνες επαναστατούν",
+  "year": "499–494 π.Χ.",
+  "text": "Το 499 π.Χ. η Μίλητος και άλλες ελληνικές πόλεις της Ιωνίας επαναστατούν κατά των Περσών. Με βοήθεια από την Αθήνα και την Ερέτρια, φτάνουν στις Σάρδεις και η πόλη καίγεται. Το 494 π.Χ. όμως οι Πέρσες νικούν στη θάλασσα και κυριεύουν τη Μίλητο.",
+  "word": null,
+  "trad": null,
+  "moves": [
+   {
+    "who": "G",
+    "kind": "fleet",
+    "via": [
+     [
+      23.726,
+      37.972
+     ],
+     [
+      27.34,
+      37.94
+     ]
+    ],
+    "places": [
+     "Αθήνα",
+     "Έφεσος"
+    ],
+    "note": "μόνο κατεύθυνση: οι πηγές λένε ότι τα πλοία της Αθήνας και της Ερέτριας πλέουν στην Ιωνία και ο στόλος φτάνει στην Έφεσο, όχι από ποια διαδρομή· η ευθεία Αθήνα–Έφεσος περνά πάνω από Αττική και Άνδρο, ίσως θέλει σημείο στη θάλασσα σημειωμένο ως «κατεύθυνση»",
+    "sources": [
+     "Ηρόδοτος 5.97–103 (μτφρ. A. D. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/5d*.html) (5.99 φτάνουν τα 20 αθηναϊκά και 5 ερετρικά πλοία· 5.100 ο στόλος πάει στην Έφεσο)",
+     "Wikipedia, «Siege of Sardis (498 BC)» (παραπέμπει σε T. Holland, Persian Fire, σ. 160–162) https://en.wikipedia.org/wiki/Siege_of_Sardis_(498_BC) («set sail for Ionia… joined up with the main Ionian force near Ephesus»)"
+    ]
+   },
+   {
+    "who": "G",
+    "kind": "army",
+    "via": [
+     [
+      27.34,
+      37.94
+     ],
+     [
+      28.04,
+      38.488
+     ]
+    ],
+    "places": [
+     "Έφεσος",
+     "Σάρδεις"
+    ],
+    "sources": [
+     "Ηρόδοτος 5.97–103 (μτφρ. A. D. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/5d*.html) (5.100: αφήνουν τα πλοία στον Κορησσό της Εφέσου και ανεβαίνουν στις Σάρδεις με οδηγούς Εφέσιους)",
+     "Wikipedia, «Siege of Sardis (498 BC)» (παραπέμπει σε T. Holland, Persian Fire, σ. 160–162) https://en.wikipedia.org/wiki/Siege_of_Sardis_(498_BC) («guided by the Ephesians through the mountains to Sardis», Holland σ. 160–162)"
+    ]
+   }
+  ],
+  "places": [
+   {
+    "name": "Μίλητος",
+    "lon": 27.277,
+    "lat": 37.529,
+    "source": "Pleiades 599799 https://pleiades.stoa.org/places/599799"
+   },
+   {
+    "name": "Ιωνία",
+    "lon": 27.2,
+    "lat": 38.2,
+    "source": "περιοχή, όχι σημείο: η παράλια της Μ. Ασίας ανάμεσα στη Φώκαια και τη Μίλητο (Ηρόδοτος 1.142)· σημείο ετικέτας μόνο, δεν ελέγχθηκε"
+   },
+   {
+    "name": "Αθήνα",
+    "lon": 23.726,
+    "lat": 37.972,
+    "source": "OpenStreetMap relation 4423249 https://www.openstreetmap.org/relation/4423249 (Ακρόπολη)"
+   },
+   {
+    "name": "Ερέτρια",
+    "lon": 23.795,
+    "lat": 38.394,
+    "source": "OpenStreetMap relation 5280480 https://www.openstreetmap.org/relation/5280480 (Αρχαιολογικό Πάρκο Ερέτριας, 38.3995, 23.7942· οικισμός node 42174164)"
+   },
+   {
+    "name": "Σάρδεις",
+    "lon": 28.04,
+    "lat": 38.488,
+    "source": "Pleiades 550867 https://pleiades.stoa.org/places/550867"
+   },
+   {
+    "name": "Έφεσος",
+    "lon": 27.34,
+    "lat": 37.94,
+    "source": "Pleiades 599612 https://pleiades.stoa.org/places/599612 (OSM location of Ephesus); OpenStreetMap way 244582409 https://www.openstreetmap.org/way/244582409"
+   }
+  ],
+  "claims": [
+   {
+    "fact": "Η επανάσταση των Ιώνων αρχίζει το 499 π.Χ.",
+    "sources": [
+     "ΥΠΠΟ, έκθεση «Αποδεικνύοντας την Ιστορία: Θερμοπύλες–Σαλαμίνα», κεφ. «Περσικοί πόλεμοι» https://2500years.culture.gov.gr/en/chapters/persiki-polemi («the Ionians of Asia Minor who had revolted (499 BC)»)",
+     "Wikipedia, «First Persian invasion of Greece» (παραπέμπει σε T. Holland, Persian Fire, σ. 176, 183–186) https://en.wikipedia.org/wiki/First_Persian_invasion_of_Greece"
+    ]
+   },
+   {
+    "fact": "Η Μίλητος (με τον Αρισταγόρα) ξεκινά την επανάσταση και άλλες ιωνικές πόλεις ακολουθούν.",
+    "sources": [
+     "Ηρόδοτος 5.35–38 (ο Αρισταγόρας της Μιλήτου αποστατεί και παρασύρει την Ιωνία)",
+     "Ίδρυμα Μείζονος Ελληνισμού, Χρόνος – Αρχαϊκή εποχή, Πολιτική, Εξωτερικές σχέσεις: «Ionian revolt» https://fhw.gr/chronos/04/en/politics/311exw_ionb.html"
+    ]
+   },
+   {
+    "fact": "Η Αθήνα και η Ερέτρια στέλνουν βοήθεια με πλοία.",
+    "sources": [
+     "Ηρόδοτος 5.97–103 (μτφρ. A. D. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/5d*.html) (5.97, 5.99)",
+     "Ίδρυμα Μείζονος Ελληνισμού, Χρόνος – Αρχαϊκή εποχή, Πολιτική, Εξωτερικές σχέσεις: «Ionian revolt» https://fhw.gr/chronos/04/en/politics/311exw_ionb.html («only Athens and Eretria responded to his call, sending twenty and five ships respectively»)"
+    ]
+   },
+   {
+    "fact": "Οι επαναστάτες με τους Αθηναίους και τους Ερετριείς φτάνουν στις Σάρδεις, την έδρα του Πέρση σατράπη, και η πόλη καίγεται (498 π.Χ.)· κατά τον Ηρόδοτο η φωτιά ξεκινά από ένα σπίτι και απλώνεται.",
+    "sources": [
+     "Ηρόδοτος 5.97–103 (μτφρ. A. D. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/5d*.html) (5.100–102)",
+     "Ίδρυμα Μείζονος Ελληνισμού, Χρόνος – Αρχαϊκή εποχή, Πολιτική, Εξωτερικές σχέσεις: «Ionian revolt» https://fhw.gr/chronos/04/en/politics/311exw_ionb.html («The city and the temple of Cybele were set on fire», 498 π.Χ.)"
+    ]
+   },
+   {
+    "fact": "Οι Πέρσες νικούν τον ιωνικό στόλο στη ναυμαχία της Λάδης, μπροστά στη Μίλητο.",
+    "sources": [
+     "Ηρόδοτος 6.6–21 (μτφρ. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/6a*.html) (6.7–16)",
+     "Ίδρυμα Μείζονος Ελληνισμού, Χρόνος – Αρχαϊκή εποχή, Πολιτική, Εξωτερικές σχέσεις: «Ionian revolt» https://fhw.gr/chronos/04/en/politics/311exw_ionb.html («At the sea battle of Lade, offshore from Miletus, the Persian fleet defeated the Ionian fleet»)"
+    ]
+   },
+   {
+    "fact": "Οι Πέρσες κυριεύουν τη Μίλητο το 494 π.Χ.",
+    "sources": [
+     "Ηρόδοτος 6.6–21 (μτφρ. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/6a*.html) (6.18: «τον έκτο χρόνο μετά την αποστασία του Αρισταγόρα»)",
+     "Ίδρυμα Μείζονος Ελληνισμού, Χρόνος – Αρχαϊκή εποχή, Πολιτική, Εξωτερικές σχέσεις: «Ionian revolt» https://fhw.gr/chronos/04/en/politics/311exw_ionb.html (494 π.Χ.: η Μίλητος «was occupied and razed to the ground»)"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "fact": "Η φωτιά στις Σάρδεις κάνει τον Δαρείο να ορκιστεί εκδίκηση κατά των Αθηναίων («Δέσποτα, μέμνησο των Αθηναίων»).",
+    "why": "ανέκδοτο μόνο στον Ηρόδοτο (5.105)· η σύγχρονη πηγή (Wikipedia) παραπέμπει πάλι μόνο σε αυτόν"
+   },
+   {
+    "fact": "Ακριβής αριθμός πλοίων (20 αθηναϊκά, 5 ερετρικά).",
+    "why": "επιβεβαιώνεται (Ηρόδοτος 5.99, FHW, Holland μέσω Wikipedia) αλλά δεν χρειάζεται για Δ′ Δημοτικού· το brief αποφεύγει αριθμούς στόλων"
+   }
+  ],
+  "merge_or_drop": null,
+  "issues": [
+   "Η χρονιά 499–494 π.Χ. στέκει για την άλωση της Μιλήτου (Ηρόδοτος 6.18, FHW). Οι τελευταίες εστίες καταστέλλονται το 493 π.Χ. (Holland σ. 176 μέσω Wikipedia· Ηρόδοτος 6.31–32), γι' αυτό κάποια βιβλία γράφουν 499–493 π.Χ.",
+   "Η λέξη apoikia δεν ταιριάζει στο κείμενο (δεν αναφέρει αποικίες) και θα χρειαζόταν επιπλέον ισχυρισμό για την ίδρυση των ιωνικών πόλεων· προτείνω word: null, ή να πάει η αποικία στο intro αν χρειάζεται.",
+   "Αφήνω έξω σκόπιμα την τύχη των Μιλησίων (σκοτωμοί, μεταφορά στην Άμπη, Ηρόδοτος 6.19–20· FHW «conducted into the inner part of the empire»): επιβεβαιώνεται αλλά είναι βαρύ για 9χρονα· το «κυριεύουν» αρκεί.",
+   "Δεν μπόρεσα να διαβάσω το σχολικό Δ′ Δημοτικού (το PDF του e-me ξεπερνά το όριο του web fetch· η HTML έκδοση στο ebooks.edu.gr δεν βρέθηκε). Οι χρονολογίες είναι οι συνήθεις των σχολικών βιβλίων αλλά δεν ελέγχθηκαν σελίδα-σελίδα.",
+   "Το pic «ερείπια της αρχαίας Μιλήτου» είναι σωστό· η Ιωνία στον χάρτη ίσως χρειάζεται ετικέτα περιοχής (labels) αντί για place."
+  ]
+ },
+ {
+  "id": "marathon",
+  "title": "Η μάχη του Μαραθώνα",
+  "year": "490 π.Χ.",
+  "text": "Το 490 π.Χ. ο Δάτις και ο Αρταφέρνης περνούν το Αιγαίο με περσικό στόλο. Κυριεύουν την Ερέτρια και ύστερα βγαίνουν στον Μαραθώνα, κοντά στην Αθήνα. Οι Αθηναίοι οπλίτες και οι Πλαταιείς, με στρατηγό τον Μιλτιάδη, επιτίθενται τρέχοντας και νικούν.",
+  "word": "oplitis",
+  "trad": "Σύμφωνα με την παράδοση, ένας δρομέας τρέχει από τον Μαραθώνα στην Αθήνα να πει τη νίκη. Την ιστορία τη γράφουν συγγραφείς πολύ αργότερα, και δεν ξέρουμε σίγουρα αν έγινε.",
+  "moves": [
+   {
+    "who": "P",
+    "kind": "fleet",
+    "via": [
+     [
+      26.942,
+      37.69
+     ],
+     [
+      25.376,
+      37.102
+     ],
+     [
+      25.268,
+      37.397
+     ],
+     [
+      24.42,
+      38.016
+     ],
+     [
+      23.795,
+      38.394
+     ],
+     [
+      23.978,
+      38.118
+     ]
+    ],
+    "places": [
+     "Σάμος",
+     "Νάξος",
+     "Δήλος",
+     "Κάρυστος",
+     "Ερέτρια",
+     "Μαραθώνας"
+    ],
+    "sources": [
+     "Ηρόδοτος 6.94–120 (μτφρ. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/6c*.html) (6.95 Σάμος και Ικάριο πέλαγος· 6.96 Νάξος· 6.97 Δήλος· 6.99 Κάρυστος· 6.100–101 Ερέτρια· 6.102 Μαραθώνας)",
+     "J. Rickard, «Siege of Carystus, 490 BC», HistoryOfWar.org https://www.historyofwar.org/articles/siege_carystus.html («moved west to Samos, then crossed the Aegean via Icaria, Naxos and Delos… next destination after Delos was Carystus… sailed around the coast of Euboea, heading towards Eretria»)",
+     "J. Lendering, «Datis», Livius.org https://www.livius.org/articles/person/datis/ (Νάξος, Δήλος, Ερέτρια, Μαραθώνας)"
+    ]
+   }
+  ],
+  "places": [
+   {
+    "name": "Μαραθώνας",
+    "lon": 23.978,
+    "lat": 38.118,
+    "source": "OpenStreetMap node 13519528194 https://www.openstreetmap.org/node/13519528194 (Τύμβος Αθηναίων, historic=archaeological_site, 38.1179, 23.9783)"
+   },
+   {
+    "name": "Αθήνα",
+    "lon": 23.726,
+    "lat": 37.972,
+    "source": "OpenStreetMap relation 4423249 https://www.openstreetmap.org/relation/4423249 (Ακρόπολη)"
+   },
+   {
+    "name": "Ερέτρια",
+    "lon": 23.795,
+    "lat": 38.394,
+    "source": "OpenStreetMap relation 5280480 https://www.openstreetmap.org/relation/5280480 (Αρχαιολογικό Πάρκο Ερέτριας, 38.3995, 23.7942· οικισμός node 42174164)"
+   },
+   {
+    "name": "Σάμος",
+    "lon": 26.942,
+    "lat": 37.69,
+    "source": "OpenStreetMap node 275563675 https://www.openstreetmap.org/node/275563675 (Πυθαγόρειο, θέση της αρχαίας πόλης Σάμου)"
+   },
+   {
+    "name": "Νάξος",
+    "lon": 25.376,
+    "lat": 37.102,
+    "source": "OpenStreetMap node 1842979116 https://www.openstreetmap.org/node/1842979116 (Νάξος (Χώρα))"
+   },
+   {
+    "name": "Δήλος",
+    "lon": 25.268,
+    "lat": 37.397,
+    "source": "OpenStreetMap way 125611041 https://www.openstreetmap.org/way/125611041 (Δήλος, Ιερή Οδός)"
+   },
+   {
+    "name": "Κάρυστος",
+    "lon": 24.42,
+    "lat": 38.016,
+    "source": "OpenStreetMap node 269159981 https://www.openstreetmap.org/node/269159981"
+   },
+   {
+    "name": "Πλαταιές",
+    "lon": 23.272,
+    "lat": 38.218,
+    "source": "όπως στο screens.js· δεν ελέγχθηκε εδώ (ανήκει στο batch του plataea)· η πόλη των Πλαταιέων αναφέρεται μόνο μέσω «Πλαταιείς»"
+   }
+  ],
+  "claims": [
+   {
+    "fact": "Η εκστρατεία είναι το 490 π.Χ.",
+    "sources": [
+     "J. Lendering, «Marathon (490 BCE)», Livius.org https://www.livius.org/articles/battle/marathon-490-bce/",
+     "ΥΠΠΟ, έκθεση «Αποδεικνύοντας την Ιστορία: Θερμοπύλες–Σαλαμίνα», κεφ. «Η μάχη του Μαραθώνα» https://2500years.culture.gov.gr/en/chapters/i-machi-tou-marathona («early September 490 BC»)"
+    ]
+   },
+   {
+    "fact": "Αρχηγοί της περσικής εκστρατείας είναι ο Δάτις και ο Αρταφέρνης.",
+    "sources": [
+     "Ηρόδοτος 6.94–120 (μτφρ. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/6c*.html) (6.94)",
+     "J. Lendering, «Datis», Livius.org https://www.livius.org/articles/person/datis/"
+    ]
+   },
+   {
+    "fact": "Η εκστρατεία περνά το Αιγαίο με στόλο (από την Κιλικία, μέσω Σάμου, Νάξου, Δήλου).",
+    "sources": [
+     "Ηρόδοτος 6.94–120 (μτφρ. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/6c*.html) (6.95–97)",
+     "J. Rickard, «Siege of Carystus, 490 BC», HistoryOfWar.org https://www.historyofwar.org/articles/siege_carystus.html"
+    ]
+   },
+   {
+    "fact": "Οι Πέρσες κυριεύουν την Ερέτρια (προδοσία την έβδομη μέρα της πολιορκίας).",
+    "sources": [
+     "Ηρόδοτος 6.94–120 (μτφρ. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/6c*.html) (6.101)",
+     "J. Lendering, «Marathon (490 BCE)», Livius.org https://www.livius.org/articles/battle/marathon-490-bce/ («the town was betrayed on the seventh day»)· J. Lendering, «Datis», Livius.org https://www.livius.org/articles/person/datis/"
+    ]
+   },
+   {
+    "fact": "Ύστερα ο περσικός στρατός αποβιβάζεται στον Μαραθώνα, κοντά στην Αθήνα.",
+    "sources": [
+     "Ηρόδοτος 6.94–120 (μτφρ. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/6c*.html) (6.102)",
+     "J. Lendering, «Datis», Livius.org https://www.livius.org/articles/person/datis/ (περίπου 25 χλμ. από την Αθήνα)· J. Lendering, «Marathon (490 BCE)», Livius.org https://www.livius.org/articles/battle/marathon-490-bce/"
+    ]
+   },
+   {
+    "fact": "Με τους Αθηναίους πολεμούν οι Πλαταιείς.",
+    "sources": [
+     "Ηρόδοτος 6.94–120 (μτφρ. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/6c*.html) (6.108, 6.113)",
+     "J. Lendering, «Marathon (490 BCE)», Livius.org https://www.livius.org/articles/battle/marathon-490-bce/ («Plataea sent reinforcements»)· ΥΠΠΟ, έκθεση «Αποδεικνύοντας την Ιστορία: Θερμοπύλες–Σαλαμίνα», κεφ. «Η μάχη του Μαραθώνα» https://2500years.culture.gov.gr/en/chapters/i-machi-tou-marathona"
+    ]
+   },
+   {
+    "fact": "Οι Αθηναίοι είναι οπλίτες (βαριά οπλισμένοι πεζοί).",
+    "sources": [
+     "Ηρόδοτος 6.94–120 (μτφρ. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/6c*.html) (6.112)",
+     "J. Lendering, «Marathon (490 BCE)», Livius.org https://www.livius.org/articles/battle/marathon-490-bce/ («about 10,000 hoplites»)· J. Lendering, «Themistocles», Livius.org https://www.livius.org/articles/person/themistocles/ («heavily-armed infantry»)"
+    ]
+   },
+   {
+    "fact": "Ο στρατηγός Μιλτιάδης οδηγεί τη μάχη.",
+    "sources": [
+     "Ηρόδοτος 6.94–120 (μτφρ. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/6c*.html) (6.109–110: οι άλλοι στρατηγοί τού παραχωρούν τη διοίκηση)",
+     "ΥΠΠΟ, έκθεση «Αποδεικνύοντας την Ιστορία: Θερμοπύλες–Σαλαμίνα», κεφ. «Η μάχη του Μαραθώνα» https://2500years.culture.gov.gr/en/chapters/i-machi-tou-marathona («due to the Athenian general Miltiades and his ingenious stratagem»)· J. Lendering, «Marathon (490 BCE)», Livius.org https://www.livius.org/articles/battle/marathon-490-bce/"
+    ]
+   },
+   {
+    "fact": "Επιτίθενται τρέχοντας.",
+    "sources": [
+     "Ηρόδοτος 6.94–120 (μτφρ. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/6c*.html) (6.112: «οι πρώτοι Έλληνες… που επιτέθηκαν τρέχοντας»)",
+     "J. Lendering, «Marathon (490 BCE)», Livius.org https://www.livius.org/articles/battle/marathon-490-bce/ («the Athenians charged»… about two kilometers)"
+    ]
+   },
+   {
+    "fact": "Οι Αθηναίοι και οι Πλαταιείς νικούν.",
+    "sources": [
+     "Ηρόδοτος 6.94–120 (μτφρ. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/6c*.html) (6.113)",
+     "ΥΠΠΟ, έκθεση «Αποδεικνύοντας την Ιστορία: Θερμοπύλες–Σαλαμίνα», κεφ. «Η μάχη του Μαραθώνα» https://2500years.culture.gov.gr/en/chapters/i-machi-tou-marathona· J. Lendering, «Marathon (490 BCE)», Livius.org https://www.livius.org/articles/battle/marathon-490-bce/"
+    ]
+   },
+   {
+    "fact": "(trad) Η ιστορία του δρομέα από τον Μαραθώνα στην Αθήνα που αναγγέλλει τη νίκη εμφανίζεται σε μεταγενέστερους συγγραφείς (Πλούταρχος, Λουκιανός), όχι στον Ηρόδοτο.",
+    "sources": [
+     "Πλούταρχος, Ηθικά, Περί της Αθηναίων δόξης 3 (347C: Θέρσιππος ή Ευκλής)· Λουκιανός, Υπέρ του εν τη προσαγορεύσει πταίσματος 3 (Φιλιππίδης)",
+     "Wikipedia, «Pheidippides» (παραπέμπει σε S. G. Miller, Ancient Greek Athletics, 2006· Magill & Moose, The Ancient World, 2003) https://en.wikipedia.org/wiki/Pheidippides (Miller 2006: ο Ηρόδοτος δεν αναφέρει δρομέα Μαραθώνα–Αθήνας· Magill & Moose: «romantic invention»)"
+    ]
+   },
+   {
+    "fact": "(trad) Οι σύγχρονοι ιστορικοί αμφιβάλλουν για την ιστορία.",
+    "sources": [
+     "J. Lendering, «Marathon (490 BCE)», Livius.org https://www.livius.org/articles/battle/marathon-490-bce/ («a late invention»)",
+     "Wikipedia, «Pheidippides» (παραπέμπει σε S. G. Miller, Ancient Greek Athletics, 2006· Magill & Moose, The Ancient World, 2003) https://en.wikipedia.org/wiki/Pheidippides"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "fact": "Μέγεθος των στρατών (π.χ. 20.000–25.000 Πέρσες, 9.000–10.000 Αθηναίοι, 1.000 Πλαταιείς).",
+    "why": "οι σύγχρονες εκτιμήσεις διαφέρουν (18.000–100.000 για τους Πέρσες κατά Wikipedia)· κανόνας: όχι αριθμοί στρατών"
+   },
+   {
+    "fact": "Νεκροί: 192 Αθηναίοι, 6.400 Πέρσες.",
+    "why": "ο αριθμός των Περσών θεωρείται υπερβολή (Livius)· κανόνας για αριθμούς νεκρών"
+   },
+   {
+    "fact": "Ημερομηνία (12 Αυγούστου ή 10/12 Σεπτεμβρίου 490).",
+    "why": "οι πηγές διαφωνούν (Livius: 10 Σεπτ. ή 12 Αυγ.· ΥΠΠΟ: αρχές Σεπτ.)· μένει μόνο η χρονιά"
+   },
+   {
+    "fact": "Ο Φειδιππίδης τρέχει από την Αθήνα στη Σπάρτη να ζητήσει βοήθεια και οι Σπαρτιάτες φτάνουν μετά τη μάχη.",
+    "why": "έχει δύο πηγές (Ηρόδοτος 6.105–106, 6.120· Livius), αλλά το brief θέλει τον Φειδιππίδη μόνο ως παράδοση και δεν χωρά στις 3 προτάσεις· θα μπορούσε να μπει στο trad αντί του δρομέα Μαραθώνα–Αθήνας"
+   },
+   {
+    "fact": "Ο Ιππίας οδηγεί τους Πέρσες στον Μαραθώνα.",
+    "why": "έχει δύο πηγές (Ηρόδοτος 6.102, Livius) αλλά δεν χωρά· όχι απαραίτητο"
+   },
+   {
+    "fact": "Μετά τη μάχη ο περσικός στόλος πλέει γύρω από το Σούνιο προς το Φάληρο, οι Αθηναίοι γυρίζουν γρήγορα στην πόλη και οι Πέρσες φεύγουν για την Ασία.",
+    "why": "έχει δύο πηγές (Ηρόδοτος 6.115–116· ΥΠΠΟ· Livius) αλλά δεν χωρά στο κείμενο· θα μπορούσε να γίνει βέλος retreat Μαραθώνας–Σούνιο–Φάληρο"
+   }
+  ],
+  "merge_or_drop": null,
+  "issues": [
+   "Το βέλος του draft έχει το σημείο [24.3, 38.2] που δεν είναι τόπος των πηγών και δεν περνά από την Ερέτρια· προτείνω τη διαδρομή Σάμος–Νάξος–Δήλος–Κάρυστος–Ερέτρια–Μαραθώνας, όπως στα moves.",
+   "Η ευθεία Δήλος–Κάρυστος και Κάρυστος–Ερέτρια ίσως περνά πάνω από στεριά (Άνδρος, νότια Εύβοια) σε μεγάλη κλίμακα· αν χρειάζεται σημείο στη θάλασσα, να σημειωθεί ως «μόνο κατεύθυνση» (η Rickard λέει «sailed around the coast of Euboea»).",
+   "«Με στρατηγό τον Μιλτιάδη»: στον Ηρόδοτο υπάρχουν δέκα στρατηγοί και πολέμαρχος ο Καλλίμαχος (6.109–111)· ο Μιλτιάδης πείθει για τη μάχη και παίρνει τη διοίκηση της ημέρας. Το ΥΠΠΟ και ο Livius τού αποδίδουν τη νίκη, όπως και τα σχολικά βιβλία.",
+   "Λέξη oplitis: το κείμενο τώρα λέει «οπλίτες», ώστε η λέξη να φαίνεται.",
+   "Τα places του screens.js για το marathon έχουν naxos και samos αλλά όχι δήλο και κάρυστο· αν μπει το νέο βέλος, χρειάζονται dilos και ένα νέο place karystos [24.42, 38.016].",
+   "Δεν μπόρεσα να διαβάσω το σχολικό Δ′ Δημοτικού (βλ. ionia)."
+  ]
+ },
+ {
+  "id": "fleet",
+  "title": "Ο στόλος του Θεμιστοκλή",
+  "year": "483–482 π.Χ.",
+  "text": "Τα μεταλλεία του Λαυρίου δίνουν στους Αθηναίους πολύ ασήμι. Ο Θεμιστοκλής τούς πείθει να μη μοιράσουν τα χρήματα, αλλά να φτιάξουν τριήρεις. Με αυτά τα πλοία οι Αθηναίοι πολεμούν αργότερα στη Σαλαμίνα.",
+  "word": "triiris",
+  "trad": null,
+  "moves": [],
+  "places": [
+   {
+    "name": "Λαύριο",
+    "lon": 24.055,
+    "lat": 37.714,
+    "source": "OpenStreetMap node 26737917 https://www.openstreetmap.org/node/26737917 (Λαύριο, σύγχρονη πόλη· τα αρχαία μεταλλεία είναι στη γύρω Λαυρεωτική)"
+   },
+   {
+    "name": "Αθήνα",
+    "lon": 23.726,
+    "lat": 37.972,
+    "source": "OpenStreetMap relation 4423249 https://www.openstreetmap.org/relation/4423249 (Ακρόπολη)"
+   },
+   {
+    "name": "Σαλαμίνα",
+    "lon": 23.508,
+    "lat": 37.938,
+    "source": "OpenStreetMap relation 957707 https://www.openstreetmap.org/relation/957707 (νησί Σαλαμίνα· η ναυμαχία είναι στα στενά ανατολικά, γύρω στο [23.55, 37.95] του screens.js)"
+   }
+  ],
+  "claims": [
+   {
+    "fact": "Το 483/482 π.Χ. βρίσκεται πλούσια φλέβα ασημιού στο Λαύριο.",
+    "sources": [
+     "J. Lendering, «Themistocles», Livius.org https://www.livius.org/articles/person/themistocles/ («In the year 483/482, a vein of silver was discovered near Laurion»)",
+     "ΥΠΠΟ, έκθεση «Αποδεικνύοντας την Ιστορία: Θερμοπύλες–Σαλαμίνα», κεφ. «Η γέννηση της ναυτικής δύναμης» https://2500years.culture.gov.gr/chapters/i-gennisi-tis-nautikis-dinamis (αγγλ. /en/chapters/…) («In 483/2 BC, in the region of Lavrion was discovered a rich vein of silver»)"
+    ]
+   },
+   {
+    "fact": "Τα μεταλλεία του Λαυρίου φέρνουν πολλά χρήματα (ασήμι) στην Αθήνα.",
+    "sources": [
+     "Ηρόδοτος 7.144 (μτφρ. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7c*.html) (τα χρήματα από τα μεταλλεία του Λαυρίου)",
+     "Πλούταρχος, Θεμιστοκλής 4.1–3 (μτφρ. B. Perrin, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Themistocles*.html) (4.1)· ΥΠΠΟ, έκθεση «Αποδεικνύοντας την Ιστορία: Θερμοπύλες–Σαλαμίνα», κεφ. «Η γέννηση της ναυτικής δύναμης» https://2500years.culture.gov.gr/chapters/i-gennisi-tis-nautikis-dinamis (αγγλ. /en/chapters/…)"
+    ]
+   },
+   {
+    "fact": "Τα χρήματα επρόκειτο να μοιραστούν στους πολίτες· ο Θεμιστοκλής τους πείθει να μην τα μοιράσουν.",
+    "sources": [
+     "Ηρόδοτος 7.144 (μτφρ. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7c*.html) (δέκα δραχμές στον καθένα)",
+     "Πλούταρχος, Θεμιστοκλής 4.1–3 (μτφρ. B. Perrin, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Themistocles*.html) (4.1)· J. Lendering, «Themistocles», Livius.org https://www.livius.org/articles/person/themistocles/ («Themistocles, however, proposed to use the money to build warships»)"
+    ]
+   },
+   {
+    "fact": "Με τα χρήματα φτιάχνουν τριήρεις (πολεμικά πλοία).",
+    "sources": [
+     "Ηρόδοτος 7.144 (μτφρ. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7c*.html)· Πλούταρχος, Θεμιστοκλής 4.1–3 (μτφρ. B. Perrin, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Themistocles*.html) (4.1–2)",
+     "ΥΠΠΟ, έκθεση «Αποδεικνύοντας την Ιστορία: Θερμοπύλες–Σαλαμίνα», κεφ. «Η γέννηση της ναυτικής δύναμης» https://2500years.culture.gov.gr/chapters/i-gennisi-tis-nautikis-dinamis (αγγλ. /en/chapters/…) (ο ναυτικός νόμος· «In 480 BC… Athens with 200 ships was the largest naval power of Greece»)· J. Lendering, «Themistocles», Livius.org https://www.livius.org/articles/person/themistocles/"
+    ]
+   },
+   {
+    "fact": "Τα πλοία αυτά πολεμούν αργότερα στη Σαλαμίνα (480 π.Χ.).",
+    "sources": [
+     "Πλούταρχος, Θεμιστοκλής 4.1–3 (μτφρ. B. Perrin, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Themistocles*.html) (4.2: με αυτές τις τριήρεις πολέμησαν στη Σαλαμίνα)· Ηρόδοτος 7.144 (μτφρ. Godley, LacusCurtius https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7c*.html) (χρησιμοποιήθηκαν όταν η Ελλάδα τα χρειάστηκε)",
+     "ΥΠΠΟ, έκθεση «Αποδεικνύοντας την Ιστορία: Θερμοπύλες–Σαλαμίνα», κεφ. «Η γέννηση της ναυτικής δύναμης» https://2500years.culture.gov.gr/chapters/i-gennisi-tis-nautikis-dinamis (αγγλ. /en/chapters/…) («the treasure of the land of Lavrion contributed decisively to the victory of the Greek fleet in Salamis»)"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "fact": "Αριθμός των πλοίων (200 ή 100).",
+    "why": "οι αρχαίες πηγές διαφωνούν (Ηρόδοτος 7.144: 200· Πλούταρχος 4.2: 100)· κανόνας: όχι αριθμοί στόλων"
+   },
+   {
+    "fact": "Η αφορμή είναι ο πόλεμος με την Αίγινα, όχι οι Πέρσες.",
+    "why": "επιβεβαιώνεται (Ηρόδοτος 7.144, Πλούταρχος 4.1–2, Livius) αλλά δεν χωρά στις 3 προτάσεις· καλή ιδέα για ερώτηση ή για τον δάσκαλο"
+   },
+   {
+    "fact": "Ο Θεμιστοκλής δανείζει ένα τάλαντο σε καθέναν από 100 πλούσιους πολίτες για να ναυπηγήσουν πλοία.",
+    "why": "μόνο ΥΠΠΟ και Αριστοτέλης, Αθηναίων Πολιτεία 22.7 (το δεύτερο δεν διαβάστηκε εδώ)· περιττή λεπτομέρεια"
+   },
+   {
+    "fact": "Μία ξαφνική ανακάλυψη του 483.",
+    "why": "σύμφωνα με σύνοψη αναζήτησης η Britannica θεωρεί αβέβαιο αν ήταν μία ξαφνική εύρεση ή συσσωρευμένα έσοδα (η σελίδα δεν άνοιξε, 403)· γι' αυτό το κείμενο λέει «δίνουν πολύ ασήμι» και όχι «βρίσκουν»"
+   }
+  ],
+  "merge_or_drop": null,
+  "issues": [
+   "Το 483–482 π.Χ. αντιστοιχεί στο αθηναϊκό έτος 483/2 (Livius, ΥΠΠΟ)· είναι σωστό ως εύρος.",
+   "Το κείμενο αναφέρει τη Σαλαμίνα· το screen έχει places: ['athina']· ίσως να προστεθεί και salamina (ή να μείνει, αφού η Σαλαμίνα έχει δική της κάρτα).",
+   "Η view [23.85, 37.85, 1.3] δείχνει Λαύριο και Αθήνα· η Σαλαμίνα (23.5) είναι ίσως στο άκρο.",
+   "Δεν μπόρεσα να διαβάσω το σχολικό Δ′ Δημοτικού (βλ. ionia)."
+  ]
+ }
+]

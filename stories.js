@@ -2,8 +2,25 @@
 // lon/lat: where the story's point sits on the home map (same box as assets/greece.svg).
 // label: the big name on the card (a year or a short name).
 // prefetch: the story's own files, fetched ahead so the story draws as soon as the dive lands.
-// from/to: the years of the story, for the timeline at the bottom of the home page.
+// from/to: the years of the story, for the timeline at the bottom of the home page (negative: π.Χ.).
+// kids: a story for primary school (the «Για παιδιά» badge).
 const STORIES = [
+  {
+    id: 'persikoi',
+    label: '480 π.Χ.',
+    path: 'persikoi/',
+    title: 'Οι Περσικοί Πόλεμοι',
+    years: '499–479 π.Χ.',
+    from: -499,
+    to: -479,
+    where: 'Αθήνα, Αιγαίο, Μικρά Ασία',
+    kids: true,
+    blurb: 'Για την τάξη: από την επανάσταση των Ιώνων στη Σαλαμίνα και στις Πλαταιές, με εικόνες, βίντεο και κουίζ.',
+    facts: ['9 γεγονότα', '3 βίντεο', '5 ερωτήσεις'],
+    lon: 23.97,
+    lat: 38.15,
+    prefetch: ['../kids/kids.css', '../kids/map.js', '../kids/geo.js', '../kids/nav.js', '../kids/kids.js', 'data/screens.js']
+  },
   {
     id: '1821',
     label: '1821',
