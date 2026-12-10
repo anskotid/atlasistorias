@@ -829,23 +829,23 @@ Dates are Julian, as taught in Greek schools (13 days behind the Gregorian in 19
 
 ## Κινήσεις
 
-Added 10 December 2026. The arrows and threads on the map (`moves` and `thread` in `data/events.js`). Each line runs only through places the card names, or in a direction it states. Those facts carry the card's two sources in the tables above. Points marked *direction* are not named places: they only show where a line comes from or where it heads, and the line is drawn approximately.
+Added 10 December 2026. The arrows and threads on the map (`moves` and `thread` in `data/events.js`). Each line runs only through places the card names, or in a direction it states. Those facts carry the card's two sources in the tables above. Points marked *direction* are not named places: the card states only a direction. On the map the line fades out towards them, and the legend says the lines are approximate. `tools/check_story.mjs` checks that each row marks as many *direction* points as the event has `"dir"` points in `data/events.js`.
 
 Threads: `main` (the Army of Thessaly, then the army under Constantine in 1913): `sarantaporo`, `giannitsa`, `thessaloniki`, `epithesi`, `kilkis`, `kresna`. `epirus` (the Army of Epirus): `epirus1912`, `bizani`. `fleet` (the fleet under Kountouriotis, based at Moudros): `limnos1912`, `aigaio`, `elli`, `limnos1913`.
 
 | Event | Moves | Card facts used |
 |---|---|---|
-| `sarantaporo` | Greek army: the border (*direction*) → Elassona → Sarantaporo. Ottoman retreat: Sarantaporo → Servia | crosses the border on 5 October, takes Elassona; Ottomans retreat towards Servia |
-| `loule` | Bulgarian army: the border (*direction*) → Kirk Kilisse (Lozengrad) → Lule Burgas → Chatalja | the victories at Kirk Kilisse and Lule Burgas, the advance to the Chatalja lines |
+| `sarantaporo` | Greek army: from the border (*direction*) → Elassona → Sarantaporo. Ottoman retreat: Sarantaporo → Servia | crosses the border on 5 October, takes Elassona; Ottomans retreat towards Servia |
+| `loule` | Bulgarian army: from the border (*direction*) → Kirk Kilisse (Lozengrad) → Lule Burgas → Chatalja | the victories at Kirk Kilisse and Lule Burgas, the advance to the Chatalja lines |
 | `koumanovo` | Serbian army: from the north (*direction*) → Kumanovo → Skopje → Bitola | advances south, wins at Kumanovo, enters Skopje and Bitola |
 | `giannitsa` | Ottoman retreat: Giannitsa → the Axios | the Ottomans leave the town and retreat to the Axios |
-| `epirus1912` | Army of Epirus: the Arta border (*direction*) → Nikopolis → Preveza; in November: the Arta border → Pente Pigadia → before Bizani | battle at Nikopolis, entry into Preveza; Pente Pigadia; advance on Ioannina stopped at Bizani |
-| `sorovits` | 5th Division: Kozani → Sorovits → towards Monastir (*direction*); retreat: Sorovits → Kozani; November–December: Sorovits → Florina → Kastoria → Korytsa | reaches Sorovits on 18 October and moves north to Monastir; flees to Kozani; Florina, Kastoria, Korytsa (7 December). Kozani as the start: the army took it after Sarantaporo (card `sarantaporo`) |
+| `epirus1912` | Army of Epirus: from the border at Arta (*direction*) → Nikopolis → Preveza; in November: from the border (*direction*) → Pente Pigadia → before Bizani | battle at Nikopolis, entry into Preveza; Pente Pigadia; advance on Ioannina stopped at Bizani |
+| `sorovits` | 5th Division: Kozani → Sorovits → towards Monastir (*direction*); retreat: Sorovits → Kozani; November–December: Florina → Kastoria → Korytsa | reaches Sorovits on 18 October and moves north towards Monastir; flees to Kozani; Florina, Kastoria, Korytsa (7 December). Kozani as the start: the army took it after Sarantaporo (card `sarantaporo`). The November line no longer runs through Sorovits: the card does not give the route |
 | `thessaloniki` | Greek army: the Axios → Thessaloniki. Bulgarian division: from the east (*direction*) → Thessaloniki | crosses the Axios; a Bulgarian army comes down from the east |
 | `aigaio` | Fleet: Moudros → Lesvos; Moudros → Chios | after Lemnos the fleet turns to Lesvos and Chios. Moudros as the start: the fleet's base (card `limnos1912`) |
 | `elli` | Fleet: Moudros → off the Dardanelles. Ottoman retreat: back into the Straits | the fleet patrols outside the Dardanelles; the Ottoman ships return to the Straits. Moudros: the base |
 | `limnos1913` | Fleet: Moudros → off Lemnos → pursuit to the Straits. Ottoman retreat to the Dardanelles | sails from Moudros, meets the Ottomans near Lemnos, the «Αβέρωφ» chases them to the Straits |
-| `bizani` | Main attack from the west; diversion from the east (both *direction*, drawn around Bizani) | diversion in the east, main attack from the west, going round Bizani |
-| `kilkis` | Greek army: Thessaloniki → Kilkis; Thessaloniki → Lachanas. Bulgarian retreat: north (*direction*) | the line Kilkis–Lachanas north of Thessaloniki; the Bulgarians retreat north |
-| `kresna` | Greek army: Kilkis → the Strymon valley → the Kresna gorge → near Ano Tzoumaya. Romanian army: the Danube (*direction*) → near Sofia. Ottoman army: from the east (*direction*) → Adrianople | the advance up the Strymon, through Kresna to near Ano Tzoumaya; Romania reaches near Sofia; the Ottomans retake Adrianople |
+| `bizani` | Two short arrows only: the main attack from the west (*direction*), the diversion from the east (*direction*). No route is drawn | diversion in the east, main attack from the west, going round Bizani |
+| `kilkis` | Greek army: Thessaloniki → Kilkis; Thessaloniki → Lachanas. Bulgarian retreat: Kilkis → north (*direction*) | the line Kilkis–Lachanas north of Thessaloniki; the Bulgarians retreat north. The point for Lachanas still needs a checked source |
+| `kresna` | Greek army: Kilkis → the Strymon valley → the Kresna gorge → near Ano Tzoumaya. Romanian army: from the north (*direction*) → near Sofia. Ottoman army: from the east (*direction*) → Adrianople | the advance up the Strymon, through Kresna to near Ano Tzoumaya; Romania reaches near Sofia; the Ottomans retake Adrianople |
 | `limnos1912`, `epithesi` | thread only | |

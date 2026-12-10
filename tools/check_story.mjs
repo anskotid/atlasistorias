@@ -64,6 +64,11 @@ for (const e of D.EVENTS) {
     for (const [lon, lat] of m.via || []) if (lon < D.LON0 || lon > D.LON1 || lat < D.LAT0 || lat > D.LAT1) fail(`${tag} move ${k} point ${lon},${lat} outside the map frame`);
     if (strings(m).some(s => s.includes('—'))) fail(`${tag} move ${k} em dash`);
   }
+  // a point [lon, lat, 'dir'] is a direction, not a named place: its row in «Κινήσεις» marks it *direction*
+  const dirs = (e.moves || []).flatMap(m => m.via || []).filter(p => p[2] !== undefined && (p[2] !== 'dir' ? fail(`${tag} point marker ${p[2]} is not 'dir'`) : true)).length;
+  const row = movesMd.split('\n').find(l => l.startsWith('| `' + e.id + '`'));
+  const marked = row ? (row.match(/\*direction\*/g) || []).length : 0;
+  if (row && marked !== dirs) fail(`${tag} ${dirs} direction points in the data, ${marked} marked *direction* in its «Κινήσεις» row`);
   if ((e.moves || e.thread) && !movesMd.includes('`' + e.id + '`')) fail(`${tag} moves or thread not recorded in the «Κινήσεις» section of ${docs}/cards.md`);
 }
 for (const [k, t] of Object.entries(D.THREADS)) if (!D.OWNER[t.who]) fail(`thread ${k}: who ${t.who} not in OWNER`);
