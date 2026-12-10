@@ -35,9 +35,8 @@
   *{box-sizing:border-box;min-width:0}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-  #world{position:fixed;inset:0;overflow:hidden;background:radial-gradient(120% 90% at 60% 55%,#10243a 0,#0a1524 45%,#060a11 80%)}
-  #stage{position:absolute;left:0;top:0;transform-origin:0 0;
-    -webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%)}
+  #world{position:fixed;inset:0;overflow:hidden;background:#060a11} /* the colour the map's edges fade to (see edgeFade) */
+  #stage{position:absolute;left:0;top:0;transform-origin:0 0;}
   #over{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
   #over .hit{pointer-events:auto;cursor:pointer}
   #over .fort{pointer-events:auto;cursor:help}
@@ -62,7 +61,7 @@
   .yr .n{font-family:'Noto Serif Display',serif;font-size:clamp(80px,11vw,140px);font-weight:700;line-height:.9;color:transparent;-webkit-text-stroke:1.2px rgba(255,255,255,.55);letter-spacing:-.02em}
   .yr .s{font-family:'Noto Serif Display',serif;font-style:italic;font-size:24px;color:var(--gold);margin-top:8px}
   .step{min-height:95vh;display:flex;align-items:center}
-  .card{width:100%;background:var(--glass);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid var(--edge);border-radius:20px;padding:22px 24px 20px;
+  .card{width:100%;background:rgba(12,17,27,.86);border:1px solid var(--edge);border-radius:20px;padding:22px 24px 20px;
     box-shadow:0 30px 80px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.06);opacity:.25;transform:translateY(24px) scale(.98);transition:opacity .6s,transform .6s}
   .step.on .card{opacity:1;transform:none}
   .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px;color:var(--mut)}
@@ -85,9 +84,9 @@
   .year .v.tick{animation:tick .7s cubic-bezier(.2,.8,.2,1)}
   @keyframes tick{from{opacity:0;transform:translateY(18px);filter:blur(6px)}}
   .year .l{font-size:13px;color:var(--mut);margin-top:2px}
-  .rail{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);width:min(760px,calc(100% - 32px));z-index:3;background:rgba(10,15,24,.6);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--edge);border-radius:999px;padding:10px 22px}
+  .rail{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);width:min(760px,calc(100% - 32px));z-index:3;background:rgba(10,15,24,.86);border:1px solid var(--edge);border-radius:999px;padding:10px 22px}
   .rail svg{display:block;width:100%;height:26px;overflow:visible}
-  .legend{position:fixed;right:clamp(16px,3vw,40px);bottom:84px;z-index:3;font-size:12.5px;color:#c9d3dc;background:rgba(10,15,24,.55);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--edge);border-radius:14px;padding:10px 14px;max-width:270px}
+  .legend{position:fixed;right:clamp(16px,3vw,40px);bottom:84px;z-index:3;font-size:12.5px;color:#c9d3dc;background:rgba(10,15,24,.86);border:1px solid var(--edge);border-radius:14px;padding:10px 14px;max-width:270px}
   .legend div{display:flex;align-items:center;gap:8px;margin:3px 0}
   .legend i{width:11px;height:11px;border-radius:3px;flex:none}
   .legend .note{display:block;color:var(--mut);font-size:11.5px;margin-top:6px;line-height:1.4}
@@ -107,13 +106,13 @@
     .legend:not(.open):not(:hover):not(:focus-visible) .sh{display:inline}
     .legend:not(.open):not(:hover):not(:focus-visible) .more{display:block;color:var(--mut);font-size:11px;margin-top:4px}
   }
-  .inset{position:fixed;right:clamp(16px,3vw,40px);top:150px;z-index:3;background:rgba(10,15,24,.7);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--edge);border-radius:16px;padding:10px 12px;opacity:0;transform:translateY(-8px);transition:.5s;pointer-events:none}
+  .inset{position:fixed;right:clamp(16px,3vw,40px);top:150px;z-index:3;background:rgba(10,15,24,.88);border:1px solid var(--edge);border-radius:16px;padding:10px 12px;opacity:0;transform:translateY(-8px);transition:.5s;pointer-events:none}
   .inset.show{opacity:1;transform:none}
   .inset .t{font-size:12px;font-weight:600;color:var(--mut);margin-bottom:6px}
   .chip{position:fixed;left:58%;top:46%;z-index:3;font-size:14px;padding:8px 14px;border-radius:999px;background:rgba(10,15,24,.75);border:1px solid var(--edge);opacity:0;transition:.5s;pointer-events:none}
   .chip.show{opacity:1}
   /* home link, and the way in from the home page's dive */
-  .home{position:fixed;left:clamp(16px,4vw,56px);top:18px;z-index:5;display:inline-flex;align-items:center;height:38px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(10,15,24,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:var(--ink);font:500 13.5px Inter,sans-serif;text-decoration:none;width:max-content;transition:background .2s}
+  .home{position:fixed;left:clamp(16px,4vw,56px);top:18px;z-index:5;display:inline-flex;align-items:center;height:38px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(10,15,24,.88);color:var(--ink);font:500 13.5px Inter,sans-serif;text-decoration:none;width:max-content;transition:background .2s}
   .home img{margin:0 8px 0 6px}
   .home:hover{background:rgba(30,40,56,.9)}
   .home:focus-visible{outline:2px solid #fff;outline-offset:3px}
@@ -253,6 +252,10 @@ const reliefImg = el('image', {x: 0, y: 0, width: W, height: H, preserveAspectRa
 const landFallback = el('path', {d: allLand, fill: '#2a2f33'}, stage);
 el('path', {d: allLand, fill: 'none', stroke: 'rgba(200,230,255,.55)', 'stroke-width': .45}, stage);
 const terrG = el('g', {}, stage), moveG = el('g', {}, stage);
+// the sheet's edges fade into the night: a frame drawn over the map, not a CSS mask on it, which on a slow graphics chip costs a repaint of the whole tilted map every frame
+{ const g = el('radialGradient', {id: 'edgeFade', cx: .5, cy: .5, r: .5}, defs);
+  el('stop', {offset: .72, 'stop-color': '#060a11', 'stop-opacity': 0}, g); el('stop', {offset: 1, 'stop-color': '#060a11'}, g);
+  el('rect', {x: 0, y: 0, width: W, height: H, fill: 'url(#edgeFade)', 'pointer-events': 'none'}, stage); }
 
 // ---------- relief: height field + hillshade, painted once ----------
 // reliefPaint uses nothing outside its arguments, so it can run in a worker and keep the page responsive.
