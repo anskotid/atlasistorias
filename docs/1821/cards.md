@@ -599,3 +599,20 @@ Left out (one source, or sources disagree):
 
 - Το πλοίο HMS Madagascar (Wikipedia μόνο)
 - Η μεταφορά της πρωτεύουσας στην Αθήνα (Δεκ. 1834, [Γ′], [ΣΤ′]): εκτός θέματος της κάρτας
+
+## Κινήσεις
+
+Added 10 December 2026. The arrows and threads on the map (`moves` and `thread` in `data/events.js`). Each line runs only through places the card names, or in a direction it states. Those facts carry the card's sources in the tables above. Points marked *direction* are not named places, and every line is drawn approximately.
+
+Threads: `kolokotronis` (the battles led by Kolokotronis): `valtetsi`, `tripolitsa`, `dervenakia`. `ibrahim` (Ibrahim's campaign, to the end of his fleet): `ibrahim`, `maniaki`, `mesolongi`, `navarino`.
+
+| Event | Moves | Card facts used |
+|---|---|---|
+| `valtetsi` | Ottoman attack: Tripolitsa → Valtetsi; retreat back to Tripolitsa | the kehaya attacks Valtetsi from Tripolitsa; the Ottomans retreat on 13 May |
+| `dervenakia` | Dramali's army: Lamia → Thebes → the Isthmus → Corinth → Argos; retreat: Argos → Dervenakia | the route drawn since the first version; see `sources.md`: it still has only one source beyond the card facts (invasion, Argos, the turn back to Corinth through Dervenakia) |
+| `ibrahim` | Egyptian fleet: from the sea (*direction*) → Methoni | Ibrahim lands an Egyptian army at Methoni |
+| `maniaki` | Ibrahim's army: Methoni → Niokastro → Maniaki | the fall of Niokastro; Ibrahim moves on Messinia and fights at Maniaki |
+| `mesolongi` | The Exodus: Mesolongi → out through the lines (*direction*) | the night sortie through the enemy lines |
+| `navarino` | Allied fleet: from the open sea (*direction*) → into the bay of Navarino | the allied fleet enters the bay |
+| `petra` | Ottoman withdrawal: Thebes → Petra | the Ottomans of Attica and Boeotia withdraw; Ypsilantis closes the pass of Petra, between Thebes and Livadeia |
+| `tripolitsa` | thread only | |

@@ -13,7 +13,7 @@ const missing = files.filter(f => !fs.existsSync(path.join(dir, f)));
 if (missing.length) { console.log(`FAIL missing ${missing.join(', ')}`); process.exit(1); }
 // top-level const is not a property of the context, so return what we need from the script itself
 const src = files.map(read).join('\n;\n') + `\n;({EVENTS, FORTS, OWNER, PHASES, REGION_SHAPES, REGION_ISLES: typeof REGION_ISLES === 'undefined' ? {} : REGION_ISLES,
-  ISLE: typeof ISLE === 'undefined' ? {} : ISLE, LON0, LON1, LAT0, LAT1, parseDate})`;
+  ISLE: typeof ISLE === 'undefined' ? {} : ISLE, THREADS: typeof THREADS === 'undefined' ? {} : THREADS, LON0, LON1, LAT0, LAT1, parseDate})`;
 const D = vm.runInNewContext(src, {console});
 const html = read('index.html');
 const col = html.match(/const COL = \{([^}]*)\}/);
@@ -50,6 +50,23 @@ for (const e of D.EVENTS) {
   if (!cardsMd.includes(e.id)) fail(`${tag} not in ${docs}/cards.md`);
   if (!sourcesMd.includes(e.id)) fail(`${tag} not in ${docs}/sources.md`);
 }
+
+// moves and threads (docs/new-story.md, section 5): known sides and kinds, inside the frame, recorded in the «Κινήσεις» section of cards.md
+const KINDS = ['army', 'fleet', 'retreat', 'flight'];
+const movesMd = cardsMd.split('## Κινήσεις')[1] || '';
+for (const e of D.EVENTS) {
+  const tag = `event ${e.id}:`;
+  if (e.thread && !D.THREADS[e.thread]) fail(`${tag} thread ${e.thread} not in THREADS`);
+  for (const [k, m] of (e.moves || []).entries()) {
+    if (!(m.who && D.OWNER[m.who]) && !(m.col && m.whoLabel)) fail(`${tag} move ${k} needs who (in OWNER) or col and whoLabel`);
+    if (!KINDS.includes(m.kind)) fail(`${tag} move ${k} kind ${m.kind} not one of ${KINDS.join(', ')}`);
+    if (!Array.isArray(m.via) || m.via.length < 2) fail(`${tag} move ${k} needs at least two points`);
+    for (const [lon, lat] of m.via || []) if (lon < D.LON0 || lon > D.LON1 || lat < D.LAT0 || lat > D.LAT1) fail(`${tag} move ${k} point ${lon},${lat} outside the map frame`);
+    if (strings(m).some(s => s.includes('—'))) fail(`${tag} move ${k} em dash`);
+  }
+  if ((e.moves || e.thread) && !movesMd.includes('`' + e.id + '`')) fail(`${tag} moves or thread not recorded in the «Κινήσεις» section of ${docs}/cards.md`);
+}
+for (const [k, t] of Object.entries(D.THREADS)) if (!D.OWNER[t.who]) fail(`thread ${k}: who ${t.who} not in OWNER`);
 
 for (const f of D.FORTS) {
   if (!D.OWNER[f.start]) fail(`fort ${f.name}: start owner ${f.start} not in OWNER`);

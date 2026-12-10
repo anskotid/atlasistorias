@@ -95,6 +95,17 @@
   .legend .lt{display:block;font-weight:600;color:#eef2f6;margin:0 0 6px}
   .legend .fh{display:block;margin-top:8px;font-weight:600;color:#eef2f6}
   .legend .more,.legend .sh{display:none}
+  .legend .mh{display:block;margin-top:8px;font-weight:600;color:#eef2f6}
+  .legend .lm{display:block}
+  .legend .lm div{margin:2px 0}
+  /* desktop: closed, the legend shows the sides in one row and what the card draws on the map; hover, focus or a click opens it */
+  @media(min-width:821px){
+    .legend{cursor:pointer}
+    .legend:not(.open):not(:hover):not(:focus-visible) .lr{display:flex;flex-wrap:wrap;gap:0 12px}
+    .legend:not(.open):not(:hover):not(:focus-visible) :is(.lf,.fh,.note,.lr>div:has(>.sh)>.lg){display:none}
+    .legend:not(.open):not(:hover):not(:focus-visible) .sh{display:inline}
+    .legend:not(.open):not(:hover):not(:focus-visible) .more{display:block;color:var(--mut);font-size:11px;margin-top:4px}
+  }
   .inset{position:fixed;right:clamp(16px,3vw,40px);top:150px;z-index:3;background:rgba(10,15,24,.7);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--edge);border-radius:16px;padding:10px 12px;opacity:0;transform:translateY(-8px);transition:.5s;pointer-events:none}
   .inset.show{opacity:1;transform:none}
   .inset .t{font-size:12px;font-weight:600;color:var(--mut);margin-bottom:6px}
@@ -146,7 +157,7 @@
     .legend i{width:9px;height:9px}
     .legend .fh,.legend .note{display:none}
     .legend .more{display:block;color:var(--mut);font-size:10.5px;margin-top:2px}
-    .legend:not(.open) .lf,.legend:not(.open) div:has(.sh) .lg{display:none}
+    .legend:not(.open) .lf,.legend:not(.open) .lr>div:has(>.sh)>.lg{display:none}
     .legend:not(.open) .sh{display:inline}
     .legend.open .fh,.legend.open .note{display:block}
     .legend.open .more{display:none}
@@ -230,8 +241,7 @@ defs.innerHTML = `<clipPath id="landclip"><path d="${allLand}"/></clipPath><clip
   <radialGradient id="seaG" cx="55%" cy="55%" r="70%"><stop offset="0" stop-color="#14304a"/><stop offset=".6" stop-color="#0c1d30"/><stop offset="1" stop-color="#08111d"/></radialGradient>
   <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
-  <filter id="zone" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5"/></filter>
-  <linearGradient id="routeG" x1="0" x2="1"><stop offset="0" stop-color="#ff5a4e" stop-opacity=".2"/><stop offset="1" stop-color="#ffb199"/></linearGradient>`;
+  <filter id="zone" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5"/></filter>`;
 el('rect', {x: -W, y: -H, width: W * 3, height: H * 3, fill: 'url(#seaG)'}, stage);
 // graticule
 let gr = ''; for (let lo = 20; lo <= 29; lo++) { const [x] = P(lo, 0); gr += `M${x},0V${H}`; } for (let la = 35; la <= 41; la++) { const [, y] = P(0, la); gr += `M0,${y}H${W}`; }
@@ -241,7 +251,7 @@ el('path', {d: gr, stroke: 'rgba(140,190,255,.07)', 'stroke-width': .4}, stage);
 const reliefImg = el('image', {x: 0, y: 0, width: W, height: H, preserveAspectRatio: 'none', class: 'relief'}, stage);
 const landFallback = el('path', {d: allLand, fill: '#2a2f33'}, stage);
 el('path', {d: allLand, fill: 'none', stroke: 'rgba(200,230,255,.55)', 'stroke-width': .45}, stage);
-const terrG = el('g', {}, stage), routeG = el('g', {}, stage);
+const terrG = el('g', {}, stage), moveG = el('g', {}, stage);
 
 // ---------- relief: height field + hillshade, painted once ----------
 // reliefPaint uses nothing outside its arguments, so it can run in a worker and keep the page responsive.
@@ -369,20 +379,93 @@ function drawTerritory(year) {
   el('path', {d: ion, fill: 'rgba(220,230,240,.14)'}, g);
   rows += row('#9aa7b4', 'Ιόνια νησιά (βρετανική προστασία)', false, 'Ιόνια νησιά');
   const forts = Object.values(OWNER).map(o => `<div><svg width="12" height="12" viewBox="-7 -7 14 14" style="flex:none"><path d="${FORT_ICON}" fill="${o.col}"/></svg>${o.label}</div>`).join('');
-  document.getElementById('legend').innerHTML = `${title}<div class="lr">${rows}</div><span class="fh">Κάστρα και πόλεις-κλειδιά</span><div class="lr lf">${forts}</div><span class="note">${note}</span><span class="more">Πατήστε για περισσότερα</span>`;
+  legendBase = `${title}<div class="lr">${rows}</div><span class="fh">Κάστρα και πόλεις-κλειδιά</span><div class="lr lf">${forts}</div><!--mv--><span class="note">${note}</span><span class="more">Περισσότερα</span>`; renderLegend(cur);
 }
 
-// ---------- route (animated) ----------
-function drawRoute(e) {
-  routeG.innerHTML = '';
-  if (!e || !e.route) return;
-  const d = 'M' + e.route.map(p => P(...p).join(',')).join('L'), dr = 'M' + e.retreat.map(p => P(...p).join(',')).join('L');
-  el('path', {d, fill: 'none', stroke: '#ff5a4e', 'stroke-width': 4, opacity: .35, filter: 'url(#soft)'}, routeG);
-  const p = el('path', {d, fill: 'none', stroke: 'url(#routeG)', 'stroke-width': 1.6, 'stroke-linecap': 'round', class: 'draw'}, routeG);
-  el('path', {d: dr, fill: 'none', stroke: '#ffd38a', 'stroke-width': 1, 'stroke-dasharray': '2 3'}, routeG);
-  const len = p.getTotalLength(); p.style.strokeDasharray = len; p.style.strokeDashoffset = reduce ? 0 : len;
-  requestAnimationFrame(() => requestAnimationFrame(() => p.style.strokeDashoffset = 0));
-  for (const q of e.route.slice(0, -1)) { const [x, y] = P(...q); el('circle', {cx: x, cy: y, r: 1.4, fill: '#ffb199'}, routeG); }
+// ---------- moves and threads ----------
+// moves: armies, fleets, retreats and people fleeing, drawn as arrows that unroll on the map, in the colour of their side.
+// thread: the events of one army or fleet, joined in order by a faint dotted line up to the card being read.
+const KIND = {
+  army: {w: 2.2, dash: '', lbl: 'προέλαση'},
+  fleet: {w: 1.8, dash: '4 2.6', lbl: 'στόλος'},
+  retreat: {w: 1.4, dash: '1.6 2.4', lbl: 'υποχώρηση'},
+  flight: {w: 1.4, dash: '.4 2.4', lbl: 'φυγή'}
+};
+const moveCol = m => m.col || OWNER[m.who].col;
+const moveWho = m => m.whoLabel || OWNER[m.who].label;
+// a smooth curve through the points (Catmull–Rom as cubic Béziers)
+function smoothPath(pts) {
+  let d = `M${pts[0]}`;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
+    d += `C${p1[0] + (p2[0] - p0[0]) / 6},${p1[1] + (p2[1] - p0[1]) / 6} ${p2[0] - (p3[0] - p1[0]) / 6},${p2[1] - (p3[1] - p1[1]) / 6} ${p2}`;
+  }
+  return d;
+}
+let moveN = 0, moveLabels = [], moveTimer = null, legendBase = '';
+function drawMoves(e) {
+  moveG.innerHTML = ''; moveLabels = []; clearTimeout(moveTimer);
+  renderLegend(e);
+  if (!e) return;
+  // the thread: earlier events of the same army, joined pin to pin
+  if (e.thread) {
+    const ai = EVENTS.indexOf(e), th = THREADS[e.thread], col = OWNER[th.who].col;
+    const pts = EVENTS.filter((x, i) => x.thread === e.thread && i <= ai && !x.offmap && !x.inset).map(x => P(x.lon, x.lat))
+      .filter((p, i, a) => !i || Math.hypot(p[0] - a[i - 1][0], p[1] - a[i - 1][1]) > 1);
+    if (pts.length > 1) {
+      const d = smoothPath(pts);
+      el('path', {d, fill: 'none', stroke: col, 'stroke-width': 2.4, opacity: .18, filter: 'url(#soft)'}, moveG);
+      el('path', {d, fill: 'none', stroke: col, 'stroke-width': .8, 'stroke-opacity': .75, 'stroke-dasharray': '.6 2.6', 'stroke-linecap': 'round', class: 'march'}, moveG);
+    }
+  }
+  (e.moves || []).forEach((m, k) => {
+    const pts = m.via.map(p => P(p[0], p[1])), d = pts.length > 2 ? smoothPath(pts) : `M${pts[0]}L${pts[1]}`;
+    const K = KIND[m.kind], col = moveCol(m), id = 'mv' + (++moveN), delay = reduce ? 0 : .35 + k * .6;
+    // a mask unrolls the line, so dashed lines (fleets, retreats) unroll the same way as solid ones
+    const mask = el('mask', {id, maskUnits: 'userSpaceOnUse', x: -W, y: -H, width: W * 3, height: H * 3}, moveG);
+    const rv = el('path', {d, fill: 'none', stroke: '#fff', 'stroke-width': 10, 'stroke-linecap': 'round'}, mask);
+    const g = el('g', {mask: `url(#${id})`}, moveG);
+    el('path', {d, fill: 'none', stroke: col, 'stroke-width': K.w * 3, opacity: .3, filter: 'url(#soft)'}, g);
+    const p = el('path', {d, fill: 'none', stroke: col, 'stroke-width': K.w, 'stroke-linecap': 'round', 'stroke-dasharray': K.dash || 'none', opacity: m.kind === 'retreat' || m.kind === 'flight' ? .85 : 1}, g);
+    for (const q of pts.slice(1, -1)) el('circle', {cx: q[0], cy: q[1], r: K.w * .9, fill: col}, g);
+    const len = p.getTotalLength();
+    rv.style.strokeDasharray = len; rv.style.strokeDashoffset = reduce ? 0 : len;
+    if (!reduce) { rv.style.transition = `stroke-dashoffset ${Math.min(2.6, 1 + len / 120)}s cubic-bezier(.5,0,.2,1) ${delay}s`; requestAnimationFrame(() => requestAnimationFrame(() => rv.style.strokeDashoffset = 0)); }
+    // the arrowhead appears when the line reaches it
+    const a = p.getPointAtLength(len), b = p.getPointAtLength(Math.max(0, len - 3)), ang = Math.atan2(a.y - b.y, a.x - b.x) * 180 / Math.PI, s = 2.4 + K.w * 1.6;
+    const head = el('path', {d: `M${s},0L${-s * .7},${s * .7}L${-s * .35},0L${-s * .7},${-s * .7}Z`, fill: col, transform: `translate(${a.x},${a.y}) rotate(${ang})`, style: `filter:drop-shadow(0 0 2px ${col})`}, moveG);
+    if (!reduce) { head.style.opacity = 0; head.style.transition = `opacity .3s ${delay + Math.min(2.6, 1 + len / 120) - .15}s`; requestAnimationFrame(() => requestAnimationFrame(() => head.style.opacity = 1)); }
+    if (m.label) { const mid = p.getPointAtLength(len * (m.at ?? .5)); moveLabels.push({x: mid.x, y: mid.y, text: m.label, col}); }
+  });
+  // labels sit on the flat overlay so they stay readable; they come in once the lines have been drawn
+  if (moveLabels.length) moveTimer = setTimeout(drawOverlay, reduce ? 0 : 1600);
+  moveShownAt = performance.now() + (reduce ? 0 : 1500);
+}
+let moveShownAt = 0;
+function moveLabelsSvg() {
+  if (performance.now() < moveShownAt) return '';
+  let s = '';
+  for (const l of moveLabels) {
+    const [x, y] = proj(l.x, l.y), tw = l.text.length * 6.2 + 16;
+    if (x < -tw || y < 0 || x > innerWidth + tw || y > innerHeight) continue;
+    s += `<g transform="translate(${x - tw / 2},${y - 10})"><rect width="${tw}" height="20" rx="10" fill="rgba(8,12,20,.8)" stroke="${l.col}" stroke-opacity=".55"/><text x="${tw / 2}" y="14" text-anchor="middle" font-size="11" font-weight="500" fill="#e9eef3" font-family="Inter">${l.text}</text></g>`;
+  }
+  return s;
+}
+// the legend: the phase from drawTerritory, then the moves and thread of the card being read
+const lineKey = (col, dash, w = 2, head = true) => `<svg width="24" height="10" viewBox="0 0 24 10" style="flex:none"><line x1="1" y1="5" x2="${head ? 17 : 23}" y2="5" stroke="${col}" stroke-width="${w}" stroke-linecap="round"${dash ? ` stroke-dasharray="${dash}"` : ''}/>${head ? `<path d="M23,5L16,1.2L17.5,5L16,8.8Z" fill="${col}"/>` : ''}</svg>`;
+function renderLegend(e) {
+  let mv = '';
+  if (e) {
+    const seen = new Set();
+    for (const m of e.moves || []) {
+      const k = moveWho(m) + m.kind; if (seen.has(k)) continue; seen.add(k);
+      const K = KIND[m.kind];
+      mv += `<div>${lineKey(moveCol(m), K.dash.split(' ').map(v => v * 1.6).join(' '), K.w * 1.3)}<span>${moveWho(m)}: ${K.lbl}</span></div>`;
+    }
+    if (e.thread) mv += `<div>${lineKey(OWNER[THREADS[e.thread].who].col, '1 3', 1.6, false)}<span>${THREADS[e.thread].label}</span></div>`;
+  }
+  legend.innerHTML = legendBase.replace('<!--mv-->', mv ? `<span class="mh">Στον χάρτη</span><div class="lm">${mv}</div>` : '');
 }
 
 // ---------- camera ----------
@@ -391,14 +474,25 @@ const PERSP = 1300;
 let camNow = null, anim = null, cur = null, curYear = null;
 const isMobile = () => innerWidth <= 820;
 function base() { return Math.min(innerWidth / W, innerHeight / H) * (isMobile() ? 1.15 : .98); }
+// the map's free space: from where the cards end to where the legend starts
+const freeLeft = () => isMobile() ? 0 : story.getBoundingClientRect().right;
+const freeRight = () => isMobile() ? innerWidth : Math.min(innerWidth, document.getElementById('legend').getBoundingClientRect().left - 16);
+// a card with moves: the camera frames the pin and every move, less tilted so the whole of each line reads
+function fitMoves(e, b, c, sx, sy) {
+  const pts = [P(e.lon, e.lat), ...e.moves.flatMap(m => m.via.map(p => P(p[0], p[1])))], xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys), pitch = 38;
+  const aw = (freeRight() - freeLeft()) * (isMobile() ? .85 : .9), ah = innerHeight * (isMobile() ? .38 : .55);
+  const z = Math.max(b * 1.05, Math.min(c * 3.1, aw / Math.max(x1 - x0, 1), ah / Math.max((y1 - y0) * Math.cos(pitch * Math.PI / 180), 1)));
+  return {cx: (x0 + x1) / 2, cy: (y0 + y1) / 2 + 6, z, pitch, bear: 0, sx, sy};
+}
 function camFor(e, yearOnly) {
-  const sx = isMobile() ? innerWidth / 2 : innerWidth * .62, sy = isMobile() ? innerHeight * .36 : innerHeight * .52;
-  const b = base();
+  const sx = isMobile() ? innerWidth / 2 : (freeLeft() + freeRight()) / 2, sy = isMobile() ? innerHeight * .36 : innerHeight * .52;
+  const b = base(), c = b;
   if (!e) return {cx: W * .52, cy: H * .5, z: b, pitch: 0, bear: 0, sx, sy};
   if (yearOnly) return {cx: W * .45, cy: H * .52, z: b * 1.15, pitch: 32, bear: 0, sx, sy};
   if (e.inset || e.offmap || e.id === 'kpoli1832') return {cx: W * .5, cy: H * .5, z: b * 1.05, pitch: 26, bear: 0, sx, sy};
   if (e.id === 'patriarch') { const [x, y] = P(27.6, 40.4); return {cx: x, cy: y, z: b * 1.9, pitch: 44, bear: -6, sx, sy}; }
-  if (e.route) { const [x, y] = P(22.95, 38.25); return {cx: x, cy: y, z: b * 2.6, pitch: 46, bear: 8, sx, sy}; }
+  if (e.moves && e.moves.length) return fitMoves(e, b, c, sx, sy);
   const [x, y] = P(e.lon, e.lat), i = EVENTS.indexOf(e);
   return {cx: x, cy: y + 14, z: b * 3.1, pitch: 52, bear: ((i % 5) - 2) * 5, sx, sy};
 }
@@ -456,6 +550,8 @@ function drawOverlay() {
   EVENTS.forEach((e, i) => {
     if (e.inset || e.offmap) return;
     const [x, y, f] = proj(...P(e.lon, e.lat)), col = COL[e.cat], act = e === cur, past = i < ai;
+    // pins far off screen (or behind the horizon of a tilted view) are skipped: their huge coordinates can stop the overlay painting
+    if (!act && (f <= 0 || x < -60 || y < -60 || x > innerWidth + 60 || y > innerHeight + 60)) return;
     if (act) {
       const h = 70 * f + 30;
       s += `<ellipse cx="${x}" cy="${y}" rx="${26 * f}" ry="${26 * f * Math.cos(c.pitch * Math.PI / 180)}" fill="url(#halo)" opacity=".5"/>`;
@@ -468,6 +564,7 @@ function drawOverlay() {
       s += `<circle class="hit" data-i="${i}" cx="${x}" cy="${y}" r="${(past ? 3.4 : 3) * Math.max(.8, f)}" fill="${past ? col : 'rgba(6,10,17,.6)'}" stroke="${col}" stroke-width="1.4" opacity="${past ? .95 : .7}" style="filter:drop-shadow(0 0 4px ${col})"><title>${e.date} · ${e.title}</title></circle>`;
     }
   });
+  s += moveLabelsSvg();
   over.innerHTML = s;
   over.querySelectorAll('.hit').forEach(h => h.addEventListener('click', () => document.getElementById('e-' + EVENTS[+h.dataset.i].id).scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'center'})));
 }
@@ -515,15 +612,15 @@ function activateEvent(i) {
   cur = EVENTS[i]; T = cur.t; Tprev = i > 0 ? EVENTS[i - 1].t : 1814;
   document.querySelectorAll('.step').forEach(s => s.classList.toggle('on', +s.dataset.i === i));
   setYear(cur.y, `${cur.date.replace(/ \d{4}$/, '')} · ${cur.place}`);
-  drawRoute(cur); drawInset(cur); drawRail(); fly(camFor(cur));
+  drawMoves(cur); drawInset(cur); drawRail(); fly(camFor(cur));
 }
 function activateYear(y) {
   clearCards();
   cur = EVENTS.find(e => e.y === y); const prev = EVENTS.indexOf(cur) - 1; cur = prev >= 0 ? EVENTS[prev] : null; T = Tprev = cur ? cur.t : 1820.99;
-  setYear(y, YT[y] || ''); drawRoute(null); drawInset(null); drawRail(); fly(camFor(EVENTS.find(e => e.y === y), true));
+  setYear(y, YT[y] || ''); drawMoves(null); drawInset(null); drawRail(); fly(camFor(EVENTS.find(e => e.y === y), true));
 }
 function clearCards() { document.querySelectorAll('.step.on').forEach(s => s.classList.remove('on')); }
-function activateHero() { clearCards(); cur = null; T = Tprev = 1820.99; drawRoute(null); drawInset(null); drawRail(); setYear(1821, 'Η Ελληνική Επανάσταση'); fly(camFor(null)); }
+function activateHero() { clearCards(); cur = null; T = Tprev = 1820.99; drawMoves(null); drawInset(null); drawRail(); setYear(1821, 'Η Ελληνική Επανάσταση'); fly(camFor(null)); }
 // The map follows what the reader is looking at: the card, year heading or hero text with the most of it on screen.
 // When several are equally visible, a card beats a heading, then the one nearest the reading line wins (screen centre; lower on phones, where cards sit below the map).
 const SECS = [...document.querySelectorAll('.hero,.yr,.step')];

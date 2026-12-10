@@ -66,7 +66,9 @@ One entry per event in `data/events.js`:
 | `src` | the short names shown on the card, school textbooks first («Ιστορία ΣΤ′ Δημοτικού · Τρικούπης · Finlay») |
 | `people` | the main people only |
 | `trad` | only for a disputed event (section 3) |
-| `inset` / `offmap` / `route` / `retreat` | only when the place is off the main map, or when a route has two sources |
+| `inset` / `offmap` | only when the place is off the main map |
+| `moves` | arrows for armies, fleets, retreats and people fleeing: `who` (a side of `OWNER`), `kind` (`army`, `fleet`, `retreat`, `flight`), `via` (points), optional `label`. A line runs only through places the card names, or in a direction it states; record each in the «Κινήσεις» section of `cards.md` |
+| `thread` | a key of `THREADS`: the events of one army, fleet or person, joined in order on the map; record it in «Κινήσεις» too |
 
 Writing style:
 - plain modern Greek that a Γ′ Γυμνασίου student can read;
