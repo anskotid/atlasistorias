@@ -34,7 +34,7 @@ Status is ✓ (confirmed) or ✎ (corrected). For corrections the last column sa
 | tripolitsa | 23 Σεπ / 5 Οκτ 1821 | ✓ | [Γ′] σ. 36; [ΣΤ′] σ. 66 | |
 | epidavros | 1 Ιαν / 13 Ιαν 1822 | ✓ | Ίδρυμα της Βουλής, «Το Προσωρινό Πολίτευμα»; Wikipedia "First National Assembly at Epidaurus" | Coordinates moved to Πιάδα |
 | chios | 6/7 Ιουν / 18/19 Ιουν 1822 | ✎ | ΓΕΣ, army.gr/en/?p=45524; Wikipedia (Σφυρόερας in [ΙΕΕ]) | "Two months after the massacre", not "a few weeks" |
-| dervenakia | 26 Ιουλ / 7 Αυγ 1822 | ✓ | Wikipedia "Battle of Dervenakia" (Dakin 1973, Gallant 2015); Wikipedia "Mahmud Dramali Pasha" | The route has only Wikipedia so far and still needs a second source |
+| dervenakia | 26 Ιουλ / 7 Αυγ 1822 | ✓ | Wikipedia "Battle of Dervenakia" (Dakin 1973, Gallant 2015); Wikipedia "Mahmud Dramali Pasha" | Route: two sources per point (Gordon I σ. 419–420; Finlay ch. X; Wikipedia for Thebes only), see «Κινήσεις» in cards.md |
 | psara | 20–22 Ιουν / 2–4 Ιουλ 1824 | ✎ | ΓΕΣ, army.gr/en/?p=38687; Wikipedia "Destruction of Psara" ([ΙΕΕ], Finlay) | Landing on the 20th. [T], [Go] and the [ΣΤ′] timeline put the explosion about the 22nd, so the card gives 20–22 June. The name «Μαύρη Ράχη» still has one source (en.wikipedia, no reference). |
 | ibrahim | 11–12 Φεβ / 23–24 Φεβ 1825 | ✓ new | Εθνικό Ιστορικό Μουσείο, permanent exhibition room 4 (nhmuseum.gr); Britannica "Ibrahim Pasha" | [T], [Go], [F] and [ΣΤ′] all give 11–12 February, so the map now shows the days |
 | maniaki | 20 Μαΐ / 1 Ιουν 1825 | ✓ | [ΣΤ′] κεφ. 11; Γριβάκος, ΕΑΑΣ, eaas.gr/sites/default/files/maniaki.pdf | Coordinates corrected |

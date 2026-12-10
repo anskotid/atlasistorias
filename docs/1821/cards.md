@@ -609,7 +609,7 @@ Threads: `kolokotronis` (the battles led by Kolokotronis): `valtetsi`, `tripolit
 | Event | Moves | Card facts used |
 |---|---|---|
 | `valtetsi` | Ottoman attack: Tripolitsa → Valtetsi; retreat back to Tripolitsa | the kehaya attacks Valtetsi from Tripolitsa; the Ottomans retreat on 13 May |
-| `dervenakia` | Dramali's army: Lamia → Thebes → the Isthmus → Corinth → Argos; retreat: Argos → Dervenakia | the route drawn since the first version; see `sources.md`: it still has only one source beyond the card facts (invasion, Argos, the turn back to Corinth through Dervenakia) |
+| `dervenakia` | Dramali's army: Zitouni (Lamia) → Thebes → Megara → Corinth → Argos; retreat: Argos → Dervenakia | Two sources for each point. Zitouni: [Go] I σ. 419 (crosses the Sperchius) · [F] ch. X («moved from Zeituni in the beginning of July 1822»). Thebes: [Go] I σ. 419 (burnt on 12 July) · Wikipedia «Mahmud Dramali Pasha». Megara: [Go] I σ. 420 (over Cithaeron to Megara and the great Dervend) · [F] ch. X (the Greek guards on the passes of Mount Geranion flee). Corinth: [Go] I σ. 420 · [F] ch. X (quarters in Corinth on 17 July). Argos and the retreat through the Dervenaki: the card facts above · [F] ch. X. Gordon also names Livadia between the Sperchius and Thebes; it is not drawn, since no second source names it. Checked 10 December 2026 |
 | `ibrahim` | thread only. No fleet arrow: the card does not say where the fleet sailed from | |
 | `maniaki` | Ibrahim's army: Methoni → Niokastro → Maniaki | the fall of Niokastro; Ibrahim moves on Messinia and fights at Maniaki |
 | `mesolongi` | thread only. No arrow: the card does not give the direction of the Exodus | |
